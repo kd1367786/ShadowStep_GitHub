@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417676242472991,
+        "path": "AssetCache/TextureCache/70906e88e6527b828cb01fc1aa63c408_linear.dds",
+        "sourceBytes": 212210,
+        "sourceWriteStamp": 134416422320672623,
+        "validationDependencies": [],
+        "validationToken": "34d3d11789950dfe",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "70906e88e6527b828cb01fc1aa63c408",
+    "source": "Asset/Model/MyGame/エフェクト/SpaceRocks/Foliage_depth.png",
+    "sourceBytes": 212210,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422320672623,
+    "type": "texture",
+    "version": 1
+  }
+}

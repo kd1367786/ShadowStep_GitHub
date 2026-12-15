@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 8385540,
+        "cacheWriteStamp": 134417667849683236,
+        "path": "AssetCache/TextureCache/8c419be329ec0822148d2e827dd50562_srgb.dds",
+        "sourceBytes": 399587,
+        "sourceWriteStamp": 134327823080052918,
+        "validationDependencies": [],
+        "validationToken": "ed6a2bf34189a025",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "8c419be329ec0822148d2e827dd50562",
+    "source": "Asset/Texture/MyGame/AI/ButtonBack/ButtonBack.png",
+    "sourceBytes": 399587,
+    "sourceExists": true,
+    "sourceWriteStamp": 134327823080052918,
+    "type": "texture",
+    "version": 1
+  }
+}

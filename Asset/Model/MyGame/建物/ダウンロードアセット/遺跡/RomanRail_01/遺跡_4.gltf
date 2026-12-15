@@ -1,0 +1,226 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.1.18",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    6
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "detail200"
+  },
+  {
+   "mesh": 0,
+   "name": " ",
+   "translation": [
+    0.1225019097328186,
+    0.03702813386917114,
+    -4.25
+   ]
+  },
+  {
+   "children": [
+    1
+   ],
+   "name": "RomanRailOne200",
+   "rotation": [
+    0.70710688829422,
+    0,
+    0,
+    0.7071066498756409
+   ],
+   "translation": [
+    -0.05313887819647789,
+    0.04145558178424835,
+    1.613585114479065
+   ]
+  },
+  {
+   "children": [
+    2
+   ],
+   "name": "Start01"
+  },
+  {
+   "children": [
+    0,
+    3
+   ],
+   "name": "Base01",
+   "rotation": [
+    -0.70710688829422,
+    0,
+    0,
+    0.7071066498756409
+   ],
+   "translation": [
+    0.03659924864768982,
+    -1.2257169485092163,
+    0.03659920021891594
+   ]
+  },
+  {
+   "name": "EnvironmentAmbientLight",
+   "rotation": [
+    -0.70710688829422,
+    0,
+    0,
+    0.7071066498756409
+   ]
+  },
+  {
+   "children": [
+    4,
+    5
+   ],
+   "name": "RomanRail_01"
+  }
+ ],
+ "materials": [
+  {
+   "name": "concrete_dirty1",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": " ",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  }
+ ],
+ "images": [
+  {
+   "uri": "遺跡_4.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_4_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_4_normal.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 227,
+   "max": [
+    0.7482588291168213,
+    0.2746155858039856,
+    8.5
+   ],
+   "min": [
+    -1.0223619937896729,
+    -0.3516553044319153,
+    0
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 227,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 227,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 378,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 2724,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 2724,
+   "byteOffset": 2724,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1816,
+   "byteOffset": 5448,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 756,
+   "byteOffset": 7264,
+   "target": 34963
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 8020,
+   "uri": "%E9%81%BA%E8%B7%A1_4.bin"
+  }
+ ]
+}

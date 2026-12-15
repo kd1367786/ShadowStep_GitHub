@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 5592532,
+        "cacheWriteStamp": 134417676233319894,
+        "path": "AssetCache/TextureCache/fbb8a35061bf4b9f199cdf4db089d440_linear.dds",
+        "sourceBytes": 1686371,
+        "sourceWriteStamp": 134416422277529115,
+        "validationDependencies": [],
+        "validationToken": "f113828397323300",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "fbb8a35061bf4b9f199cdf4db089d440",
+    "source": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Gear_orm.png",
+    "sourceBytes": 1686371,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422277529115,
+    "type": "texture",
+    "version": 1
+  }
+}

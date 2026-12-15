@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 271950,
+        "cacheWriteStamp": 134370123197529349,
+        "path": "AssetCache/SoundCache/f06e308cfdc3bf880becf49e2d9e8bbc_runtime.wav",
+        "sourceBytes": 271950,
+        "sourceWriteStamp": 134370123197529349,
+        "validationDependencies": [],
+        "validationToken": "99017ed5f8ec8771",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "f06e308cfdc3bf880becf49e2d9e8bbc",
+    "source": "Asset/Sound/SE/棺/棺が開く.wav",
+    "sourceBytes": 271950,
+    "sourceExists": true,
+    "sourceWriteStamp": 134370123197529349,
+    "type": "sound",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 17357866,
+        "cacheWriteStamp": 134370128609496239,
+        "path": "AssetCache/SoundCache/a1c4036a957632036a70ce26b5828ba1_runtime.wav",
+        "sourceBytes": 17357866,
+        "sourceWriteStamp": 134370128609496239,
+        "validationDependencies": [],
+        "validationToken": "fa8e8c98efacc028",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "a1c4036a957632036a70ce26b5828ba1",
+    "source": "Asset/Sound/BGM/setting/Peritune_Nocturnal_Bloom_loop.wav",
+    "sourceBytes": 17357866,
+    "sourceExists": true,
+    "sourceWriteStamp": 134370128609496239,
+    "type": "sound",
+    "version": 1
+  }
+}

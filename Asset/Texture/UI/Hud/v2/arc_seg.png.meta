@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 5608,
+        "cacheWriteStamp": 134417667965044353,
+        "path": "AssetCache/TextureCache/b566a24cf8d60eceadc10436b80414bd_srgb.dds",
+        "sourceBytes": 122,
+        "sourceWriteStamp": 134369424797108171,
+        "validationDependencies": [],
+        "validationToken": "7a99af7bdb014f3b",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "b566a24cf8d60eceadc10436b80414bd",
+    "source": "Asset/Texture/UI/Hud/v2/arc_seg.png",
+    "sourceBytes": 122,
+    "sourceExists": true,
+    "sourceWriteStamp": 134369424797108171,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417667918696727,
+        "path": "AssetCache/TextureCache/31a1991f4c34b01a8a6efc11441e18ed_linear.dds",
+        "sourceBytes": 221619,
+        "sourceWriteStamp": 134416422310076326,
+        "validationDependencies": [],
+        "validationToken": "f4bd176b4d62ed2a",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417667796337807,
+        "path": "AssetCache/TextureCache/31a1991f4c34b01a8a6efc11441e18ed_srgb.dds",
+        "sourceBytes": 221619,
+        "sourceWriteStamp": 134416422310076326,
+        "validationDependencies": [],
+        "validationToken": "f4bd176b4d62ed2a",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "31a1991f4c34b01a8a6efc11441e18ed",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2_LoneBrick_depth.png",
+    "sourceBytes": 221619,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422310076326,
+    "type": "texture",
+    "version": 1
+  }
+}

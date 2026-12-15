@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667981666821,
+        "path": "AssetCache/TextureCache/c7d4448a06e3d2a770fcaa849ad1e647_srgb.dds",
+        "sourceBytes": 11653,
+        "sourceWriteStamp": 134351270588162829,
+        "validationDependencies": [],
+        "validationToken": "f0501a273a503331",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c7d4448a06e3d2a770fcaa849ad1e647",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_Impact.png",
+    "sourceBytes": 11653,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351270588162829,
+    "type": "texture",
+    "version": 1
+  }
+}

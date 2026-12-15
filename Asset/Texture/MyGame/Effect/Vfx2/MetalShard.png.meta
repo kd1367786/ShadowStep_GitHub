@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667977966578,
+        "path": "AssetCache/TextureCache/83de06f918ce70930d4e6b2c64533517_srgb.dds",
+        "sourceBytes": 4957,
+        "sourceWriteStamp": 134395245921035188,
+        "validationDependencies": [],
+        "validationToken": "b43250049280b636",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "83de06f918ce70930d4e6b2c64533517",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/MetalShard.png",
+    "sourceBytes": 4957,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245921035188,
+    "type": "texture",
+    "version": 1
+  }
+}

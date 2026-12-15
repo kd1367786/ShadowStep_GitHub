@@ -1,0 +1,102 @@
+#include "Pch.h"
+#include "{{NAME}}.h"
+
+namespace {{NS}}
+{
+	static constexpr const char* kClassName = HOTRELOAD_TYPE_KEY({{NAME}});
+	static constexpr const char* kFactoryKey = {{FACTORY_KEY_EXPR}};
+	static constexpr const char* kCategory = "{{CATEGORY}}";
+
+	static bool TrySpawn(HotReload::HostContext& host, HotReload::SceneContext& scene, const char* key, bool deferredInit)
+	{
+		if (!key || !*key) return false;
+		if (host.QueueSpawnGameObjectByKey) return host.QueueSpawnGameObjectByKey(scene, key, deferredInit);
+		if (host.SpawnGameObjectByKey)      return host.SpawnGameObjectByKey(scene, key, deferredInit);
+		return false;
+	}
+
+	static GameObject* CreateRaw() { return new {{NAME}}(); }
+	static void DestroyRaw(GameObject* p) { delete static_cast<{{NAME}}*>(p); }
+
+	static void Cmd_Spawn(HotReload::HostContext& host, HotReload::SceneContext& scene)
+	{
+		const bool ok = TrySpawn(host, scene, kFactoryKey, true);
+		if (host.Log) host.Log(ok ? "Spawn queued/created" : "Spawn failed");
+	}
+}
+
+void {{NAME}}::Init()
+{
+	// TODO: ここでプラグインGameObjectを初期化する。
+	// 例（モデル）:
+	// コード例: m_modelData = AssetsDX12::Instance().LoadModel(m_modelPath);
+	// コード例: m_DrawPhase = DrawPhase3D::Lit;
+}
+
+void {{NAME}}::Update()
+{
+	// TODO: 実行時ロジックをここに書く。
+	// コード例: m_transform.position.x += 0.01f * m_moveSpeed;
+}
+
+void {{NAME}}::Draw()
+{
+	// TODO: モデルやスプライトの描画をここに書く。
+	// 例（モデル）:
+	// コード例: if (m_modelData)
+	// {
+	// コード例: 	auto& std = ShaderManager::Instance().Standard();
+	// コード例: 	const auto w = GetTransform().GetMatrix();
+	// コード例: 	if (std.IsVelocityPass())
+	// 	{
+	// コード例: 		const auto& prev = GetTransform().GetPrevWorldMatrix();
+	// コード例: 		const auto pw = XMLoadFloat4x4(&prev);
+	// コード例: 		std.DrawModel(*m_modelData, w, pw, m_color);
+	// 	}
+	// コード例: 	else
+	// 	{
+	// コード例: 		std.DrawModel(*m_modelData, w, m_color);
+	// 	}
+	// }
+}
+
+void {{NAME}}::SaveData(Json& json)
+{
+	GameObject::SaveData(json);
+	json["moveSpeed"] = m_moveSpeed;
+}
+
+void {{NAME}}::LoadData(Json& json)
+{
+	GameObject::LoadData(json);
+	if (json.contains("moveSpeed"))
+	{
+		m_moveSpeed = json["moveSpeed"].get<float>();
+	}
+}
+
+void {{NAME}}::ExposeToEditor()
+{
+	GameObject::ExposeToEditor();
+	// TODO: ImGuiで独自パラメータを公開する。
+}
+
+void Register_{{NAME}}(HotReload::HostContext& host, HotReload::SceneContext& scene)
+{
+	bool registered = false;
+	if (host.RegisterGameObjectType)
+	{
+		registered = HOTRELOAD_REGISTER_GAMEOBJECT_TYPE_AUTO(host, {{NAME}}, {{NS}}::kFactoryKey, {{NS}}::kCategory, &{{NS}}::CreateRaw, &{{NS}}::DestroyRaw);
+	}
+	if (host.RegisterCommand)
+	{
+		HotReload::RegisterSpawnCommand(host, {{NS}}::kFactoryKey, &{{NS}}::Cmd_Spawn);
+	}
+	{{AUTO_SPAWN}}
+	if (host.Log)
+	{
+		host.Log(registered ? "Registered plugin GameObject (factory/editor)"
+		                  : "RegisterGameObjectType unavailable or failed");
+	}
+	(void)scene;
+}

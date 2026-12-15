@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 286480,
+        "cacheWriteStamp": 134417668026863829,
+        "path": "AssetCache/TextureCache/cd3260780fb52cbf467b900d9b071957_srgb.dds",
+        "sourceBytes": 27800,
+        "sourceWriteStamp": 134320222142188422,
+        "validationDependencies": [],
+        "validationToken": "67b51b0461c9b558",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "cd3260780fb52cbf467b900d9b071957",
+    "source": "Asset/Texture/MyGame/UI/ControlGuide/stage_combat_v3.png",
+    "sourceBytes": 27800,
+    "sourceExists": true,
+    "sourceWriteStamp": 134320222142188422,
+    "type": "texture",
+    "version": 1
+  }
+}

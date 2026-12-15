@@ -1,0 +1,64 @@
+{
+  "assetDependencyCount": 4,
+  "assetMeta": {
+    "caches": {
+      "scene-runtime": {
+        "cacheBytes": 3208,
+        "cacheWriteStamp": 134414645623937331,
+        "path": "Data/SceneTransition/Loading/lod_StageView.scene.bin",
+        "sourceBytes": 3621,
+        "sourceWriteStamp": 134414610681700719,
+        "validationDependencies": [],
+        "validationToken": "bb47e5a40082f0a0",
+        "version": 3
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 16444987,
+        "exists": true,
+        "path": "Asset/Environment/croud.hdr",
+        "writeStamp": 134226738217784722
+      },
+      {
+        "bytes": 16885830,
+        "exists": true,
+        "path": "Asset/Environment/qwantani_dusk_2_puresky_4k.hdr",
+        "writeStamp": 134226058798273196
+      },
+      {
+        "bytes": 12659983,
+        "exists": true,
+        "path": "Asset/Environment/test1.hdr",
+        "writeStamp": 134237284560974397
+      },
+      {
+        "bytes": 3873446,
+        "exists": true,
+        "path": "Asset/Environment/test_sunny1.hdr",
+        "writeStamp": 134230341529862180
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "0be47a33da8b02d51ac2a7851e7fd8f5",
+    "source": "Data/SceneTransition/Loading/lod_StageView.json",
+    "sourceBytes": 3621,
+    "sourceExists": true,
+    "sourceWriteStamp": 134414610681700719,
+    "type": "scene",
+    "version": 1
+  },
+  "compiledBinary": "Data/SceneTransition/Loading/lod_StageView.scene.bin",
+  "componentCount": 3,
+  "componentTypeCount": 3,
+  "entityCount": 1,
+  "format": "Project1 Scene Runtime Cache",
+  "note": "JSON is authoritative. Delete this file or .scene.bin at any time; it will be rebuilt automatically.",
+  "source": "Data/SceneTransition/Loading/lod_StageView.json",
+  "sourceBytes": 3621,
+  "sourceHashFnv1a64": "35dee40448612771",
+  "sourceWriteStamp": 134414610681700719,
+  "uniqueComponentPayloads": 3,
+  "validation": "fast=size+writeStamp; fallback=full FNV1a64 only when source timestamp changes",
+  "version": 3
+}

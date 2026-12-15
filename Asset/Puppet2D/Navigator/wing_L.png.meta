@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 555568,
+        "cacheWriteStamp": 134399242971457239,
+        "path": "AssetCache/TextureCache/f1c79fc39525dac24e2309c81f886aa5_srgb.dds",
+        "sourceBytes": 21537,
+        "sourceWriteStamp": 134399237927334410,
+        "validationDependencies": [],
+        "validationToken": "029ccbb27bf483b7",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "f1c79fc39525dac24e2309c81f886aa5",
+    "source": "Asset/Puppet2D/Navigator/wing_L.png",
+    "sourceBytes": 21537,
+    "sourceExists": true,
+    "sourceWriteStamp": 134399237927334410,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 66,
+        "cacheWriteStamp": 134417667902500217,
+        "path": "AssetCache/AnimationImportCache/dd5a3d076e34cdf5e1139ca96f2e5216.animcache",
+        "sourceBytes": 4793,
+        "sourceWriteStamp": 134416422597515111,
+        "validationDependencies": [
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/新規追加/Stage/2/scene.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 777672,
+            "exists": true,
+            "path": "Asset/Model/新規追加/Stage/2/Stage候補.bin",
+            "writeStamp": 134363808237104308
+          }
+        ],
+        "validationToken": "8853532d26633574",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 2214188,
+        "cacheWriteStamp": 134417667902620465,
+        "path": "AssetCache/ModelCpuCache/dd5a3d076e34cdf5e1139ca96f2e5216.modelcpu",
+        "sourceBytes": 4793,
+        "sourceWriteStamp": 134416422597515111,
+        "validationDependencies": [
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/新規追加/Stage/2/scene.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 777672,
+            "exists": true,
+            "path": "Asset/Model/新規追加/Stage/2/Stage候補.bin",
+            "writeStamp": 134363808237104308
+          }
+        ],
+        "validationToken": "8853532d26633574",
+        "version": 4
+      },
+      "static-collider-skinned": {
+        "cacheBytes": 719872,
+        "cacheWriteStamp": 134417667951510441,
+        "path": "AssetCache/StaticColliderCache/92440d9601091cde.tricache",
+        "sourceBytes": 4793,
+        "sourceWriteStamp": 134416422597515111,
+        "validationDependencies": [
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/新規追加/Stage/2/scene.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 777672,
+            "exists": true,
+            "path": "Asset/Model/新規追加/Stage/2/Stage候補.bin",
+            "writeStamp": 134363808237104308
+          }
+        ],
+        "validationToken": "8853532d26633574",
+        "version": 1
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 0,
+        "exists": false,
+        "path": "Asset/Model/新規追加/Stage/2/scene.bin",
+        "writeStamp": 0
+      },
+      {
+        "bytes": 777672,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Stage/2/Stage候補.bin",
+        "writeStamp": 134363808237104308
+      },
+      {
+        "bytes": 1453219,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Stage/2/Stage候補_GroundGrass_normal.png",
+        "writeStamp": 134416422316402031
+      },
+      {
+        "bytes": 263721,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Stage/2/Stage候補_GroundGrass_depth.png",
+        "writeStamp": 134416422316663668
+      },
+      {
+        "bytes": 234342,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Stage/2/Stage候補_GroundGrass_orm.png",
+        "writeStamp": 134416422316527321
+      },
+      {
+        "bytes": 1533245,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Stage/2/Stage候補_GroundStone_normal.png",
+        "writeStamp": 134416422316825473
+      },
+      {
+        "bytes": 299377,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Stage/2/Stage候補_GroundStone_depth.png",
+        "writeStamp": 134416422317150746
+      },
+      {
+        "bytes": 299245,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Stage/2/Stage候補_GroundStone_orm.png",
+        "writeStamp": 134416422316976094
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "dd5a3d076e34cdf5e1139ca96f2e5216",
+    "source": "Asset/Model/新規追加/Stage/2/Stage候補.gltf",
+    "sourceBytes": 4793,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422597515111,
+    "type": "model",
+    "version": 1
+  }
+}

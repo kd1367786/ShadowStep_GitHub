@@ -1,0 +1,141 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_space_bodies.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "Asteroid_1",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Asteroid_1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "Asteroid_1",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  }
+ ],
+ "textures": [
+  {
+   "source": 0,
+   "sampler": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 33071
+  }
+ ],
+ "images": [
+  {
+   "uri": "Asteroid_1.png"
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "Asteroid_1.bin",
+   "byteLength": 144992
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 31332,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 31332,
+   "byteLength": 31332,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 62664,
+   "byteLength": 20888,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 83552,
+   "byteLength": 61440,
+   "target": 34963
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 2611,
+   "type": "VEC3",
+   "min": [
+    -0.8933166265487671,
+    -0.8441998958587646,
+    -0.6549599766731262
+   ],
+   "max": [
+    0.9033065438270569,
+    0.835701584815979,
+    0.7269853353500366
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 2611,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 2611,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 15360,
+   "type": "SCALAR"
+  }
+ ]
+}

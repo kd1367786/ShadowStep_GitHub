@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 11152,
+        "cacheWriteStamp": 134417668024834135,
+        "path": "AssetCache/TextureCache/bc62eeae81ffca909199ba666559919a_srgb.dds",
+        "sourceBytes": 820,
+        "sourceWriteStamp": 134329612467416049,
+        "validationDependencies": [],
+        "validationToken": "a0b0a9aad05ab8d0",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "bc62eeae81ffca909199ba666559919a",
+    "source": "Asset/Texture/MyGame/Effect/TipFade_Linear.png",
+    "sourceBytes": 820,
+    "sourceExists": true,
+    "sourceWriteStamp": 134329612467416049,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "assetDependencyCount": 39,
+  "assetMeta": {
+    "caches": {
+      "scene-runtime": {
+        "cacheBytes": 157097,
+        "cacheWriteStamp": 134414667394117108,
+        "path": "Data/Scene/scn_Title.scene.bin",
+        "sourceBytes": 231935,
+        "sourceWriteStamp": 134414666431297959,
+        "validationDependencies": [],
+        "validationToken": "7db87196d00fc1c1",
+        "version": 3
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 4194322,
+        "exists": true,
+        "path": "Asset/Effect/Vfx/brackeys_vfx_bundle/brackeys_vfx_bundle/flipbooks/explosion_02_8x8.tga",
+        "writeStamp": 134280300783981415
+      },
+      {
+        "bytes": 16444987,
+        "exists": true,
+        "path": "Asset/Environment/croud.hdr",
+        "writeStamp": 134226738217784722
+      },
+      {
+        "bytes": 16885830,
+        "exists": true,
+        "path": "Asset/Environment/qwantani_dusk_2_puresky_4k.hdr",
+        "writeStamp": 134226058798273196
+      },
+      {
+        "bytes": 12659983,
+        "exists": true,
+        "path": "Asset/Environment/test1.hdr",
+        "writeStamp": 134237284560974397
+      },
+      {
+        "bytes": 3873446,
+        "exists": true,
+        "path": "Asset/Environment/test_sunny1.hdr",
+        "writeStamp": 134230341529862180
+      },
+      {
+        "bytes": 4256744,
+        "exists": true,
+        "path": "Asset/Font/Kaisei_Opti/KaiseiOpti-Bold.ttf",
+        "writeStamp": 134259580198423794
+      },
+      {
+        "bytes": 4265944,
+        "exists": true,
+        "path": "Asset/Font/Kaisei_Opti/KaiseiOpti-Medium.ttf",
+        "writeStamp": 134259580198077217
+      },
+      {
+        "bytes": 3833,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_0.gltf",
+        "writeStamp": 134363848067831307
+      },
+      {
+        "bytes": 3820,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_1.gltf",
+        "writeStamp": 134363848067841324
+      },
+      {
+        "bytes": 3831,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_2.gltf",
+        "writeStamp": 134363848067861396
+      },
+      {
+        "bytes": 2648,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_3.gltf",
+        "writeStamp": 134363848067871384
+      },
+      {
+        "bytes": 2663,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_4.gltf",
+        "writeStamp": 134363848067891307
+      },
+      {
+        "bytes": 2649,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_5.gltf",
+        "writeStamp": 134363848067906445
+      },
+      {
+        "bytes": 12300,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin.gltf",
+        "writeStamp": 134363830780911022
+      },
+      {
+        "bytes": 2706,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_Crystal.gltf",
+        "writeStamp": 134405376517955101
+      },
+      {
+        "bytes": 3666,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_LanternPost.gltf",
+        "writeStamp": 134405376517930043
+      },
+      {
+        "bytes": 2576,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_LanternSmall.gltf",
+        "writeStamp": 134405376517940104
+      },
+      {
+        "bytes": 1543,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_Wisp.gltf",
+        "writeStamp": 134405376517985175
+      },
+      {
+        "bytes": 58467,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost2.gltf",
+        "writeStamp": 134403909293676375
+      },
+      {
+        "bytes": 1788,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave1.gltf",
+        "writeStamp": 134274452390993763
+      },
+      {
+        "bytes": 1820,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave2.gltf",
+        "writeStamp": 134274453064576084
+      },
+      {
+        "bytes": 1869,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave3.gltf",
+        "writeStamp": 134274453603054657
+      },
+      {
+        "bytes": 6270,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2.gltf",
+        "writeStamp": 134280349213092160
+      },
+      {
+        "bytes": 3807,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/PillarSegment_01/遺跡_3.gltf",
+        "writeStamp": 134272722489730449
+      },
+      {
+        "bytes": 2625,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RomanRail_01/遺跡_4.gltf",
+        "writeStamp": 134272723539703870
+      },
+      {
+        "bytes": 3637,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RomanTypeCol_01/遺跡_5.gltf",
+        "writeStamp": 134272724207591248
+      },
+      {
+        "bytes": 4109,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinPillar_01/遺跡_7.gltf",
+        "writeStamp": 134272725890736858
+      },
+      {
+        "bytes": 5243,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_01/遺跡_8.gltf",
+        "writeStamp": 134272726549557077
+      },
+      {
+        "bytes": 11167,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11.gltf",
+        "writeStamp": 134272728486076131
+      },
+      {
+        "bytes": 4158087,
+        "exists": true,
+        "path": "Asset/Model/MyGame/環境/ダウンロードアセット/Village/2d/textures/T_ENV_TERRAIN_grass_01_BC.png",
+        "writeStamp": 134250224489196139
+      },
+      {
+        "bytes": 641267,
+        "exists": true,
+        "path": "Asset/Model/MyGame/環境/地形/Stage/stone.png",
+        "writeStamp": 134244063225250981
+      },
+      {
+        "bytes": 2818,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Stage/2/Stage候補.gltf",
+        "writeStamp": 134363808237114304
+      },
+      {
+        "bytes": 1604130,
+        "exists": true,
+        "path": "Asset/Puppet2D/TitleLogo/title_logo.png",
+        "writeStamp": 134321053317056605
+      },
+      {
+        "bytes": 56197866,
+        "exists": true,
+        "path": "Asset/Sound/BGM/Title/PerituneMaterial_Limpid_Water_melodyoff.wav",
+        "writeStamp": 134321806059330824
+      },
+      {
+        "bytes": 203118,
+        "exists": true,
+        "path": "Asset/Sound/SE/ボタン/決定/決定ボタンを押す31.wav",
+        "writeStamp": 134321806060044293
+      },
+      {
+        "bytes": 170510,
+        "exists": true,
+        "path": "Asset/Sound/SE/ボタン/選択/カーソル移動4.wav",
+        "writeStamp": 134321806060189704
+      },
+      {
+        "bytes": 399587,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/AI/ButtonBack/ButtonBack.png",
+        "writeStamp": 134327823080052918
+      },
+      {
+        "bytes": 175,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/kenney_fantasy-ui-borders/PNG/Double/Border/panel-border-005.png",
+        "writeStamp": 134256302201791306
+      },
+      {
+        "bytes": 4994,
+        "exists": true,
+        "path": "Asset/Texture/TitleBlack.png",
+        "writeStamp": 134130030680000000
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "2cee614bee740ac149afaf05f816c336",
+    "source": "Data/Scene/scn_Title.json",
+    "sourceBytes": 231935,
+    "sourceExists": true,
+    "sourceWriteStamp": 134414666431297959,
+    "type": "scene",
+    "version": 1
+  },
+  "compiledBinary": "Data/Scene/scn_Title.scene.bin",
+  "componentCount": 173,
+  "componentTypeCount": 20,
+  "entityCount": 63,
+  "format": "Project1 Scene Runtime Cache",
+  "note": "JSON is authoritative. Delete this file or .scene.bin at any time; it will be rebuilt automatically.",
+  "source": "Data/Scene/scn_Title.json",
+  "sourceBytes": 231935,
+  "sourceHashFnv1a64": "62ed928606849e2f",
+  "sourceWriteStamp": 134414666431297959,
+  "uniqueComponentPayloads": 131,
+  "validation": "fast=size+writeStamp; fallback=full FNV1a64 only when source timestamp changes",
+  "version": 3
+}

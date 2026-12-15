@@ -1,0 +1,272 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.1.18",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0,
+    1
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "フレーム"
+  },
+  {
+   "mesh": 1,
+   "name": "窓"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "マテリアル",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "roughnessFactor": 0.5,
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 3,
+     "heightScale": 0.009,
+     "maxOffset": 0.0225,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  },
+  {
+   "alphaMode": "BLEND",
+   "doubleSided": true,
+   "name": "マテリアル.001",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.49559569358825684,
+     0.7856768369674683,
+     0.8000074625015259,
+     0.30000001192092896
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.5
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": "立方体.001",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "立方体.005",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 1
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  }
+ ],
+ "images": [
+  {
+   "uri": "WallBox2.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "WallBox2_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "WallBox2_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "WallBox2_depth.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 268,
+   "max": [
+    2.3000001907348633,
+    4,
+    2.299999952316284
+   ],
+   "min": [
+    -2.299999952316284,
+    0,
+    -2.299999952316284
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 268,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 268,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 681,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 120,
+   "max": [
+    2.1000001430511475,
+    3.950000047683716,
+    2.1000001430511475
+   ],
+   "min": [
+    -2.0999999046325684,
+    -9.179390758617956e-08,
+    -2.1000001430511475
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 120,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 120,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 180,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 3216,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 3216,
+   "byteOffset": 3216,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 2144,
+   "byteOffset": 6432,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1362,
+   "byteOffset": 8576,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1440,
+   "byteOffset": 9940,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1440,
+   "byteOffset": 11380,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 960,
+   "byteOffset": 12820,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 360,
+   "byteOffset": 13780,
+   "target": 34963
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 14140,
+   "uri": "WallBox2.bin"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 54,
+        "cacheWriteStamp": 134416422903086117,
+        "path": "AssetCache/AnimationImportCache/10d1d4fc0f2f6210067eba54337ba4d9.animcache",
+        "sourceBytes": 1534,
+        "sourceWriteStamp": 134392066616046147,
+        "validationDependencies": [
+          {
+            "bytes": 10752,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_FF_Arrow.bin",
+            "writeStamp": 134392066615996741
+          },
+          {
+            "bytes": 18288,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_FF_Base.bin",
+            "writeStamp": 134416422596625866
+          },
+          {
+            "bytes": 29040,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_FF_Body.bin",
+            "writeStamp": 134416422596645963
+          },
+          {
+            "bytes": 100800,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_FF_Frame.bin",
+            "writeStamp": 134366090956875854
+          },
+          {
+            "bytes": 10752,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_RW_Arrow.bin",
+            "writeStamp": 134392066616046147
+          },
+          {
+            "bytes": 18288,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_RW_Base.bin",
+            "writeStamp": 134416422596671129
+          },
+          {
+            "bytes": 29040,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_RW_Body.bin",
+            "writeStamp": 134416422596691183
+          },
+          {
+            "bytes": 100800,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_RW_Frame.bin",
+            "writeStamp": 134366090956936443
+          }
+        ],
+        "validationToken": "b2dcc6be1911402d",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 38911,
+        "cacheWriteStamp": 134416422903241716,
+        "path": "AssetCache/ModelCpuCache/10d1d4fc0f2f6210067eba54337ba4d9.modelcpu",
+        "sourceBytes": 1534,
+        "sourceWriteStamp": 134392066616046147,
+        "validationDependencies": [
+          {
+            "bytes": 10752,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_FF_Arrow.bin",
+            "writeStamp": 134392066615996741
+          },
+          {
+            "bytes": 18288,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_FF_Base.bin",
+            "writeStamp": 134416422596625866
+          },
+          {
+            "bytes": 29040,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_FF_Body.bin",
+            "writeStamp": 134416422596645963
+          },
+          {
+            "bytes": 100800,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_FF_Frame.bin",
+            "writeStamp": 134366090956875854
+          },
+          {
+            "bytes": 10752,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_RW_Arrow.bin",
+            "writeStamp": 134392066616046147
+          },
+          {
+            "bytes": 18288,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_RW_Base.bin",
+            "writeStamp": 134416422596671129
+          },
+          {
+            "bytes": 29040,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_RW_Body.bin",
+            "writeStamp": 134416422596691183
+          },
+          {
+            "bytes": 100800,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_RW_Frame.bin",
+            "writeStamp": 134366090956936443
+          }
+        ],
+        "validationToken": "b2dcc6be1911402d",
+        "version": 4
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 10752,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_FF_Arrow.bin",
+        "writeStamp": 134392066615996741
+      },
+      {
+        "bytes": 18288,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_FF_Base.bin",
+        "writeStamp": 134416422596625866
+      },
+      {
+        "bytes": 29040,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_FF_Body.bin",
+        "writeStamp": 134416422596645963
+      },
+      {
+        "bytes": 100800,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_FF_Frame.bin",
+        "writeStamp": 134366090956875854
+      },
+      {
+        "bytes": 10752,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_RW_Arrow.bin",
+        "writeStamp": 134392066616046147
+      },
+      {
+        "bytes": 18288,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_RW_Base.bin",
+        "writeStamp": 134416422596671129
+      },
+      {
+        "bytes": 29040,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_RW_Body.bin",
+        "writeStamp": 134416422596691183
+      },
+      {
+        "bytes": 100800,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_RW_Frame.bin",
+        "writeStamp": 134366090956936443
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "10d1d4fc0f2f6210067eba54337ba4d9",
+    "source": "Asset/Model/MyGame/オブジェクト/時の足場/TimePlatform_RW_Arrow.gltf",
+    "sourceBytes": 1534,
+    "sourceExists": true,
+    "sourceWriteStamp": 134392066616046147,
+    "type": "model",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 52964,
+        "cacheWriteStamp": 134370112468945682,
+        "path": "AssetCache/SoundCache/85407bbc1066ced92bdf97b5ffc77e75_runtime.wav",
+        "sourceBytes": 52964,
+        "sourceWriteStamp": 134370112468945682,
+        "validationDependencies": [],
+        "validationToken": "7538e4d344a2c1a9",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "85407bbc1066ced92bdf97b5ffc77e75",
+    "source": "Asset/Sound/SE/UI/pause_open.wav",
+    "sourceBytes": 52964,
+    "sourceExists": true,
+    "sourceWriteStamp": 134370112468945682,
+    "type": "sound",
+    "version": 1
+  }
+}

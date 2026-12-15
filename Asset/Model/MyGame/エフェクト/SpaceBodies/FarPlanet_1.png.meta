@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 699200,
+        "cacheWriteStamp": 134417676220046126,
+        "path": "AssetCache/TextureCache/1d3b3fd19bdb7486dde94c0de93e50fa_srgb.dds",
+        "sourceBytes": 68499,
+        "sourceWriteStamp": 134392254081279090,
+        "validationDependencies": [],
+        "validationToken": "3c1566f75836b49f",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "1d3b3fd19bdb7486dde94c0de93e50fa",
+    "source": "Asset/Model/MyGame/エフェクト/SpaceBodies/FarPlanet_1.png",
+    "sourceBytes": 68499,
+    "sourceExists": true,
+    "sourceWriteStamp": 134392254081279090,
+    "type": "texture",
+    "version": 1
+  }
+}

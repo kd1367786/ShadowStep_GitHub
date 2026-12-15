@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417667918281440,
+        "path": "AssetCache/TextureCache/dc32519fa229dea701f497a7d43fd9fb_linear.dds",
+        "sourceBytes": 268393,
+        "sourceWriteStamp": 134416422309618206,
+        "validationDependencies": [],
+        "validationToken": "7529b0f1363a8ca3",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417667794161923,
+        "path": "AssetCache/TextureCache/dc32519fa229dea701f497a7d43fd9fb_srgb.dds",
+        "sourceBytes": 268393,
+        "sourceWriteStamp": 134416422309618206,
+        "validationDependencies": [],
+        "validationToken": "7529b0f1363a8ca3",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "dc32519fa229dea701f497a7d43fd9fb",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2_BrickOldRound_depth.png",
+    "sourceBytes": 268393,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422309618206,
+    "type": "texture",
+    "version": 1
+  }
+}

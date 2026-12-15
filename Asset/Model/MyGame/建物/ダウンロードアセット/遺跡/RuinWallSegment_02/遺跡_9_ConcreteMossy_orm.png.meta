@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417678516419126,
+        "path": "AssetCache/TextureCache/4ec75cd42ad83c97466b2cce5ebbbca2_linear.dds",
+        "sourceBytes": 280852,
+        "sourceWriteStamp": 134416422312131043,
+        "validationDependencies": [],
+        "validationToken": "aba6314e03b75bd4",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "4ec75cd42ad83c97466b2cce5ebbbca2",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_02/遺跡_9_ConcreteMossy_orm.png",
+    "sourceBytes": 280852,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422312131043,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 105884,
+        "cacheWriteStamp": 134370112466560633,
+        "path": "AssetCache/SoundCache/178618ced7c2be9af393a178ec13ca22_runtime.wav",
+        "sourceBytes": 105884,
+        "sourceWriteStamp": 134370112466560633,
+        "validationDependencies": [],
+        "validationToken": "c4238ab56319434f",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "178618ced7c2be9af393a178ec13ca22",
+    "source": "Asset/Sound/SE/Player/sun_burn.wav",
+    "sourceBytes": 105884,
+    "sourceExists": true,
+    "sourceWriteStamp": 134370112466560633,
+    "type": "sound",
+    "version": 1
+  }
+}

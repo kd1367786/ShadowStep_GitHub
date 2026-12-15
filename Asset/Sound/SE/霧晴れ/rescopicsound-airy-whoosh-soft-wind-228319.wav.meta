@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 608334,
+        "cacheWriteStamp": 134321806060368666,
+        "path": "AssetCache/SoundCache/fb2039273f4e9f1431b0f8b149e0f9fb_runtime.wav",
+        "sourceBytes": 608334,
+        "sourceWriteStamp": 134321806060368666,
+        "validationDependencies": [],
+        "validationToken": "729c497fb4f92dd7",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "fb2039273f4e9f1431b0f8b149e0f9fb",
+    "source": "Asset/Sound/SE/霧晴れ/rescopicsound-airy-whoosh-soft-wind-228319.wav",
+    "sourceBytes": 608334,
+    "sourceExists": true,
+    "sourceWriteStamp": 134321806060368666,
+    "type": "sound",
+    "version": 1
+  }
+}

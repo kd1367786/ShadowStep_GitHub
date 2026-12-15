@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- D3D12 Agility SDK (NuGet)。描画に必要。EngineCore.vcxproj に直接書くと、
+       開けない項目としてソリューションエクスプローラーに出るため、ここへ分けている。 -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Direct3D.D3D12" Version="1.619.3" GeneratePathProperty="true" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

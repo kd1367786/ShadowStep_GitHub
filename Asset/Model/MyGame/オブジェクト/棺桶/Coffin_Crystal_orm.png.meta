@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 349652,
+        "cacheWriteStamp": 134417667786227897,
+        "path": "AssetCache/TextureCache/6b5ce35b3ac068b9b4b426abb5f9bf71_linear.dds",
+        "sourceBytes": 92867,
+        "sourceWriteStamp": 134416422291895531,
+        "validationDependencies": [],
+        "validationToken": "3f92f56c2c30fe3c",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "6b5ce35b3ac068b9b4b426abb5f9bf71",
+    "source": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_Crystal_orm.png",
+    "sourceBytes": 92867,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422291895531,
+    "type": "texture",
+    "version": 1
+  }
+}

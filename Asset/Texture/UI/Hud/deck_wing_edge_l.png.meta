@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 349680,
+        "cacheWriteStamp": 134417667963159002,
+        "path": "AssetCache/TextureCache/eb9edefe0c4c8b9f7d4fccc667e36d72_srgb.dds",
+        "sourceBytes": 3663,
+        "sourceWriteStamp": 134365168573572081,
+        "validationDependencies": [],
+        "validationToken": "195098cda4076f71",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "eb9edefe0c4c8b9f7d4fccc667e36d72",
+    "source": "Asset/Texture/UI/Hud/deck_wing_edge_l.png",
+    "sourceBytes": 3663,
+    "sourceExists": true,
+    "sourceWriteStamp": 134365168573572081,
+    "type": "texture",
+    "version": 1
+  }
+}

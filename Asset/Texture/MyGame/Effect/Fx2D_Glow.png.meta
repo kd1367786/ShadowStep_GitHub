@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667980485098,
+        "path": "AssetCache/TextureCache/9057397594f239e4159ab1cb87f4274a_srgb.dds",
+        "sourceBytes": 5769,
+        "sourceWriteStamp": 134351270590467109,
+        "validationDependencies": [],
+        "validationToken": "6f155f2a05cfba43",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "9057397594f239e4159ab1cb87f4274a",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_Glow.png",
+    "sourceBytes": 5769,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351270590467109,
+    "type": "texture",
+    "version": 1
+  }
+}

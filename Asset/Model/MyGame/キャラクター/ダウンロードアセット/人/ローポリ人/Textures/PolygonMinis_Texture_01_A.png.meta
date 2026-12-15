@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 5592552,
+        "cacheWriteStamp": 134370757224489789,
+        "path": "AssetCache/TextureCache/84789a8c701db79cab5a6a1ed2c9fabe_srgb.dds",
+        "sourceBytes": 64284,
+        "sourceWriteStamp": 134287338754840302,
+        "validationDependencies": [],
+        "validationToken": "1b72fc5e41479b51",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "84789a8c701db79cab5a6a1ed2c9fabe",
+    "source": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/Textures/PolygonMinis_Texture_01_A.png",
+    "sourceBytes": 64284,
+    "sourceExists": true,
+    "sourceWriteStamp": 134287338754840302,
+    "type": "texture",
+    "version": 1
+  }
+}

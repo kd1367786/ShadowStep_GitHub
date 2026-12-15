@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 4915200,
+        "cacheWriteStamp": 134417667851415282,
+        "path": "AssetCache/TextureCache/c54ba8954e88b14d3cab3e864f650252_srgb.dds",
+        "sourceBytes": 4994,
+        "sourceWriteStamp": 134130030680000000,
+        "validationDependencies": [],
+        "validationToken": "aa4ba398e2792791",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c54ba8954e88b14d3cab3e864f650252",
+    "source": "Asset/Texture/TitleBlack.png",
+    "sourceBytes": 4994,
+    "sourceExists": true,
+    "sourceWriteStamp": 134130030680000000,
+    "type": "texture",
+    "version": 1
+  }
+}

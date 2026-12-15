@@ -1,0 +1,97 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 42,
+        "cacheWriteStamp": 134417678530070031,
+        "path": "AssetCache/AnimationImportCache/aa834c3ade5534f601f25ee4063285e6.animcache",
+        "sourceBytes": 2683,
+        "sourceWriteStamp": 134416422597429842,
+        "validationDependencies": [
+          {
+            "bytes": 840,
+            "exists": true,
+            "path": "Asset/Model/新規追加/Billding/Scaffold/足場.bin",
+            "writeStamp": 134335653590123999
+          }
+        ],
+        "validationToken": "a4166d82ba56eb84",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 3590,
+        "cacheWriteStamp": 134417678530186678,
+        "path": "AssetCache/ModelCpuCache/aa834c3ade5534f601f25ee4063285e6.modelcpu",
+        "sourceBytes": 2683,
+        "sourceWriteStamp": 134416422597429842,
+        "validationDependencies": [
+          {
+            "bytes": 840,
+            "exists": true,
+            "path": "Asset/Model/新規追加/Billding/Scaffold/足場.bin",
+            "writeStamp": 134335653590123999
+          }
+        ],
+        "validationToken": "a4166d82ba56eb84",
+        "version": 4
+      },
+      "static-collider-skinned": {
+        "cacheBytes": 448,
+        "cacheWriteStamp": 134417678537707817,
+        "path": "AssetCache/StaticColliderCache/7c07d02eb866c3f0.tricache",
+        "sourceBytes": 2683,
+        "sourceWriteStamp": 134416422597429842,
+        "validationDependencies": [
+          {
+            "bytes": 840,
+            "exists": true,
+            "path": "Asset/Model/新規追加/Billding/Scaffold/足場.bin",
+            "writeStamp": 134335653590123999
+          }
+        ],
+        "validationToken": "a4166d82ba56eb84",
+        "version": 1
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 840,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Billding/Scaffold/足場.bin",
+        "writeStamp": 134335653590123999
+      },
+      {
+        "bytes": 587131,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Billding/Scaffold/足場.png",
+        "writeStamp": 134416422329714369
+      },
+      {
+        "bytes": 1428012,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Billding/Scaffold/足場_normal.png",
+        "writeStamp": 134416422312954867
+      },
+      {
+        "bytes": 287347,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Billding/Scaffold/足場_depth.png",
+        "writeStamp": 134416422312964859
+      },
+      {
+        "bytes": 300399,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Billding/Scaffold/足場_orm.png",
+        "writeStamp": 134416422312964859
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "aa834c3ade5534f601f25ee4063285e6",
+    "source": "Asset/Model/新規追加/Billding/Scaffold/足場.gltf",
+    "sourceBytes": 2683,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422597429842,
+    "type": "model",
+    "version": 1
+  }
+}

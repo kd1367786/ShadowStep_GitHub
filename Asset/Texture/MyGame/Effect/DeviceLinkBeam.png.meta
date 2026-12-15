@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 2896,
+        "cacheWriteStamp": 134417667980364962,
+        "path": "AssetCache/TextureCache/19a7b059c9f2747dc37472ec68e43fd0_srgb.dds",
+        "sourceBytes": 379,
+        "sourceWriteStamp": 134335625478663189,
+        "validationDependencies": [],
+        "validationToken": "404f61942e200bad",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "19a7b059c9f2747dc37472ec68e43fd0",
+    "source": "Asset/Texture/MyGame/Effect/DeviceLinkBeam.png",
+    "sourceBytes": 379,
+    "sourceExists": true,
+    "sourceWriteStamp": 134335625478663189,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667961375673,
+        "path": "AssetCache/TextureCache/b0c1e9f2c2cd4dca90f559dabe4e0ab1_srgb.dds",
+        "sourceBytes": 1586,
+        "sourceWriteStamp": 134351609982530298,
+        "validationDependencies": [],
+        "validationToken": "b18d369ebe918f18",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "b0c1e9f2c2cd4dca90f559dabe4e0ab1",
+    "source": "Asset/Texture/UI/Settings/chevron.png",
+    "sourceBytes": 1586,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351609982530298,
+    "type": "texture",
+    "version": 1
+  }
+}

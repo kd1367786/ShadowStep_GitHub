@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417668022381564,
+        "path": "AssetCache/TextureCache/af162de096933c4455dd95a74c4a667d_srgb.dds",
+        "sourceBytes": 5849,
+        "sourceWriteStamp": 134395233338413801,
+        "validationDependencies": [],
+        "validationToken": "be0c9aa1a2a86bf0",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "af162de096933c4455dd95a74c4a667d",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_KeyIcon.png",
+    "sourceBytes": 5849,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395233338413801,
+    "type": "texture",
+    "version": 1
+  }
+}

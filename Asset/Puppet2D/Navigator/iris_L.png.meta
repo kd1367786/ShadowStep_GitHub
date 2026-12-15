@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 43980,
+        "cacheWriteStamp": 134399242972812414,
+        "path": "AssetCache/TextureCache/c0756cbb0618cf35a06cb338b5466781_srgb.dds",
+        "sourceBytes": 3118,
+        "sourceWriteStamp": 134399238207856367,
+        "validationDependencies": [],
+        "validationToken": "64a70d9aa486a0e5",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c0756cbb0618cf35a06cb338b5466781",
+    "source": "Asset/Puppet2D/Navigator/iris_L.png",
+    "sourceBytes": 3118,
+    "sourceExists": true,
+    "sourceWriteStamp": 134399238207856367,
+    "type": "texture",
+    "version": 1
+  }
+}

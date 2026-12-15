@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 19092,
+        "cacheWriteStamp": 134399242973581171,
+        "path": "AssetCache/TextureCache/3f609d38822fbbc314b91128cda17371_srgb.dds",
+        "sourceBytes": 645,
+        "sourceWriteStamp": 134399238339036695,
+        "validationDependencies": [],
+        "validationToken": "4442f1c1dfe88dd9",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "3f609d38822fbbc314b91128cda17371",
+    "source": "Asset/Puppet2D/Navigator/eye_closed_R.png",
+    "sourceBytes": 645,
+    "sourceExists": true,
+    "sourceWriteStamp": 134399238339036695,
+    "type": "texture",
+    "version": 1
+  }
+}

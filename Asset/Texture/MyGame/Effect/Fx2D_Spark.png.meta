@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417668023944254,
+        "path": "AssetCache/TextureCache/9fdd727c1b53d4845b053f09b8527231_srgb.dds",
+        "sourceBytes": 2136,
+        "sourceWriteStamp": 134395233340994701,
+        "validationDependencies": [],
+        "validationToken": "da07f804a9f51741",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "9fdd727c1b53d4845b053f09b8527231",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_Spark.png",
+    "sourceBytes": 2136,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395233340994701,
+    "type": "texture",
+    "version": 1
+  }
+}

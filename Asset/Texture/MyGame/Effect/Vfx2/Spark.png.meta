@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667978081776,
+        "path": "AssetCache/TextureCache/6d66b13f4281d5a18563596737a7d3f3_srgb.dds",
+        "sourceBytes": 1580,
+        "sourceWriteStamp": 134395245923811264,
+        "validationDependencies": [],
+        "validationToken": "22342ee4b9d644d9",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "6d66b13f4281d5a18563596737a7d3f3",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/Spark.png",
+    "sourceBytes": 1580,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245923811264,
+    "type": "texture",
+    "version": 1
+  }
+}

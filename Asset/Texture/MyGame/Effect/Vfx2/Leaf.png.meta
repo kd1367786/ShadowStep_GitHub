@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667976182780,
+        "path": "AssetCache/TextureCache/0be634577cd8a165513efc45acae0745_srgb.dds",
+        "sourceBytes": 6074,
+        "sourceWriteStamp": 134395245920583457,
+        "validationDependencies": [],
+        "validationToken": "5ec4a8797e31ea26",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "0be634577cd8a165513efc45acae0745",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/Leaf.png",
+    "sourceBytes": 6074,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245920583457,
+    "type": "texture",
+    "version": 1
+  }
+}

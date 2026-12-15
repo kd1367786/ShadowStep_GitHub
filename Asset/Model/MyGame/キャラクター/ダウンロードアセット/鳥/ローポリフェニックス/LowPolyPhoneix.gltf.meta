@@ -1,0 +1,80 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 235102,
+        "cacheWriteStamp": 134370758038056549,
+        "path": "AssetCache/AnimationImportCache/c912ec0e894dd8f7cff8b0996636ddca.animcache",
+        "sourceBytes": 484200,
+        "sourceWriteStamp": 134284747892865902,
+        "validationDependencies": [
+          {
+            "bytes": 446828,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/鳥/ローポリフェニックス/LowPolyPhoneix.bin",
+            "writeStamp": 134284747891844897
+          },
+          {
+            "bytes": 966920,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/鳥/ローポリフェニックス/scene.bin",
+            "writeStamp": 134284702442273930
+          }
+        ],
+        "validationToken": "48ea757a60baab3a",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 544883,
+        "cacheWriteStamp": 134370758038141645,
+        "path": "AssetCache/ModelCpuCache/c912ec0e894dd8f7cff8b0996636ddca.modelcpu",
+        "sourceBytes": 484200,
+        "sourceWriteStamp": 134284747892865902,
+        "validationDependencies": [
+          {
+            "bytes": 446828,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/鳥/ローポリフェニックス/LowPolyPhoneix.bin",
+            "writeStamp": 134284747891844897
+          },
+          {
+            "bytes": 966920,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/鳥/ローポリフェニックス/scene.bin",
+            "writeStamp": 134284702442273930
+          }
+        ],
+        "validationToken": "48ea757a60baab3a",
+        "version": 3
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 446828,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/鳥/ローポリフェニックス/LowPolyPhoneix.bin",
+        "writeStamp": 134284747891844897
+      },
+      {
+        "bytes": 966920,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/鳥/ローポリフェニックス/scene.bin",
+        "writeStamp": 134284702442273930
+      },
+      {
+        "bytes": 637376,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/鳥/ローポリフェニックス/textures/mat_phoenix_baseColor.png",
+        "writeStamp": 134284702442592166
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "c912ec0e894dd8f7cff8b0996636ddca",
+    "source": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/鳥/ローポリフェニックス/LowPolyPhoneix.gltf",
+    "sourceBytes": 484200,
+    "sourceExists": true,
+    "sourceWriteStamp": 134284747892865902,
+    "type": "model",
+    "version": 1
+  }
+}

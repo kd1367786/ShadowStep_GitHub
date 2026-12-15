@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 22369768,
+        "cacheWriteStamp": 134417667846617712,
+        "path": "AssetCache/TextureCache/4b0927af217b8b84e3ad4ddfd6f29714_srgb.dds",
+        "sourceBytes": 4158087,
+        "sourceWriteStamp": 134250224489196139,
+        "validationDependencies": [],
+        "validationToken": "8df3bf4226145562",
+        "version": 2
+      },
+      "terrain-rgba8": {
+        "cacheBytes": 16777248,
+        "cacheWriteStamp": 134363967518872359,
+        "path": "AssetCache/TerrainTextureCpuCache/4b0927af217b8b84e3ad4ddfd6f29714_rgba8.tcpu",
+        "sourceBytes": 4158087,
+        "sourceWriteStamp": 134250224489196139,
+        "validationDependencies": [],
+        "validationToken": "27a6af19c84ce4a2",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "4b0927af217b8b84e3ad4ddfd6f29714",
+    "source": "Asset/Model/MyGame/環境/ダウンロードアセット/Village/2d/textures/T_ENV_TERRAIN_grass_01_BC.png",
+    "sourceBytes": 4158087,
+    "sourceExists": true,
+    "sourceWriteStamp": 134250224489196139,
+    "type": "texture",
+    "version": 1
+  }
+}

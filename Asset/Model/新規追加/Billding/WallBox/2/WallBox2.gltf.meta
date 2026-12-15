@@ -1,0 +1,97 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 65,
+        "cacheWriteStamp": 134417676210797019,
+        "path": "AssetCache/AnimationImportCache/0dd00c44d13df9621184f48a8f747976.animcache",
+        "sourceBytes": 4261,
+        "sourceWriteStamp": 134416422597439853,
+        "validationDependencies": [
+          {
+            "bytes": 14140,
+            "exists": true,
+            "path": "Asset/Model/新規追加/Billding/WallBox/2/WallBox2.bin",
+            "writeStamp": 134335686733220477
+          }
+        ],
+        "validationToken": "9e210da446eda101",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 42270,
+        "cacheWriteStamp": 134417676210907423,
+        "path": "AssetCache/ModelCpuCache/0dd00c44d13df9621184f48a8f747976.modelcpu",
+        "sourceBytes": 4261,
+        "sourceWriteStamp": 134416422597439853,
+        "validationDependencies": [
+          {
+            "bytes": 14140,
+            "exists": true,
+            "path": "Asset/Model/新規追加/Billding/WallBox/2/WallBox2.bin",
+            "writeStamp": 134335686733220477
+          }
+        ],
+        "validationToken": "9e210da446eda101",
+        "version": 4
+      },
+      "static-collider-skinned": {
+        "cacheBytes": 7648,
+        "cacheWriteStamp": 134417678866445344,
+        "path": "AssetCache/StaticColliderCache/c4ecd6ba9945cd1e.tricache",
+        "sourceBytes": 4261,
+        "sourceWriteStamp": 134416422597439853,
+        "validationDependencies": [
+          {
+            "bytes": 14140,
+            "exists": true,
+            "path": "Asset/Model/新規追加/Billding/WallBox/2/WallBox2.bin",
+            "writeStamp": 134335686733220477
+          }
+        ],
+        "validationToken": "9e210da446eda101",
+        "version": 1
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 14140,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Billding/WallBox/2/WallBox2.bin",
+        "writeStamp": 134335686733220477
+      },
+      {
+        "bytes": 587131,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Billding/WallBox/2/WallBox2.png",
+        "writeStamp": 134416422330175118
+      },
+      {
+        "bytes": 1428012,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Billding/WallBox/2/WallBox2_normal.png",
+        "writeStamp": 134416422312980096
+      },
+      {
+        "bytes": 287347,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Billding/WallBox/2/WallBox2_depth.png",
+        "writeStamp": 134416422312990099
+      },
+      {
+        "bytes": 300399,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Billding/WallBox/2/WallBox2_orm.png",
+        "writeStamp": 134416422312980096
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "0dd00c44d13df9621184f48a8f747976",
+    "source": "Asset/Model/新規追加/Billding/WallBox/2/WallBox2.gltf",
+    "sourceBytes": 4261,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422597439853,
+    "type": "model",
+    "version": 1
+  }
+}

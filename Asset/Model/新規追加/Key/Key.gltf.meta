@@ -1,0 +1,80 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 37,
+        "cacheWriteStamp": 134417676212009398,
+        "path": "AssetCache/AnimationImportCache/9dca799f1b6cb7d59b140c70e08f7240.animcache",
+        "sourceBytes": 2883,
+        "sourceWriteStamp": 134416422597505111,
+        "validationDependencies": [
+          {
+            "bytes": 47552,
+            "exists": true,
+            "path": "Asset/Model/新規追加/Key/Key.bin",
+            "writeStamp": 134416422597505111
+          }
+        ],
+        "validationToken": "f459c02f5193e5d1",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 127179,
+        "cacheWriteStamp": 134417676212124666,
+        "path": "AssetCache/ModelCpuCache/9dca799f1b6cb7d59b140c70e08f7240.modelcpu",
+        "sourceBytes": 2883,
+        "sourceWriteStamp": 134416422597505111,
+        "validationDependencies": [
+          {
+            "bytes": 47552,
+            "exists": true,
+            "path": "Asset/Model/新規追加/Key/Key.bin",
+            "writeStamp": 134416422597505111
+          }
+        ],
+        "validationToken": "f459c02f5193e5d1",
+        "version": 4
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 47552,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Key/Key.bin",
+        "writeStamp": 134416422597505111
+      },
+      {
+        "bytes": 107881,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Key/Key.png",
+        "writeStamp": 134416422314211995
+      },
+      {
+        "bytes": 287832,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Key/Key_normal.png",
+        "writeStamp": 134416422315871619
+      },
+      {
+        "bytes": 55976,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Key/Key_depth.png",
+        "writeStamp": 134416422316265755
+      },
+      {
+        "bytes": 98377,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Key/Key_orm.png",
+        "writeStamp": 134416422316140600
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "9dca799f1b6cb7d59b140c70e08f7240",
+    "source": "Asset/Model/新規追加/Key/Key.gltf",
+    "sourceBytes": 2883,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422597505111,
+    "type": "model",
+    "version": 1
+  }
+}

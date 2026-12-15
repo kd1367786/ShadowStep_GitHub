@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417667814652128,
+        "path": "AssetCache/TextureCache/d26ee197baa212242555311f964be44a_linear.dds",
+        "sourceBytes": 336383,
+        "sourceWriteStamp": 134416422312819711,
+        "validationDependencies": [],
+        "validationToken": "b1287537448b369c",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "d26ee197baa212242555311f964be44a",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_BrickRoundGrass_orm.png",
+    "sourceBytes": 336383,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422312819711,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 5592532,
+        "cacheWriteStamp": 134417667802756557,
+        "path": "AssetCache/TextureCache/5c9f68db867d4d130b87af2ede6e29a1_linear.dds",
+        "sourceBytes": 1251951,
+        "sourceWriteStamp": 134416422310949343,
+        "validationDependencies": [],
+        "validationToken": "77efd418f05b4ec0",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "5c9f68db867d4d130b87af2ede6e29a1",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RomanTypeCol_01/遺跡_5_normal.png",
+    "sourceBytes": 1251951,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422310949343,
+    "type": "texture",
+    "version": 1
+  }
+}

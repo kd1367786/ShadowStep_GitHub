@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 282284,
+        "cacheWriteStamp": 134370112468290067,
+        "path": "AssetCache/SoundCache/d0bafa8dc7c1abc93e34efdb4b3f256c_runtime.wav",
+        "sourceBytes": 282284,
+        "sourceWriteStamp": 134370112468290067,
+        "validationDependencies": [],
+        "validationToken": "f24fe47629b5fe49",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "d0bafa8dc7c1abc93e34efdb4b3f256c",
+    "source": "Asset/Sound/SE/Gimmick/checkpoint.wav",
+    "sourceBytes": 282284,
+    "sourceExists": true,
+    "sourceWriteStamp": 134370112468290067,
+    "type": "sound",
+    "version": 1
+  }
+}

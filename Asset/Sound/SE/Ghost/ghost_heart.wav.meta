@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 79424,
+        "cacheWriteStamp": 134398993047218685,
+        "path": "AssetCache/SoundCache/49e129a588e129e624a24a25ccee3225_runtime.wav",
+        "sourceBytes": 79424,
+        "sourceWriteStamp": 134398993047218685,
+        "validationDependencies": [],
+        "validationToken": "f590308364f7e548",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "49e129a588e129e624a24a25ccee3225",
+    "source": "Asset/Sound/SE/Ghost/ghost_heart.wav",
+    "sourceBytes": 79424,
+    "sourceExists": true,
+    "sourceWriteStamp": 134398993047218685,
+    "type": "sound",
+    "version": 1
+  }
+}

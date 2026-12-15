@@ -1,0 +1,47 @@
+#include "Pch.h"
+#include "{{NAME}}.h"
+
+namespace {{NS}}
+{
+	static constexpr const char* kTypeKey = HOTRELOAD_TYPE_KEY({{NAME}});
+
+	static void InstallFeature(ECS::World& world)
+	{
+		world.AddSystem<{{NAME}}>();
+	}
+
+	static void Cmd_Rebuild(HotReload::HostContext& host, HotReload::SceneContext& scene)
+	{
+		if (host.RebuildScenePipelines) host.RebuildScenePipelines(scene);
+		if (host.Log)
+		{
+			const std::string message = HotReload::MakeCommandLabel(kTypeKey, ": rebuild requested");
+			host.Log(message.c_str());
+		}
+	}
+}
+
+void ECS::{{NAME}}::Update(ECS::World& world, float dt)
+{
+	(void)world;
+	(void)dt;
+	// TODO: world.View<...>() / world.Get<...>() の処理をここに追加する。
+}
+
+void Register_{{NAME}}(HotReload::HostContext& host, HotReload::SceneContext& scene)
+{
+	bool registered = false;
+	if (host.RegisterEcsInstaller)
+	{
+		registered = HOTRELOAD_REGISTER_ECS_INSTALLER_AUTO(host, "Default", {{NAME}}, 1000, &{{NS}}::InstallFeature);
+	}
+	(void)scene; // pipeline rebuild は DllManager がロード完了後に1回だけ行う。
+	HOTRELOAD_REGISTER_REBUILD_COMMAND_AUTO(host, {{NAME}}, &{{NS}}::Cmd_Rebuild);
+	if (host.Log)
+	{
+		const std::string message = registered
+			? HotReload::MakePrefixedLabel("Registered generated ECS system: ", {{NS}}::kTypeKey)
+			: std::string("RegisterEcsInstaller unavailable or failed");
+		host.Log(message.c_str());
+	}
+}

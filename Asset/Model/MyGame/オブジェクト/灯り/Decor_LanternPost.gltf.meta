@@ -1,0 +1,158 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 50,
+        "cacheWriteStamp": 134417667933734760,
+        "path": "AssetCache/AnimationImportCache/a8ede6fb2dad3b846e727c45853a7be2.animcache",
+        "sourceBytes": 6108,
+        "sourceWriteStamp": 134416422596927239,
+        "validationDependencies": [
+          {
+            "bytes": 15984,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_Crystal.bin",
+            "writeStamp": 134416422596957245
+          },
+          {
+            "bytes": 20832,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_LanternPost.bin",
+            "writeStamp": 134416422596917239
+          },
+          {
+            "bytes": 12624,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_LanternSmall.bin",
+            "writeStamp": 134416422596937199
+          },
+          {
+            "bytes": 47040,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_Wisp.bin",
+            "writeStamp": 134405376517975182
+          }
+        ],
+        "validationToken": "a4c19ec82b9921b3",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 62470,
+        "cacheWriteStamp": 134417667933904545,
+        "path": "AssetCache/ModelCpuCache/a8ede6fb2dad3b846e727c45853a7be2.modelcpu",
+        "sourceBytes": 6108,
+        "sourceWriteStamp": 134416422596927239,
+        "validationDependencies": [
+          {
+            "bytes": 15984,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_Crystal.bin",
+            "writeStamp": 134416422596957245
+          },
+          {
+            "bytes": 20832,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_LanternPost.bin",
+            "writeStamp": 134416422596917239
+          },
+          {
+            "bytes": 12624,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_LanternSmall.bin",
+            "writeStamp": 134416422596937199
+          },
+          {
+            "bytes": 47040,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_Wisp.bin",
+            "writeStamp": 134405376517975182
+          }
+        ],
+        "validationToken": "a4c19ec82b9921b3",
+        "version": 4
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 15984,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_Crystal.bin",
+        "writeStamp": 134416422596957245
+      },
+      {
+        "bytes": 20832,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_LanternPost.bin",
+        "writeStamp": 134416422596917239
+      },
+      {
+        "bytes": 12624,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_LanternSmall.bin",
+        "writeStamp": 134416422596937199
+      },
+      {
+        "bytes": 47040,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_Wisp.bin",
+        "writeStamp": 134405376517975182
+      },
+      {
+        "bytes": 107881,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/HammeredMetal.png",
+        "writeStamp": 134416422300599253
+      },
+      {
+        "bytes": 287832,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/HammeredMetal_normal.png",
+        "writeStamp": 134416422302252611
+      },
+      {
+        "bytes": 55976,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/HammeredMetal_depth.png",
+        "writeStamp": 134416422302649384
+      },
+      {
+        "bytes": 98377,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/HammeredMetal_orm.png",
+        "writeStamp": 134416422302513932
+      },
+      {
+        "bytes": 856713,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/Rock.png",
+        "writeStamp": 134416422302837562
+      },
+      {
+        "bytes": 1832696,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/Rock_normal.png",
+        "writeStamp": 134416422302977899
+      },
+      {
+        "bytes": 244271,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/Rock_depth.png",
+        "writeStamp": 134416422303223575
+      },
+      {
+        "bytes": 386489,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/Rock_orm.png",
+        "writeStamp": 134416422303108371
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "a8ede6fb2dad3b846e727c45853a7be2",
+    "source": "Asset/Model/MyGame/オブジェクト/灯り/Decor_LanternPost.gltf",
+    "sourceBytes": 6108,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422596927239,
+    "type": "model",
+    "version": 1
+  }
+}

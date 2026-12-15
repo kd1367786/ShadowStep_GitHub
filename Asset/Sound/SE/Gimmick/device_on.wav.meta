@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 176444,
+        "cacheWriteStamp": 134370112467832387,
+        "path": "AssetCache/SoundCache/973fb924441662c2869425c375331179_runtime.wav",
+        "sourceBytes": 176444,
+        "sourceWriteStamp": 134370112467832387,
+        "validationDependencies": [],
+        "validationToken": "31755e6d694649f9",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "973fb924441662c2869425c375331179",
+    "source": "Asset/Sound/SE/Gimmick/device_on.wav",
+    "sourceBytes": 176444,
+    "sourceExists": true,
+    "sourceWriteStamp": 134370112467832387,
+    "type": "sound",
+    "version": 1
+  }
+}

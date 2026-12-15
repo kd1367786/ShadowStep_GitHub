@@ -1,0 +1,322 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.1.18",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    7
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "detail100"
+  },
+  {
+   "name": "detail200"
+  },
+  {
+   "mesh": 0,
+   "name": "PillarSegmentOne100",
+   "scale": [
+    0.2305275946855545,
+    0.2305275946855545,
+    0.2305275946855545
+   ],
+   "translation": [
+    -0.04601963609457016,
+    0.008661463856697083,
+    0.057877540588378906
+   ]
+  },
+  {
+   "mesh": 1,
+   "name": "PillarSegmentOne200",
+   "scale": [
+    0.2305275946855545,
+    0.2305275946855545,
+    0.2305275946855545
+   ],
+   "translation": [
+    -0.04601963609457016,
+    0.008661463856697083,
+    0.057877540588378906
+   ]
+  },
+  {
+   "children": [
+    2,
+    3
+   ],
+   "name": "Start01"
+  },
+  {
+   "children": [
+    0,
+    1,
+    4
+   ],
+   "name": "Base01",
+   "rotation": [
+    -0.70710688829422,
+    0,
+    0,
+    0.7071066498756409
+   ],
+   "translation": [
+    0.023151280358433723,
+    0,
+    -0.023130889981985092
+   ]
+  },
+  {
+   "name": "EnvironmentAmbientLight",
+   "rotation": [
+    -0.70710688829422,
+    0,
+    0,
+    0.7071066498756409
+   ]
+  },
+  {
+   "children": [
+    5,
+    6
+   ],
+   "name": "PillarSegment_01"
+  }
+ ],
+ "materials": [
+  {
+   "name": "ConCreteRuff1",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 3,
+     "heightScale": 0.006,
+     "maxOffset": 0.015,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": "PillarSegmentOne100",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "PillarSegmentOne200",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  }
+ ],
+ "images": [
+  {
+   "uri": "遺跡_3.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_3_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_3_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_3_depth.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 344,
+   "max": [
+    3,
+    2.8531699180603027,
+    21.866329193115234
+   ],
+   "min": [
+    -3,
+    -2.8531699180603027,
+    0
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 344,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 344,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 438,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 649,
+   "max": [
+    3,
+    2.8531699180603027,
+    21.866329193115234
+   ],
+   "min": [
+    -3,
+    -2.8531699180603027,
+    0
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 649,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 649,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 888,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 4128,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 4128,
+   "byteOffset": 4128,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 2752,
+   "byteOffset": 8256,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 876,
+   "byteOffset": 11008,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 7788,
+   "byteOffset": 11884,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 7788,
+   "byteOffset": 19672,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 5192,
+   "byteOffset": 27460,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1776,
+   "byteOffset": 32652,
+   "target": 34963
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 34428,
+   "uri": "%E9%81%BA%E8%B7%A1_3.bin"
+  }
+ ]
+}

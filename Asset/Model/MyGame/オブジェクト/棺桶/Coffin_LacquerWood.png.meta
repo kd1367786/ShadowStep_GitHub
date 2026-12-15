@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 5592552,
+        "cacheWriteStamp": 134417667781539604,
+        "path": "AssetCache/TextureCache/d68bad8705a2ca844ec174a605f70c47_srgb.dds",
+        "sourceBytes": 549710,
+        "sourceWriteStamp": 134416422295395261,
+        "validationDependencies": [],
+        "validationToken": "123a23b2624b3ad7",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "d68bad8705a2ca844ec174a605f70c47",
+    "source": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_LacquerWood.png",
+    "sourceBytes": 549710,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422295395261,
+    "type": "texture",
+    "version": 1
+  }
+}

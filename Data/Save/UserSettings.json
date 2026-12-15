@@ -1,0 +1,41 @@
+{
+  "camera": {
+    "fovOffset": -0.0,
+    "invertX": false,
+    "invertY": false,
+    "sensitivity": 1.0,
+    "shake": 1.0
+  },
+  "display": {
+    "brightness": 1.0,
+    "frameRateLimit": 4,
+    "vsync": false,
+    "windowHeight": 1080,
+    "windowMode": 0,
+    "windowWidth": 1920
+  },
+  "game": {
+    "flashIntensity": 1.0,
+    "showFps": true
+  },
+  "graphics": {
+    "ambientOcclusion": false,
+    "frameGeneration": true,
+    "indirectLighting": false,
+    "preset": 4,
+    "rayTracedReflections": false,
+    "shadowQuality": 2,
+    "upscaling": 2,
+    "volumetricFog": true
+  },
+  "sound": {
+    "ambient": 1.0,
+    "bgm": 1.0,
+    "master": 1.0,
+    "mute": false,
+    "muteInBackground": false,
+    "se": 1.0,
+    "system": 1.0
+  },
+  "version": 3
+}

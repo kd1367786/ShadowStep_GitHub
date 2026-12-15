@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 136668,
+        "cacheWriteStamp": 134417667964939035,
+        "path": "AssetCache/TextureCache/382654d3cd77d8d44add39731a1da469_srgb.dds",
+        "sourceBytes": 10243,
+        "sourceWriteStamp": 134369424797098178,
+        "validationDependencies": [],
+        "validationToken": "38bd7c204ecc830d",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "382654d3cd77d8d44add39731a1da469",
+    "source": "Asset/Texture/UI/Hud/v2/disc.png",
+    "sourceBytes": 10243,
+    "sourceExists": true,
+    "sourceWriteStamp": 134369424797098178,
+    "type": "texture",
+    "version": 1
+  }
+}

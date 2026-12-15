@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 349652,
+        "cacheWriteStamp": 134417676211919037,
+        "path": "AssetCache/TextureCache/c16d9c65b5e9145d958fcd508994e2e8_linear.dds",
+        "sourceBytes": 55976,
+        "sourceWriteStamp": 134416422316265755,
+        "validationDependencies": [],
+        "validationToken": "a63f66bbf57c9667",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 349672,
+        "cacheWriteStamp": 134417676691741520,
+        "path": "AssetCache/TextureCache/c16d9c65b5e9145d958fcd508994e2e8_srgb.dds",
+        "sourceBytes": 55976,
+        "sourceWriteStamp": 134416422316265755,
+        "validationDependencies": [],
+        "validationToken": "a63f66bbf57c9667",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c16d9c65b5e9145d958fcd508994e2e8",
+    "source": "Asset/Model/新規追加/Key/Key_depth.png",
+    "sourceBytes": 55976,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422316265755,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417678390340937,
+        "path": "AssetCache/TextureCache/b6cab9e74bba09b669c46bf4e58aaf01_linear.dds",
+        "sourceBytes": 172565,
+        "sourceWriteStamp": 134416422308665400,
+        "validationDependencies": [],
+        "validationToken": "068bfc45cc5cd7a6",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "b6cab9e74bba09b669c46bf4e58aaf01",
+    "source": "Asset/Model/Demo/Dome_LacquerWood_orm.png",
+    "sourceBytes": 172565,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422308665400,
+    "type": "texture",
+    "version": 1
+  }
+}

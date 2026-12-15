@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 679184,
+        "cacheWriteStamp": 134355031451590426,
+        "path": "AssetCache/SoundCache/f173bd7790204f46be77bafa9a5fd469_runtime.wav",
+        "sourceBytes": 679184,
+        "sourceWriteStamp": 134355031451590426,
+        "validationDependencies": [],
+        "validationToken": "e43ef05ba4435b92",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "f173bd7790204f46be77bafa9a5fd469",
+    "source": "Asset/Sound/SE/時間操作/time_loop_pause.wav",
+    "sourceBytes": 679184,
+    "sourceExists": true,
+    "sourceWriteStamp": 134355031451590426,
+    "type": "sound",
+    "version": 1
+  }
+}

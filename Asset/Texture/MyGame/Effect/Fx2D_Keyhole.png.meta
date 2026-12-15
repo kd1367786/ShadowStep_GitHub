@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417668022246309,
+        "path": "AssetCache/TextureCache/4e9b40ed9598543f61aa37f19e3babe6_srgb.dds",
+        "sourceBytes": 7033,
+        "sourceWriteStamp": 134395233338599053,
+        "validationDependencies": [],
+        "validationToken": "9456dfcb0c606c4b",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "4e9b40ed9598543f61aa37f19e3babe6",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_Keyhole.png",
+    "sourceBytes": 7033,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395233338599053,
+    "type": "texture",
+    "version": 1
+  }
+}

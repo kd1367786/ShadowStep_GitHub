@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417667819853989,
+        "path": "AssetCache/TextureCache/60566227cf072e56386a2a582ed0f33a_srgb.dds",
+        "sourceBytes": 447235,
+        "sourceWriteStamp": 134416422329263913,
+        "validationDependencies": [],
+        "validationToken": "af5fdbf1204919c7",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "60566227cf072e56386a2a582ed0f33a",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_ConcreteMossy.png",
+    "sourceBytes": 447235,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422329263913,
+    "type": "texture",
+    "version": 1
+  }
+}

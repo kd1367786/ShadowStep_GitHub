@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667966302826,
+        "path": "AssetCache/TextureCache/876c834c95276f2d18006c74e5cd6ff5_srgb.dds",
+        "sourceBytes": 11805,
+        "sourceWriteStamp": 134398800003296230,
+        "validationDependencies": [],
+        "validationToken": "fea339ddb7ebd1dd",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "876c834c95276f2d18006c74e5cd6ff5",
+    "source": "Asset/Texture/UI/Pad/pad_menu.png",
+    "sourceBytes": 11805,
+    "sourceExists": true,
+    "sourceWriteStamp": 134398800003296230,
+    "type": "texture",
+    "version": 1
+  }
+}

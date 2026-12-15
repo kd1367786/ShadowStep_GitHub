@@ -1,0 +1,26 @@
+#pragma once
+#include "Framework/HotReload/HotReloadPluginGameObject.h"
+
+class ModelData;
+class Texture;
+
+class {{NAME}} : public GameObject
+{
+public:
+	{{NAME}}() = default;
+	~{{NAME}}() override = default;
+
+	void Init() override;
+	void Update() override;
+	void Draw() override;
+	void SaveData(Json& json) override;
+	void LoadData(Json& json) override;
+	void ExposeToEditor() override;
+
+private:
+	float m_moveSpeed = 1.0f;
+	// モデルを使う場合: std::shared_ptr<ModelData> m_modelData;
+	// モデルパス例: std::string m_modelPath = "Asset/Model/Chara/scene.gltf";
+};
+
+void Register_{{NAME}}(HotReload::HostContext& host, HotReload::SceneContext& scene);

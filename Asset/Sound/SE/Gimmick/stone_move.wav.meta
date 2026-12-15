@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 194084,
+        "cacheWriteStamp": 134370112468502831,
+        "path": "AssetCache/SoundCache/0ec730f4f8b8adfbe35525ee60709c17_runtime.wav",
+        "sourceBytes": 194084,
+        "sourceWriteStamp": 134370112468502831,
+        "validationDependencies": [],
+        "validationToken": "8b7680964ea02a3c",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "0ec730f4f8b8adfbe35525ee60709c17",
+    "source": "Asset/Sound/SE/Gimmick/stone_move.wav",
+    "sourceBytes": 194084,
+    "sourceExists": true,
+    "sourceWriteStamp": 134370112468502831,
+    "type": "sound",
+    "version": 1
+  }
+}

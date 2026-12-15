@@ -1,0 +1,92 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 2873069,
+        "cacheWriteStamp": 134370758034831539,
+        "path": "AssetCache/AnimationImportCache/58bdb152e9ddcb59e0f186f049368a00.animcache",
+        "sourceBytes": 3227916,
+        "sourceWriteStamp": 134300930829370990,
+        "validationDependencies": [
+          {
+            "bytes": 2120692,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/アニメーション/Animation_WeaponSockets.bin",
+            "writeStamp": 134300930829605980
+          },
+          {
+            "bytes": 2120692,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/アニメーション/Animation_統合済み.bin",
+            "writeStamp": 134287319619684507
+          },
+          {
+            "bytes": 1817008,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/アニメーション/animation統合_手座標追加.bin",
+            "writeStamp": 134305111723173205
+          }
+        ],
+        "validationToken": "d9ca7fcda5e3b36e",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 209635,
+        "cacheWriteStamp": 134370758034931579,
+        "path": "AssetCache/ModelCpuCache/58bdb152e9ddcb59e0f186f049368a00.modelcpu",
+        "sourceBytes": 3227916,
+        "sourceWriteStamp": 134300930829370990,
+        "validationDependencies": [
+          {
+            "bytes": 2120692,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/アニメーション/Animation_WeaponSockets.bin",
+            "writeStamp": 134300930829605980
+          },
+          {
+            "bytes": 2120692,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/アニメーション/Animation_統合済み.bin",
+            "writeStamp": 134287319619684507
+          },
+          {
+            "bytes": 1817008,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/アニメーション/animation統合_手座標追加.bin",
+            "writeStamp": 134305111723173205
+          }
+        ],
+        "validationToken": "d9ca7fcda5e3b36e",
+        "version": 3
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 2120692,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/アニメーション/Animation_WeaponSockets.bin",
+        "writeStamp": 134300930829605980
+      },
+      {
+        "bytes": 2120692,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/アニメーション/Animation_統合済み.bin",
+        "writeStamp": 134287319619684507
+      },
+      {
+        "bytes": 1817008,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/アニメーション/animation統合_手座標追加.bin",
+        "writeStamp": 134305111723173205
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "58bdb152e9ddcb59e0f186f049368a00",
+    "source": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/アニメーション/Animation_WeaponSockets.gltf",
+    "sourceBytes": 3227916,
+    "sourceExists": true,
+    "sourceWriteStamp": 134300930829370990,
+    "type": "model",
+    "version": 1
+  }
+}

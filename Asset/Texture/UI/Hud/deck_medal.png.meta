@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 349672,
+        "cacheWriteStamp": 134417667963722774,
+        "path": "AssetCache/TextureCache/1a44eda60bb6ca00126fa4d524d1a9d0_srgb.dds",
+        "sourceBytes": 14935,
+        "sourceWriteStamp": 134365168574072614,
+        "validationDependencies": [],
+        "validationToken": "6f59e706a8582693",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "1a44eda60bb6ca00126fa4d524d1a9d0",
+    "source": "Asset/Texture/UI/Hud/deck_medal.png",
+    "sourceBytes": 14935,
+    "sourceExists": true,
+    "sourceWriteStamp": 134365168574072614,
+    "type": "texture",
+    "version": 1
+  }
+}

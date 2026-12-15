@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417678392085739,
+        "path": "AssetCache/TextureCache/6f7ca0bacf6182c8730b666e0a726faf_linear.dds",
+        "sourceBytes": 244271,
+        "sourceWriteStamp": 134416422308698785,
+        "validationDependencies": [],
+        "validationToken": "4907e5a9f5c434fd",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417678387341670,
+        "path": "AssetCache/TextureCache/6f7ca0bacf6182c8730b666e0a726faf_srgb.dds",
+        "sourceBytes": 244271,
+        "sourceWriteStamp": 134416422308698785,
+        "validationDependencies": [],
+        "validationToken": "4907e5a9f5c434fd",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "6f7ca0bacf6182c8730b666e0a726faf",
+    "source": "Asset/Model/Demo/Dome_Rock_depth.png",
+    "sourceBytes": 244271,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422308698785,
+    "type": "texture",
+    "version": 1
+  }
+}

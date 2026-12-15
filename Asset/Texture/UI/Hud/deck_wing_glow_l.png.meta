@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 873960,
+        "cacheWriteStamp": 134417667963434653,
+        "path": "AssetCache/TextureCache/f03106b1969cb92e92d08b3043c546fd_srgb.dds",
+        "sourceBytes": 13718,
+        "sourceWriteStamp": 134365168573712847,
+        "validationDependencies": [],
+        "validationToken": "e618cf7399598693",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "f03106b1969cb92e92d08b3043c546fd",
+    "source": "Asset/Texture/UI/Hud/deck_wing_glow_l.png",
+    "sourceBytes": 13718,
+    "sourceExists": true,
+    "sourceWriteStamp": 134365168573712847,
+    "type": "texture",
+    "version": 1
+  }
+}

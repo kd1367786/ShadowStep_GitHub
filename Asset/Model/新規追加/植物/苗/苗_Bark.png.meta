@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 5592552,
+        "cacheWriteStamp": 134416422879099084,
+        "path": "AssetCache/TextureCache/b53c23dd09384fadcf18db15bda5c7ce_srgb.dds",
+        "sourceBytes": 694570,
+        "sourceWriteStamp": 134416422318125496,
+        "validationDependencies": [],
+        "validationToken": "b604175c8865ed2c",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "b53c23dd09384fadcf18db15bda5c7ce",
+    "source": "Asset/Model/新規追加/植物/苗/苗_Bark.png",
+    "sourceBytes": 0,
+    "sourceExists": false,
+    "sourceWriteStamp": 0,
+    "type": "texture",
+    "version": 1
+  }
+}

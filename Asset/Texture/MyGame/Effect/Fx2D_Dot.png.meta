@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667980968144,
+        "path": "AssetCache/TextureCache/3f18f4a892ac61663b15f98491a445de_srgb.dds",
+        "sourceBytes": 6390,
+        "sourceWriteStamp": 134351270579665997,
+        "validationDependencies": [],
+        "validationToken": "6e20b02b9a7c6ccf",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "3f18f4a892ac61663b15f98491a445de",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_Dot.png",
+    "sourceBytes": 6390,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351270579665997,
+    "type": "texture",
+    "version": 1
+  }
+}

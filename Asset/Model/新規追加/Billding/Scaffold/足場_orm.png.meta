@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417678521807211,
+        "path": "AssetCache/TextureCache/1f8d9c5659ed7093acb02f5ecbb87acb_linear.dds",
+        "sourceBytes": 300399,
+        "sourceWriteStamp": 134416422312964859,
+        "validationDependencies": [],
+        "validationToken": "6afe41201fb3004c",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "1f8d9c5659ed7093acb02f5ecbb87acb",
+    "source": "Asset/Model/新規追加/Billding/Scaffold/足場_orm.png",
+    "sourceBytes": 300399,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422312964859,
+    "type": "texture",
+    "version": 1
+  }
+}

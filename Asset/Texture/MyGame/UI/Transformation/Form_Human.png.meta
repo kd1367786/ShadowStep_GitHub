@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 349652,
+        "cacheWriteStamp": 134371087620144018,
+        "path": "AssetCache/TextureCache/aae43adc672324750b6b8850391169e5_linear.dds",
+        "sourceBytes": 95101,
+        "sourceWriteStamp": 134289321882860926,
+        "validationDependencies": [],
+        "validationToken": "eb68f5b0bf28c4d3",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "aae43adc672324750b6b8850391169e5",
+    "source": "Asset/Texture/MyGame/UI/Transformation/Form_Human.png",
+    "sourceBytes": 95101,
+    "sourceExists": true,
+    "sourceWriteStamp": 134289321882860926,
+    "type": "texture",
+    "version": 1
+  }
+}

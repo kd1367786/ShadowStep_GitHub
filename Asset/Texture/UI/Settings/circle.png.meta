@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667961776571,
+        "path": "AssetCache/TextureCache/0b81f6f854c8315a77ff4ca7720111d6_srgb.dds",
+        "sourceBytes": 2915,
+        "sourceWriteStamp": 134351609982500228,
+        "validationDependencies": [],
+        "validationToken": "79a4152d2df3b420",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "0b81f6f854c8315a77ff4ca7720111d6",
+    "source": "Asset/Texture/UI/Settings/circle.png",
+    "sourceBytes": 2915,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351609982500228,
+    "type": "texture",
+    "version": 1
+  }
+}

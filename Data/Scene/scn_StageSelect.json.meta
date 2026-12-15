@@ -1,0 +1,244 @@
+{
+  "assetDependencyCount": 34,
+  "assetMeta": {
+    "caches": {
+      "scene-runtime": {
+        "cacheBytes": 71281,
+        "cacheWriteStamp": 134414811000248978,
+        "path": "Data/Scene/scn_StageSelect.scene.bin",
+        "sourceBytes": 147211,
+        "sourceWriteStamp": 134414666431244318,
+        "validationDependencies": [],
+        "validationToken": "6383726ea7662855",
+        "version": 3
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 16444987,
+        "exists": true,
+        "path": "Asset/Environment/croud.hdr",
+        "writeStamp": 134226738217784722
+      },
+      {
+        "bytes": 16885830,
+        "exists": true,
+        "path": "Asset/Environment/qwantani_dusk_2_puresky_4k.hdr",
+        "writeStamp": 134226058798273196
+      },
+      {
+        "bytes": 12659983,
+        "exists": true,
+        "path": "Asset/Environment/test1.hdr",
+        "writeStamp": 134237284560974397
+      },
+      {
+        "bytes": 3873446,
+        "exists": true,
+        "path": "Asset/Environment/test_sunny1.hdr",
+        "writeStamp": 134230341529862180
+      },
+      {
+        "bytes": 4256744,
+        "exists": true,
+        "path": "Asset/Font/Kaisei_Opti/KaiseiOpti-Bold.ttf",
+        "writeStamp": 134259580198423794
+      },
+      {
+        "bytes": 12341,
+        "exists": true,
+        "path": "Asset/Model/Demo/Dome.gltf",
+        "writeStamp": 134327988957260688
+      },
+      {
+        "bytes": 3833,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_0.gltf",
+        "writeStamp": 134363848067831307
+      },
+      {
+        "bytes": 3820,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_1.gltf",
+        "writeStamp": 134363848067841324
+      },
+      {
+        "bytes": 3831,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_2.gltf",
+        "writeStamp": 134363848067861396
+      },
+      {
+        "bytes": 2648,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_3.gltf",
+        "writeStamp": 134363848067871384
+      },
+      {
+        "bytes": 2663,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_4.gltf",
+        "writeStamp": 134363848067891307
+      },
+      {
+        "bytes": 2649,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_5.gltf",
+        "writeStamp": 134363848067906445
+      },
+      {
+        "bytes": 4158087,
+        "exists": true,
+        "path": "Asset/Model/MyGame/環境/ダウンロードアセット/Village/2d/textures/T_ENV_TERRAIN_grass_01_BC.png",
+        "writeStamp": 134250224489196139
+      },
+      {
+        "bytes": 641267,
+        "exists": true,
+        "path": "Asset/Model/MyGame/環境/地形/Stage/stone.png",
+        "writeStamp": 134244063225250981
+      },
+      {
+        "bytes": 2818,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Stage/2/Stage候補.gltf",
+        "writeStamp": 134363808237114304
+      },
+      {
+        "bytes": 39097738,
+        "exists": true,
+        "path": "Asset/Sound/BGM/StageSelect/Holy_Place.wav",
+        "writeStamp": 134321840252932694
+      },
+      {
+        "bytes": 141164,
+        "exists": true,
+        "path": "Asset/Sound/SE/Ghost/ghost_dizzy.wav",
+        "writeStamp": 134398993047454211
+      },
+      {
+        "bytes": 88244,
+        "exists": true,
+        "path": "Asset/Sound/SE/Ghost/ghost_grumpy.wav",
+        "writeStamp": 134398993047293900
+      },
+      {
+        "bytes": 79424,
+        "exists": true,
+        "path": "Asset/Sound/SE/Ghost/ghost_heart.wav",
+        "writeStamp": 134398993047218685
+      },
+      {
+        "bytes": 194084,
+        "exists": true,
+        "path": "Asset/Sound/SE/Ghost/ghost_love.wav",
+        "writeStamp": 134398993047408992
+      },
+      {
+        "bytes": 35324,
+        "exists": true,
+        "path": "Asset/Sound/SE/Ghost/ghost_poke.wav",
+        "writeStamp": 134398993047188698
+      },
+      {
+        "bytes": 38852,
+        "exists": true,
+        "path": "Asset/Sound/SE/Ghost/ghost_stroke.wav",
+        "writeStamp": 134398993047509392
+      },
+      {
+        "bytes": 52964,
+        "exists": true,
+        "path": "Asset/Sound/SE/Ghost/ghost_wake.wav",
+        "writeStamp": 134398993047434173
+      },
+      {
+        "bytes": 52964,
+        "exists": true,
+        "path": "Asset/Sound/SE/UI/pause_close.wav",
+        "writeStamp": 134370112469007957
+      },
+      {
+        "bytes": 52964,
+        "exists": true,
+        "path": "Asset/Sound/SE/UI/pause_open.wav",
+        "writeStamp": 134370112468945682
+      },
+      {
+        "bytes": 176478,
+        "exists": true,
+        "path": "Asset/Sound/SE/ステージ開放/ステージ開放.wav",
+        "writeStamp": 134370735437213377
+      },
+      {
+        "bytes": 203118,
+        "exists": true,
+        "path": "Asset/Sound/SE/ボタン/決定/決定ボタンを押す31.wav",
+        "writeStamp": 134321806060044293
+      },
+      {
+        "bytes": 170510,
+        "exists": true,
+        "path": "Asset/Sound/SE/ボタン/選択/カーソル移動4.wav",
+        "writeStamp": 134321806060189704
+      },
+      {
+        "bytes": 1692454,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/Stageview/Stage1-1.png",
+        "writeStamp": 134405527488287559
+      },
+      {
+        "bytes": 1598364,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/Stageview/Stage1-2.png",
+        "writeStamp": 134405527488432385
+      },
+      {
+        "bytes": 1576163,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/Stageview/Stage1-3.png",
+        "writeStamp": 134405527488553717
+      },
+      {
+        "bytes": 548594,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/追加分/UI錠前.png",
+        "writeStamp": 134328011766312911
+      },
+      {
+        "bytes": 913,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/追加分/ステージセレクト横棒.png",
+        "writeStamp": 134328014084575272
+      },
+      {
+        "bytes": 391938,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/追加分/鎖.png",
+        "writeStamp": 134328015165157532
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "b016ff9711cebe43b89df3d816833167",
+    "source": "Data/Scene/scn_StageSelect.json",
+    "sourceBytes": 147211,
+    "sourceExists": true,
+    "sourceWriteStamp": 134414666431244318,
+    "type": "scene",
+    "version": 1
+  },
+  "compiledBinary": "Data/Scene/scn_StageSelect.scene.bin",
+  "componentCount": 119,
+  "componentTypeCount": 12,
+  "entityCount": 56,
+  "format": "Project1 Scene Runtime Cache",
+  "note": "JSON is authoritative. Delete this file or .scene.bin at any time; it will be rebuilt automatically.",
+  "source": "Data/Scene/scn_StageSelect.json",
+  "sourceBytes": 147211,
+  "sourceHashFnv1a64": "e657954b43f6e3ae",
+  "sourceWriteStamp": 134414666431244318,
+  "uniqueComponentPayloads": 83,
+  "validation": "fast=size+writeStamp; fallback=full FNV1a64 only when source timestamp changes",
+  "version": 3
+}

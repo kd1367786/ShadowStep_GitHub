@@ -1,0 +1,138 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 266,
+        "cacheWriteStamp": 134417667918838361,
+        "path": "AssetCache/AnimationImportCache/3908bcbe2d8eb709e692949e0f5e7ef7.animcache",
+        "sourceBytes": 8352,
+        "sourceWriteStamp": 134416422597354785,
+        "validationDependencies": [
+          {
+            "bytes": 14608,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2.bin",
+            "writeStamp": 134280349213067118
+          }
+        ],
+        "validationToken": "c986a56cf75cc4ba",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 50875,
+        "cacheWriteStamp": 134417667918984933,
+        "path": "AssetCache/ModelCpuCache/3908bcbe2d8eb709e692949e0f5e7ef7.modelcpu",
+        "sourceBytes": 8352,
+        "sourceWriteStamp": 134416422597354785,
+        "validationDependencies": [
+          {
+            "bytes": 14608,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2.bin",
+            "writeStamp": 134280349213067118
+          }
+        ],
+        "validationToken": "c986a56cf75cc4ba",
+        "version": 4
+      },
+      "static-collider": {
+        "cacheBytes": 8656,
+        "cacheWriteStamp": 134317878022045706,
+        "path": "AssetCache/StaticColliderCache/f65dc1ea433180e4.tricache",
+        "sourceBytes": 6270,
+        "sourceWriteStamp": 134280349213092160,
+        "validationDependencies": [
+          {
+            "bytes": 14608,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2.bin",
+            "writeStamp": 134280349213067118
+          }
+        ],
+        "validationToken": "d13bc3e97698a681",
+        "version": 1
+      },
+      "static-collider-skinned": {
+        "cacheBytes": 8656,
+        "cacheWriteStamp": 134417667953449984,
+        "path": "AssetCache/StaticColliderCache/93e9571e3ada7cf6.tricache",
+        "sourceBytes": 8352,
+        "sourceWriteStamp": 134416422597354785,
+        "validationDependencies": [
+          {
+            "bytes": 14608,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2.bin",
+            "writeStamp": 134280349213067118
+          }
+        ],
+        "validationToken": "c986a56cf75cc4ba",
+        "version": 1
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 14608,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2.bin",
+        "writeStamp": 134280349213067118
+      },
+      {
+        "bytes": 610043,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2_BrickOldRound.png",
+        "writeStamp": 134416422322394253
+      },
+      {
+        "bytes": 1487445,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2_BrickOldRound_normal.png",
+        "writeStamp": 134416422309304032
+      },
+      {
+        "bytes": 268393,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2_BrickOldRound_depth.png",
+        "writeStamp": 134416422309618206
+      },
+      {
+        "bytes": 286871,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2_BrickOldRound_orm.png",
+        "writeStamp": 134416422309452818
+      },
+      {
+        "bytes": 58359,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2_LoneBrick.png",
+        "writeStamp": 134416422322464349
+      },
+      {
+        "bytes": 1489238,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2_LoneBrick_normal.png",
+        "writeStamp": 134416422309763439
+      },
+      {
+        "bytes": 221619,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2_LoneBrick_depth.png",
+        "writeStamp": 134416422310076326
+      },
+      {
+        "bytes": 240204,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2_LoneBrick_orm.png",
+        "writeStamp": 134416422309910474
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "3908bcbe2d8eb709e692949e0f5e7ef7",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2.gltf",
+    "sourceBytes": 8352,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422597354785,
+    "type": "model",
+    "version": 1
+  }
+}

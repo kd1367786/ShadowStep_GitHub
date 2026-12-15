@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417678387863313,
+        "path": "AssetCache/TextureCache/a9880cf21454614323567107e4aff07b_linear.dds",
+        "sourceBytes": 386489,
+        "sourceWriteStamp": 134416422308688789,
+        "validationDependencies": [],
+        "validationToken": "8b4a6a9cc7d2df26",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "a9880cf21454614323567107e4aff07b",
+    "source": "Asset/Model/Demo/Dome_Rock_orm.png",
+    "sourceBytes": 386489,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422308688789,
+    "type": "texture",
+    "version": 1
+  }
+}

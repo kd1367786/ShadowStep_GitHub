@@ -1,0 +1,314 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 39,
+        "cacheWriteStamp": 134416871482563294,
+        "path": "AssetCache/AnimationImportCache/192f2ff933a090e0b1e56e3ef74c48e1.animcache",
+        "sourceBytes": 2060,
+        "sourceWriteStamp": 134392254111117837,
+        "validationDependencies": [
+          {
+            "bytes": 144992,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Asteroid_0.bin",
+            "writeStamp": 134392254176062793
+          },
+          {
+            "bytes": 144992,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Asteroid_1.bin",
+            "writeStamp": 134392254188910829
+          },
+          {
+            "bytes": 144992,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Asteroid_2.bin",
+            "writeStamp": 134392254201747113
+          },
+          {
+            "bytes": 117792,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/FarPlanet_0.bin",
+            "writeStamp": 134392253993025157
+          },
+          {
+            "bytes": 117792,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/FarPlanet_1.bin",
+            "writeStamp": 134392254081289132
+          },
+          {
+            "bytes": 117792,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/FarPlanet_2.bin",
+            "writeStamp": 134392254163402145
+          },
+          {
+            "bytes": 576608,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Moon_0.bin",
+            "writeStamp": 134392253989768491
+          },
+          {
+            "bytes": 576608,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Moon_1.bin",
+            "writeStamp": 134392254077971054
+          },
+          {
+            "bytes": 576608,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Moon_2.bin",
+            "writeStamp": 134392254160159140
+          },
+          {
+            "bytes": 464928,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Planet_0.bin",
+            "writeStamp": 134392253929720187
+          },
+          {
+            "bytes": 464928,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Planet_1.bin",
+            "writeStamp": 134392254026117932
+          },
+          {
+            "bytes": 464928,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Planet_2.bin",
+            "writeStamp": 134392254111052645
+          },
+          {
+            "bytes": 65696,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Ring_0.bin",
+            "writeStamp": 134392253929770204
+          },
+          {
+            "bytes": 65696,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Ring_1.bin",
+            "writeStamp": 134392254026167940
+          },
+          {
+            "bytes": 65696,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Ring_2.bin",
+            "writeStamp": 134392254111117837
+          }
+        ],
+        "validationToken": "b90998d1dc539498",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 148394,
+        "cacheWriteStamp": 134416871482810091,
+        "path": "AssetCache/ModelCpuCache/192f2ff933a090e0b1e56e3ef74c48e1.modelcpu",
+        "sourceBytes": 2060,
+        "sourceWriteStamp": 134392254111117837,
+        "validationDependencies": [
+          {
+            "bytes": 144992,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Asteroid_0.bin",
+            "writeStamp": 134392254176062793
+          },
+          {
+            "bytes": 144992,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Asteroid_1.bin",
+            "writeStamp": 134392254188910829
+          },
+          {
+            "bytes": 144992,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Asteroid_2.bin",
+            "writeStamp": 134392254201747113
+          },
+          {
+            "bytes": 117792,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/FarPlanet_0.bin",
+            "writeStamp": 134392253993025157
+          },
+          {
+            "bytes": 117792,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/FarPlanet_1.bin",
+            "writeStamp": 134392254081289132
+          },
+          {
+            "bytes": 117792,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/FarPlanet_2.bin",
+            "writeStamp": 134392254163402145
+          },
+          {
+            "bytes": 576608,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Moon_0.bin",
+            "writeStamp": 134392253989768491
+          },
+          {
+            "bytes": 576608,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Moon_1.bin",
+            "writeStamp": 134392254077971054
+          },
+          {
+            "bytes": 576608,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Moon_2.bin",
+            "writeStamp": 134392254160159140
+          },
+          {
+            "bytes": 464928,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Planet_0.bin",
+            "writeStamp": 134392253929720187
+          },
+          {
+            "bytes": 464928,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Planet_1.bin",
+            "writeStamp": 134392254026117932
+          },
+          {
+            "bytes": 464928,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Planet_2.bin",
+            "writeStamp": 134392254111052645
+          },
+          {
+            "bytes": 65696,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Ring_0.bin",
+            "writeStamp": 134392253929770204
+          },
+          {
+            "bytes": 65696,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Ring_1.bin",
+            "writeStamp": 134392254026167940
+          },
+          {
+            "bytes": 65696,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Ring_2.bin",
+            "writeStamp": 134392254111117837
+          }
+        ],
+        "validationToken": "b90998d1dc539498",
+        "version": 4
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 144992,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Asteroid_0.bin",
+        "writeStamp": 134392254176062793
+      },
+      {
+        "bytes": 144992,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Asteroid_1.bin",
+        "writeStamp": 134392254188910829
+      },
+      {
+        "bytes": 144992,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Asteroid_2.bin",
+        "writeStamp": 134392254201747113
+      },
+      {
+        "bytes": 117792,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/FarPlanet_0.bin",
+        "writeStamp": 134392253993025157
+      },
+      {
+        "bytes": 117792,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/FarPlanet_1.bin",
+        "writeStamp": 134392254081289132
+      },
+      {
+        "bytes": 117792,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/FarPlanet_2.bin",
+        "writeStamp": 134392254163402145
+      },
+      {
+        "bytes": 576608,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Moon_0.bin",
+        "writeStamp": 134392253989768491
+      },
+      {
+        "bytes": 576608,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Moon_1.bin",
+        "writeStamp": 134392254077971054
+      },
+      {
+        "bytes": 576608,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Moon_2.bin",
+        "writeStamp": 134392254160159140
+      },
+      {
+        "bytes": 464928,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Planet_0.bin",
+        "writeStamp": 134392253929720187
+      },
+      {
+        "bytes": 464928,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Planet_1.bin",
+        "writeStamp": 134392254026117932
+      },
+      {
+        "bytes": 464928,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Planet_2.bin",
+        "writeStamp": 134392254111052645
+      },
+      {
+        "bytes": 65696,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Ring_0.bin",
+        "writeStamp": 134392253929770204
+      },
+      {
+        "bytes": 65696,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Ring_1.bin",
+        "writeStamp": 134392254026167940
+      },
+      {
+        "bytes": 65696,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Ring_2.bin",
+        "writeStamp": 134392254111117837
+      },
+      {
+        "bytes": 1214,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceBodies/Ring_2.png",
+        "writeStamp": 134392254111087839
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "192f2ff933a090e0b1e56e3ef74c48e1",
+    "source": "Asset/Model/MyGame/エフェクト/SpaceBodies/Ring_2.gltf",
+    "sourceBytes": 2060,
+    "sourceExists": true,
+    "sourceWriteStamp": 134392254111117837,
+    "type": "model",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 282364,
+        "cacheWriteStamp": 134417678392962046,
+        "path": "AssetCache/TextureCache/eeb14dd0b4fa7645df0508f8c830aa87_srgb.dds",
+        "sourceBytes": 913,
+        "sourceWriteStamp": 134328014084575272,
+        "validationDependencies": [],
+        "validationToken": "a42e4fb2aadf6d63",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "eeb14dd0b4fa7645df0508f8c830aa87",
+    "source": "Asset/Texture/MyGame/追加分/ステージセレクト横棒.png",
+    "sourceBytes": 913,
+    "sourceExists": true,
+    "sourceWriteStamp": 134328014084575272,
+    "type": "texture",
+    "version": 1
+  }
+}

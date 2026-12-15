@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 179908,
+        "cacheWriteStamp": 134399242972279914,
+        "path": "AssetCache/TextureCache/d5fb067597167c18a1848cc6a292c20d_srgb.dds",
+        "sourceBytes": 4021,
+        "sourceWriteStamp": 134399238118219989,
+        "validationDependencies": [],
+        "validationToken": "1e947d863b470a88",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "d5fb067597167c18a1848cc6a292c20d",
+    "source": "Asset/Puppet2D/Navigator/belly.png",
+    "sourceBytes": 4021,
+    "sourceExists": true,
+    "sourceWriteStamp": 134399238118219989,
+    "type": "texture",
+    "version": 1
+  }
+}

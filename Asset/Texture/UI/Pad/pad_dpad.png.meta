@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667966538592,
+        "path": "AssetCache/TextureCache/d0683ddbe14f9101f6384c8486b68e2d_srgb.dds",
+        "sourceBytes": 7300,
+        "sourceWriteStamp": 134398800003791647,
+        "validationDependencies": [],
+        "validationToken": "28359bf55932e200",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "d0683ddbe14f9101f6384c8486b68e2d",
+    "source": "Asset/Texture/UI/Pad/pad_dpad.png",
+    "sourceBytes": 7300,
+    "sourceExists": true,
+    "sourceWriteStamp": 134398800003791647,
+    "type": "texture",
+    "version": 1
+  }
+}

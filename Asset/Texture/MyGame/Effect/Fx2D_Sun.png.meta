@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417668024627989,
+        "path": "AssetCache/TextureCache/e24967beb5129ea4f7b1f58e4a486a07_srgb.dds",
+        "sourceBytes": 11246,
+        "sourceWriteStamp": 134395233341804491,
+        "validationDependencies": [],
+        "validationToken": "eb4a3a7707a6f3b1",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "e24967beb5129ea4f7b1f58e4a486a07",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_Sun.png",
+    "sourceBytes": 11246,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395233341804491,
+    "type": "texture",
+    "version": 1
+  }
+}

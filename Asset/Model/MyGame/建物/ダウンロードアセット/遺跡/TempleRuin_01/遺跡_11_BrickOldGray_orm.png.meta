@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417667819156561,
+        "path": "AssetCache/TextureCache/b5e3f7d5a0006ba439e6ca835edc3972_linear.dds",
+        "sourceBytes": 300399,
+        "sourceWriteStamp": 134416422312151014,
+        "validationDependencies": [],
+        "validationToken": "d25f8e473c4b5202",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "b5e3f7d5a0006ba439e6ca835edc3972",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_BrickOldGray_orm.png",
+    "sourceBytes": 300399,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422312151014,
+    "type": "texture",
+    "version": 1
+  }
+}

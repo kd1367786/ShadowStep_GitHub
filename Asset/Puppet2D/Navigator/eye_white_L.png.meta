@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 98980,
+        "cacheWriteStamp": 134399242972676954,
+        "path": "AssetCache/TextureCache/0f1d512ad4ee8e4b0ee63d7a484488ff_srgb.dds",
+        "sourceBytes": 2976,
+        "sourceWriteStamp": 134399238187090153,
+        "validationDependencies": [],
+        "validationToken": "a9ebfed7d502d306",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "0f1d512ad4ee8e4b0ee63d7a484488ff",
+    "source": "Asset/Puppet2D/Navigator/eye_white_L.png",
+    "sourceBytes": 2976,
+    "sourceExists": true,
+    "sourceWriteStamp": 134399238187090153,
+    "type": "texture",
+    "version": 1
+  }
+}

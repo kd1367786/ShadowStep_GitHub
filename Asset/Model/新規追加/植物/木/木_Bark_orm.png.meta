@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134416422885577821,
+        "path": "AssetCache/TextureCache/6d6d9a3ba4be13f4f92025aea817c7d5_linear.dds",
+        "sourceBytes": 309550,
+        "sourceWriteStamp": 134416422317557314,
+        "validationDependencies": [],
+        "validationToken": "4cd6c2bce1140ddd",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "6d6d9a3ba4be13f4f92025aea817c7d5",
+    "source": "Asset/Model/新規追加/植物/木/木_Bark_orm.png",
+    "sourceBytes": 0,
+    "sourceExists": false,
+    "sourceWriteStamp": 0,
+    "type": "texture",
+    "version": 1
+  }
+}

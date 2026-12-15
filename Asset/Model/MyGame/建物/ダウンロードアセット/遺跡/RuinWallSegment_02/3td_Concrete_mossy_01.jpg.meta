@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134415368192033435,
+        "path": "AssetCache/TextureCache/ff381cbb5ef077f97b10784719f5a99f_srgb.dds",
+        "sourceBytes": 87504,
+        "sourceWriteStamp": 134272727112815125,
+        "validationDependencies": [],
+        "validationToken": "af1bce8831fabae5",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "ff381cbb5ef077f97b10784719f5a99f",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_02/3td_Concrete_mossy_01.jpg",
+    "sourceBytes": 87504,
+    "sourceExists": true,
+    "sourceWriteStamp": 134272727112815125,
+    "type": "texture",
+    "version": 1
+  }
+}

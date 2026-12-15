@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667962568024,
+        "path": "AssetCache/TextureCache/c7ab4f8cb98bfa160537c9bf42e90f1d_srgb.dds",
+        "sourceBytes": 2704,
+        "sourceWriteStamp": 134363854608356227,
+        "validationDependencies": [],
+        "validationToken": "3a8d9205373bda39",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c7ab4f8cb98bfa160537c9bf42e90f1d",
+    "source": "Asset/Texture/UI/Hud/icon_ghost.png",
+    "sourceBytes": 2704,
+    "sourceExists": true,
+    "sourceWriteStamp": 134363854608356227,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134415368182730430,
+        "path": "AssetCache/TextureCache/f83384150d165f2f904097e7bc4f34b6_srgb.dds",
+        "sourceBytes": 125964,
+        "sourceWriteStamp": 134272725890716852,
+        "validationDependencies": [],
+        "validationToken": "3baf5515915a5a6b",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "f83384150d165f2f904097e7bc4f34b6",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinPillar_01/3td_ConcreteRough_01.jpg",
+    "sourceBytes": 125964,
+    "sourceExists": true,
+    "sourceWriteStamp": 134272725890716852,
+    "type": "texture",
+    "version": 1
+  }
+}

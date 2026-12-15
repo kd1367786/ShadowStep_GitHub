@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 174912,
+        "cacheWriteStamp": 134417667794998228,
+        "path": "AssetCache/TextureCache/5b7054e6779064b4422e165590450d6b_srgb.dds",
+        "sourceBytes": 58359,
+        "sourceWriteStamp": 134416422322464349,
+        "validationDependencies": [],
+        "validationToken": "79b39802c4b0d507",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "5b7054e6779064b4422e165590450d6b",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/遺跡_2_LoneBrick.png",
+    "sourceBytes": 58359,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422322464349,
+    "type": "texture",
+    "version": 1
+  }
+}

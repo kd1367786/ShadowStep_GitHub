@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417668023802745,
+        "path": "AssetCache/TextureCache/e14b61f25cef705a98dc693e093b3056_srgb.dds",
+        "sourceBytes": 12072,
+        "sourceWriteStamp": 134395233340674981,
+        "validationDependencies": [],
+        "validationToken": "e66ab92bfd0917f8",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "e14b61f25cef705a98dc693e093b3056",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_Seed.png",
+    "sourceBytes": 12072,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395233340674981,
+    "type": "texture",
+    "version": 1
+  }
+}

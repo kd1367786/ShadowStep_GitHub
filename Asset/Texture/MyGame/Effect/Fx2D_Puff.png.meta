@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667981215245,
+        "path": "AssetCache/TextureCache/a1f6930fa4ed47d9207efec10c084e99_srgb.dds",
+        "sourceBytes": 6850,
+        "sourceWriteStamp": 134351270586739770,
+        "validationDependencies": [],
+        "validationToken": "107c55f7ed58a6c6",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "a1f6930fa4ed47d9207efec10c084e99",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_Puff.png",
+    "sourceBytes": 6850,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351270586739770,
+    "type": "texture",
+    "version": 1
+  }
+}

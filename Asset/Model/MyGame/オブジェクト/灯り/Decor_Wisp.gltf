@@ -1,0 +1,111 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_decor_light_meshes.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "Decor_Wisp",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Decor_Wisp",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1
+     },
+     "indices": 2,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "DL_WispGlow",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.8,
+     1.0,
+     0.92,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.5
+   },
+   "emissiveFactor": [
+    2.6,
+    5.2,
+    4.2
+   ]
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "Decor_Wisp.bin",
+   "byteLength": 47040
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 20160,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 20160,
+   "byteLength": 20160,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 40320,
+   "byteLength": 6720,
+   "target": 34963
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 1680,
+   "type": "VEC3",
+   "min": [
+    -0.208,
+    -0.222,
+    -0.182
+   ],
+   "max": [
+    0.255,
+    0.15,
+    0.168
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 1680,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5125,
+   "count": 1680,
+   "type": "SCALAR"
+  }
+ ]
+}

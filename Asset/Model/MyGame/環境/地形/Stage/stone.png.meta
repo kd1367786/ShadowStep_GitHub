@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417667847398086,
+        "path": "AssetCache/TextureCache/8f7e7ebb41f906aecf5fa8a98839ee47_srgb.dds",
+        "sourceBytes": 641267,
+        "sourceWriteStamp": 134244063225250981,
+        "validationDependencies": [],
+        "validationToken": "aa29da81483d7389",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "8f7e7ebb41f906aecf5fa8a98839ee47",
+    "source": "Asset/Model/MyGame/環境/地形/Stage/stone.png",
+    "sourceBytes": 641267,
+    "sourceExists": true,
+    "sourceWriteStamp": 134244063225250981,
+    "type": "texture",
+    "version": 1
+  }
+}

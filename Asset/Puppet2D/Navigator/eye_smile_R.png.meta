@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 21248,
+        "cacheWriteStamp": 134399242973696312,
+        "path": "AssetCache/TextureCache/178ea697cb6b9e53490dfa4bfacffd8f_srgb.dds",
+        "sourceBytes": 699,
+        "sourceWriteStamp": 134399238356439321,
+        "validationDependencies": [],
+        "validationToken": "c48168dbbbd75e38",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "178ea697cb6b9e53490dfa4bfacffd8f",
+    "source": "Asset/Puppet2D/Navigator/eye_smile_R.png",
+    "sourceBytes": 699,
+    "sourceExists": true,
+    "sourceWriteStamp": 134399238356439321,
+    "type": "texture",
+    "version": 1
+  }
+}

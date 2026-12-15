@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 5592552,
+        "cacheWriteStamp": 134371093419544344,
+        "path": "AssetCache/TextureCache/0bf5d707b616fbed7127af23b08085bf_srgb.dds",
+        "sourceBytes": 637376,
+        "sourceWriteStamp": 134284702442592166,
+        "validationDependencies": [],
+        "validationToken": "46d0c24fe96d3aaf",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "0bf5d707b616fbed7127af23b08085bf",
+    "source": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/鳥/ローポリフェニックス/textures/mat_phoenix_baseColor.png",
+    "sourceBytes": 637376,
+    "sourceExists": true,
+    "sourceWriteStamp": 134284702442592166,
+    "type": "texture",
+    "version": 1
+  }
+}

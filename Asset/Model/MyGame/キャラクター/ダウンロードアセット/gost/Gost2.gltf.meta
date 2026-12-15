@@ -1,0 +1,98 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 38106,
+        "cacheWriteStamp": 134417667899383121,
+        "path": "AssetCache/AnimationImportCache/6634b17413460bc91c3421e67f729223.animcache",
+        "sourceBytes": 57846,
+        "sourceWriteStamp": 134416422597219372,
+        "validationDependencies": [
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 141044,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost2.bin",
+            "writeStamp": 134416422597189444
+          }
+        ],
+        "validationToken": "8665111f03b547d4",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 201490,
+        "cacheWriteStamp": 134417667899483335,
+        "path": "AssetCache/ModelCpuCache/6634b17413460bc91c3421e67f729223.modelcpu",
+        "sourceBytes": 57846,
+        "sourceWriteStamp": 134416422597219372,
+        "validationDependencies": [
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 141044,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost2.bin",
+            "writeStamp": 134416422597189444
+          }
+        ],
+        "validationToken": "8665111f03b547d4",
+        "version": 4
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 0,
+        "exists": false,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost.bin",
+        "writeStamp": 0
+      },
+      {
+        "bytes": 141044,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost2.bin",
+        "writeStamp": 134416422597189444
+      },
+      {
+        "bytes": 9551,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/ma071_EvilGhost_1.png",
+        "writeStamp": 134262253193776132
+      },
+      {
+        "bytes": 980737,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost2_normal.png",
+        "writeStamp": 134416422305329003
+      },
+      {
+        "bytes": 95990,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost2_orm.png",
+        "writeStamp": 134416422305434487
+      },
+      {
+        "bytes": 222457,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/PlayerFace_Atlas.png",
+        "writeStamp": 134403909298034186
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "6634b17413460bc91c3421e67f729223",
+    "source": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost2.gltf",
+    "sourceBytes": 57846,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422597219372,
+    "type": "model",
+    "version": 1
+  }
+}

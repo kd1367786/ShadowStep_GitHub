@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 24779486,
+        "cacheWriteStamp": 134321806054136564,
+        "path": "AssetCache/SoundCache/11ab2d5794abeebc5266a3b8d3dd2c36_runtime.wav",
+        "sourceBytes": 24779486,
+        "sourceWriteStamp": 134321806054136564,
+        "validationDependencies": [],
+        "validationToken": "d0131544250349b9",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "11ab2d5794abeebc5266a3b8d3dd2c36",
+    "source": "Asset/Sound/BGM/Stage/Peritune_Glistening_Ripples/Peritune_Glistening_Ripples.wav",
+    "sourceBytes": 24779486,
+    "sourceExists": true,
+    "sourceWriteStamp": 134321806054136564,
+    "type": "sound",
+    "version": 1
+  }
+}

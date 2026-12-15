@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 2796352,
+        "cacheWriteStamp": 134417676215228793,
+        "path": "AssetCache/TextureCache/4c2f724bdae365f35ba320d3e650aef4_srgb.dds",
+        "sourceBytes": 253263,
+        "sourceWriteStamp": 134392254026098506,
+        "validationDependencies": [],
+        "validationToken": "64e663134fb146b7",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "4c2f724bdae365f35ba320d3e650aef4",
+    "source": "Asset/Model/MyGame/エフェクト/SpaceBodies/Planet_1.png",
+    "sourceBytes": 253263,
+    "sourceExists": true,
+    "sourceWriteStamp": 134392254026098506,
+    "type": "texture",
+    "version": 1
+  }
+}

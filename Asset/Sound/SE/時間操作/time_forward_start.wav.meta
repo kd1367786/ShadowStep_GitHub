@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 141164,
+        "cacheWriteStamp": 134355031449745151,
+        "path": "AssetCache/SoundCache/0a116ff67d30cbe0782497a5975dba1d_runtime.wav",
+        "sourceBytes": 141164,
+        "sourceWriteStamp": 134355031449745151,
+        "validationDependencies": [],
+        "validationToken": "411849b0dc128bd3",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "0a116ff67d30cbe0782497a5975dba1d",
+    "source": "Asset/Sound/SE/時間操作/time_forward_start.wav",
+    "sourceBytes": 141164,
+    "sourceExists": true,
+    "sourceWriteStamp": 134355031449745151,
+    "type": "sound",
+    "version": 1
+  }
+}

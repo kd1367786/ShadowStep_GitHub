@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 5592532,
+        "cacheWriteStamp": 134371087621057738,
+        "path": "AssetCache/TextureCache/03cdc3bf373a7512eea4045150e764c8_linear.dds",
+        "sourceBytes": 535793,
+        "sourceWriteStamp": 134289321882993085,
+        "validationDependencies": [],
+        "validationToken": "907aca337e083b20",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "03cdc3bf373a7512eea4045150e764c8",
+    "source": "Asset/Texture/MyGame/UI/Transformation/TransformationWheel.png",
+    "sourceBytes": 535793,
+    "sourceExists": true,
+    "sourceWriteStamp": 134289321882993085,
+    "type": "texture",
+    "version": 1
+  }
+}

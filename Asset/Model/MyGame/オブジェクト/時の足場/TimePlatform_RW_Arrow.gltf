@@ -1,0 +1,111 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "split_time_platform.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "TimePlatform_RW_Arrow",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "name": "TimePlatform_RW_Arrow",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1
+     },
+     "indices": 2,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "TP_Etch",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.3,
+     0.58,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.3
+   },
+   "emissiveFactor": [
+    0.06,
+    0.45,
+    2.5
+   ]
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "TimePlatform_RW_Arrow.bin",
+   "byteLength": 10752
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 4608,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 4608,
+   "byteLength": 4608,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 9216,
+   "byteLength": 1536,
+   "target": 34963
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 384,
+   "type": "VEC3",
+   "min": [
+    -0.6800000071525574,
+    0.18199999630451202,
+    -0.6800000071525574
+   ],
+   "max": [
+    0.6800000071525574,
+    0.18199999630451202,
+    0.6800000071525574
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 384,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5125,
+   "count": 384,
+   "type": "SCALAR"
+  }
+ ]
+}

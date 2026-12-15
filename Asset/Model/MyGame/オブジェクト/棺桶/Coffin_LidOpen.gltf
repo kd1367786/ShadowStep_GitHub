@@ -1,0 +1,191 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_coffin_lid_open.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0,
+    1
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "CoffinB",
+   "translation": [
+    0.05365610122680664,
+    0.9944953918457031,
+    -0.018845420330762863
+   ]
+  },
+  {
+   "name": "CoffinT",
+   "translation": [
+    0.04846589267253876,
+    1.7609723806381226,
+    0.39882802963256836
+   ],
+   "rotation": [
+    0.00020445836707949638,
+    0,
+    0,
+    1
+   ]
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "Coffin_LidOpen.bin",
+   "byteLength": 2624
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 164
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 164,
+   "byteLength": 492
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 656,
+   "byteLength": 656
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1312,
+   "byteLength": 164
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1476,
+   "byteLength": 492
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1968,
+   "byteLength": 656
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 41,
+   "type": "SCALAR",
+   "min": [
+    0.0
+   ],
+   "max": [
+    1.0
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 41,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 41,
+   "type": "VEC4"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5126,
+   "count": 41,
+   "type": "SCALAR",
+   "min": [
+    0.0
+   ],
+   "max": [
+    1.0
+   ]
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 41,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 41,
+   "type": "VEC4"
+  }
+ ],
+ "animations": [
+  {
+   "name": "LidOpen_PX",
+   "samplers": [
+    {
+     "input": 0,
+     "output": 1,
+     "interpolation": "LINEAR"
+    },
+    {
+     "input": 0,
+     "output": 2,
+     "interpolation": "LINEAR"
+    }
+   ],
+   "channels": [
+    {
+     "sampler": 0,
+     "target": {
+      "node": 1,
+      "path": "translation"
+     }
+    },
+    {
+     "sampler": 1,
+     "target": {
+      "node": 1,
+      "path": "rotation"
+     }
+    }
+   ]
+  },
+  {
+   "name": "LidOpen_NX",
+   "samplers": [
+    {
+     "input": 3,
+     "output": 4,
+     "interpolation": "LINEAR"
+    },
+    {
+     "input": 3,
+     "output": 5,
+     "interpolation": "LINEAR"
+    }
+   ],
+   "channels": [
+    {
+     "sampler": 0,
+     "target": {
+      "node": 1,
+      "path": "translation"
+     }
+    },
+    {
+     "sampler": 1,
+     "target": {
+      "node": 1,
+      "path": "rotation"
+     }
+    }
+   ]
+  }
+ ]
+}

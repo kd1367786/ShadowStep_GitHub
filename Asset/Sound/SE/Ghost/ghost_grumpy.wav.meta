@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 88244,
+        "cacheWriteStamp": 134398993047293900,
+        "path": "AssetCache/SoundCache/c74a8f495218369908642f643e463a8c_runtime.wav",
+        "sourceBytes": 88244,
+        "sourceWriteStamp": 134398993047293900,
+        "validationDependencies": [],
+        "validationToken": "039bfa3cf24dbdbd",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c74a8f495218369908642f643e463a8c",
+    "source": "Asset/Sound/SE/Ghost/ghost_grumpy.wav",
+    "sourceBytes": 88244,
+    "sourceExists": true,
+    "sourceWriteStamp": 134398993047293900,
+    "type": "sound",
+    "version": 1
+  }
+}

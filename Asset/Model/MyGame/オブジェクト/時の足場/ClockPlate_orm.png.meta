@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417678524631492,
+        "path": "AssetCache/TextureCache/b363fc9d497226420480d49c1a6f1beb_linear.dds",
+        "sourceBytes": 389150,
+        "sourceWriteStamp": 134416422286124897,
+        "validationDependencies": [],
+        "validationToken": "878e6d78af509b23",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "b363fc9d497226420480d49c1a6f1beb",
+    "source": "Asset/Model/MyGame/オブジェクト/時の足場/ClockPlate_orm.png",
+    "sourceBytes": 389150,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422286124897,
+    "type": "texture",
+    "version": 1
+  }
+}

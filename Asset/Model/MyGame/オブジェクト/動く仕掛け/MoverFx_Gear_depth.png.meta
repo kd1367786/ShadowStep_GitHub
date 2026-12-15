@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 5592532,
+        "cacheWriteStamp": 134417676233681156,
+        "path": "AssetCache/TextureCache/3cfe25f11265d2972ac37afe9c525428_linear.dds",
+        "sourceBytes": 832411,
+        "sourceWriteStamp": 134416422277585762,
+        "validationDependencies": [],
+        "validationToken": "54ff7fe0b004aa6b",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "3cfe25f11265d2972ac37afe9c525428",
+    "source": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Gear_depth.png",
+    "sourceBytes": 832411,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422277585762,
+    "type": "texture",
+    "version": 1
+  }
+}

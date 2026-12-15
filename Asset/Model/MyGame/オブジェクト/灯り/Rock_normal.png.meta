@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 5592532,
+        "cacheWriteStamp": 134417667834036005,
+        "path": "AssetCache/TextureCache/dd8493f7806106ed6d926397570760e8_linear.dds",
+        "sourceBytes": 1832696,
+        "sourceWriteStamp": 134416422302977899,
+        "validationDependencies": [],
+        "validationToken": "a04519ef27e9f143",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "dd8493f7806106ed6d926397570760e8",
+    "source": "Asset/Model/MyGame/オブジェクト/灯り/Rock_normal.png",
+    "sourceBytes": 1832696,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422302977899,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+#pragma once
+
+#include "Framework/ECS/ECSWorld.h"
+#include "Framework/HotReload/HotReloadPluginAPI.h"
+
+// 生成Componentも既存Componentと同じく、実体はECS名前空間に配置する。
+namespace ECS
+{
+	struct {{NAME}} final : public IComponent
+	{
+		float m_value = 1.0f;
+		bool m_enabled = true;
+
+		// 重いInspector / 保存処理は.cpp側に置き、ヘッダーの依存を軽くする。
+		void ExposeToEditor() override;
+		void SaveData(Json& json) const override;
+		void LoadData(const Json& json) override;
+	};
+}
+
+// 登録キーや既存の呼び出し名を変えずにECSへ移行するための互換名。
+// 新規コードではECS::{{NAME}}を使う。
+using {{NAME}} = ECS::{{NAME}};
+
+void Register_{{NAME}}(HotReload::HostContext& host, HotReload::SceneContext& scene);

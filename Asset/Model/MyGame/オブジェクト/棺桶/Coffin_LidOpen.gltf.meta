@@ -1,0 +1,75 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 3116,
+        "cacheWriteStamp": 134417667975510174,
+        "path": "AssetCache/AnimationImportCache/6afdba5e9d82f6a7e575b16a8fb41234.animcache",
+        "sourceBytes": 2744,
+        "sourceWriteStamp": 134363258060803164,
+        "validationDependencies": [
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_Animated.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_縦バージョン.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 161992,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin.bin",
+            "writeStamp": 134416422596887245
+          },
+          {
+            "bytes": 2624,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_LidOpen.bin",
+            "writeStamp": 134363258060803164
+          }
+        ],
+        "validationToken": "99df3e69907c331b",
+        "version": 1
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 161992,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin.bin",
+        "writeStamp": 134416422596887245
+      },
+      {
+        "bytes": 0,
+        "exists": false,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_Animated.bin",
+        "writeStamp": 0
+      },
+      {
+        "bytes": 2624,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_LidOpen.bin",
+        "writeStamp": 134363258060803164
+      },
+      {
+        "bytes": 0,
+        "exists": false,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_縦バージョン.bin",
+        "writeStamp": 0
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "6afdba5e9d82f6a7e575b16a8fb41234",
+    "source": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_LidOpen.gltf",
+    "sourceBytes": 2744,
+    "sourceExists": true,
+    "sourceWriteStamp": 134363258060803164,
+    "type": "model",
+    "version": 1
+  }
+}

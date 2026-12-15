@@ -1,0 +1,393 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_decor_light_meshes.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "Decor_LanternPost",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Decor_LanternPost",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+     },
+     "indices": 6,
+     "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 7,
+      "NORMAL": 8,
+      "TEXCOORD_0": 9
+     },
+     "indices": 10,
+     "material": 2
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "DL_Iron",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.1,
+     0.09,
+     0.085,
+     1.0
+    ],
+    "metallicFactor": 0.85,
+    "roughnessFactor": 0.45,
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 3,
+     "heightScale": 0.01,
+     "maxOffset": 0.025,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  },
+  {
+   "name": "DL_LanternGlow",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     0.72,
+     0.38,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.4
+   },
+   "emissiveFactor": [
+    6.0,
+    3.4,
+    1.2
+   ]
+  },
+  {
+   "name": "DL_Stone",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.36,
+     0.34,
+     0.31,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.92,
+    "baseColorTexture": {
+     "index": 4
+    },
+    "metallicRoughnessTexture": {
+     "index": 5
+    }
+   },
+   "occlusionTexture": {
+    "index": 5,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 6,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 7,
+     "heightScale": 0.02,
+     "maxOffset": 0.05,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "Decor_LanternPost.bin",
+   "byteLength": 20832
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 4896,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 4896,
+   "byteLength": 4896,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 9792,
+   "byteLength": 3264,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 13056,
+   "byteLength": 1632,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 14688,
+   "byteLength": 1152,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 15840,
+   "byteLength": 1152,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 16992,
+   "byteLength": 384,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 17376,
+   "byteLength": 1152,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 18528,
+   "byteLength": 1152,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 19680,
+   "byteLength": 768,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 20448,
+   "byteLength": 384,
+   "target": 34963
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "count": 408,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -0.1599999964237213,
+    0.11999999731779099,
+    -0.1599999964237213
+   ],
+   "max": [
+    0.1599999964237213,
+    1.909999966621399,
+    0.1599999964237213
+   ]
+  },
+  {
+   "bufferView": 1,
+   "count": 408,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "count": 408,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "count": 408,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "count": 96,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -0.085,
+    1.36,
+    -0.085
+   ],
+   "max": [
+    0.085,
+    1.6800000000000002,
+    0.085
+   ]
+  },
+  {
+   "bufferView": 5,
+   "count": 96,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "count": 96,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 7,
+   "count": 96,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -0.20325349271297455,
+    0.0,
+    -0.20325349271297455
+   ],
+   "max": [
+    0.20325349271297455,
+    0.11999999731779099,
+    0.20325349271297455
+   ]
+  },
+  {
+   "bufferView": 8,
+   "count": 96,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 9,
+   "count": 96,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 10,
+   "count": 96,
+   "componentType": 5125,
+   "type": "SCALAR"
+  }
+ ],
+ "images": [
+  {
+   "uri": "HammeredMetal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "HammeredMetal_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "HammeredMetal_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "HammeredMetal_depth.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Rock.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Rock_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Rock_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Rock_depth.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  },
+  {
+   "sampler": 0,
+   "source": 4
+  },
+  {
+   "sampler": 0,
+   "source": 5
+  },
+  {
+   "sampler": 0,
+   "source": 6
+  },
+  {
+   "sampler": 0,
+   "source": 7
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ]
+}

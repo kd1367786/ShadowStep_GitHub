@@ -1,0 +1,163 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 90,
+        "cacheWriteStamp": 134417667910165636,
+        "path": "AssetCache/AnimationImportCache/b9a749c803971331d2c3df6745960f63.animcache",
+        "sourceBytes": 15222,
+        "sourceWriteStamp": 134416422596897240,
+        "validationDependencies": [
+          {
+            "bytes": 161992,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin.bin",
+            "writeStamp": 134416422596887245
+          }
+        ],
+        "validationToken": "701f15db6fdad1ed",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 447532,
+        "cacheWriteStamp": 134417667910337346,
+        "path": "AssetCache/ModelCpuCache/b9a749c803971331d2c3df6745960f63.modelcpu",
+        "sourceBytes": 15222,
+        "sourceWriteStamp": 134416422596897240,
+        "validationDependencies": [
+          {
+            "bytes": 161992,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin.bin",
+            "writeStamp": 134416422596887245
+          }
+        ],
+        "validationToken": "701f15db6fdad1ed",
+        "version": 4
+      },
+      "static-collider-skinned": {
+        "cacheBytes": 68776,
+        "cacheWriteStamp": 134417667951264999,
+        "path": "AssetCache/StaticColliderCache/4572db57a3b20665.tricache",
+        "sourceBytes": 15222,
+        "sourceWriteStamp": 134416422596897240,
+        "validationDependencies": [
+          {
+            "bytes": 161992,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin.bin",
+            "writeStamp": 134416422596887245
+          }
+        ],
+        "validationToken": "701f15db6fdad1ed",
+        "version": 1
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 161992,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin.bin",
+        "writeStamp": 134416422596887245
+      },
+      {
+        "bytes": 549710,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_LacquerWood.png",
+        "writeStamp": 134416422295395261
+      },
+      {
+        "bytes": 926969,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_LacquerWood_normal.png",
+        "writeStamp": 134416422295506917
+      },
+      {
+        "bytes": 134146,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_LacquerWood_depth.png",
+        "writeStamp": 134416422295664358
+      },
+      {
+        "bytes": 172565,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_LacquerWood_orm.png",
+        "writeStamp": 134416422295572229
+      },
+      {
+        "bytes": 132024,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_Quilt.png",
+        "writeStamp": 134416422296903052
+      },
+      {
+        "bytes": 364716,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_Quilt_normal.png",
+        "writeStamp": 134416422298341396
+      },
+      {
+        "bytes": 52465,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_Quilt_depth.png",
+        "writeStamp": 134416422299297458
+      },
+      {
+        "bytes": 65845,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_Quilt_orm.png",
+        "writeStamp": 134416422298976644
+      },
+      {
+        "bytes": 168106,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_Crystal.png",
+        "writeStamp": 134416422290301051
+      },
+      {
+        "bytes": 371891,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_Crystal_normal.png",
+        "writeStamp": 134416422291486187
+      },
+      {
+        "bytes": 92867,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_Crystal_orm.png",
+        "writeStamp": 134416422291895531
+      },
+      {
+        "bytes": 107881,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_HammeredMetal.png",
+        "writeStamp": 134416422293204774
+      },
+      {
+        "bytes": 287832,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_HammeredMetal_normal.png",
+        "writeStamp": 134416422294844333
+      },
+      {
+        "bytes": 55976,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_HammeredMetal_depth.png",
+        "writeStamp": 134416422295247081
+      },
+      {
+        "bytes": 98377,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_HammeredMetal_orm.png",
+        "writeStamp": 134416422295111523
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "b9a749c803971331d2c3df6745960f63",
+    "source": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin.gltf",
+    "sourceBytes": 15222,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422596897240,
+    "type": "model",
+    "version": 1
+  }
+}

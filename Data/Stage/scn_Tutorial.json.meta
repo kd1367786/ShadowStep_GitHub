@@ -1,0 +1,244 @@
+{
+  "assetDependencyCount": 34,
+  "assetMeta": {
+    "caches": {
+      "scene-runtime": {
+        "cacheBytes": 161560,
+        "cacheWriteStamp": 134411561756088978,
+        "path": "Data/Stage/scn_Tutorial.scene.bin",
+        "sourceBytes": 202075,
+        "sourceWriteStamp": 134411560949622648,
+        "validationDependencies": [],
+        "validationToken": "a1a23738ae3e0ea7",
+        "version": 3
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 16444987,
+        "exists": true,
+        "path": "Asset/Environment/croud.hdr",
+        "writeStamp": 134226738217784722
+      },
+      {
+        "bytes": 16885830,
+        "exists": true,
+        "path": "Asset/Environment/qwantani_dusk_2_puresky_4k.hdr",
+        "writeStamp": 134226058798273196
+      },
+      {
+        "bytes": 12659983,
+        "exists": true,
+        "path": "Asset/Environment/test1.hdr",
+        "writeStamp": 134237284560974397
+      },
+      {
+        "bytes": 3873446,
+        "exists": true,
+        "path": "Asset/Environment/test_sunny1.hdr",
+        "writeStamp": 134230341529862180
+      },
+      {
+        "bytes": 4256744,
+        "exists": true,
+        "path": "Asset/Font/Kaisei_Opti/KaiseiOpti-Bold.ttf",
+        "writeStamp": 134259580198423794
+      },
+      {
+        "bytes": 12300,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin.gltf",
+        "writeStamp": 134363830780911022
+      },
+      {
+        "bytes": 2706,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_Crystal.gltf",
+        "writeStamp": 134405376517955101
+      },
+      {
+        "bytes": 3666,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/灯り/Decor_LanternPost.gltf",
+        "writeStamp": 134405376517930043
+      },
+      {
+        "bytes": 1798,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/鏡の床/MirrorFloor.gltf",
+        "writeStamp": 134391379638000900
+      },
+      {
+        "bytes": 58467,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost2.gltf",
+        "writeStamp": 134403909293676375
+      },
+      {
+        "bytes": 4109,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinPillar_01/遺跡_7.gltf",
+        "writeStamp": 134272725890736858
+      },
+      {
+        "bytes": 5243,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_01/遺跡_8.gltf",
+        "writeStamp": 134272726549557077
+      },
+      {
+        "bytes": 1844,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Billding/Scaffold/足場.gltf",
+        "writeStamp": 134335653590133997
+      },
+      {
+        "bytes": 24779486,
+        "exists": true,
+        "path": "Asset/Sound/BGM/Stage/Peritune_Glistening_Ripples/Peritune_Glistening_Ripples.wav",
+        "writeStamp": 134321806054136564
+      },
+      {
+        "bytes": 79424,
+        "exists": true,
+        "path": "Asset/Sound/SE/Player/Hit.wav",
+        "writeStamp": 134370112466372495
+      },
+      {
+        "bytes": 860030,
+        "exists": true,
+        "path": "Asset/Sound/SE/ゴール/達成.wav",
+        "writeStamp": 134321806059888934
+      },
+      {
+        "bytes": 12392,
+        "exists": true,
+        "path": "Asset/Sound/SE/時間操作/time_dial_tick.wav",
+        "writeStamp": 134355031450348404
+      },
+      {
+        "bytes": 141164,
+        "exists": true,
+        "path": "Asset/Sound/SE/時間操作/time_forward_start.wav",
+        "writeStamp": 134355031449745151
+      },
+      {
+        "bytes": 352844,
+        "exists": true,
+        "path": "Asset/Sound/SE/時間操作/time_loop_forward.wav",
+        "writeStamp": 134355031451238717
+      },
+      {
+        "bytes": 679184,
+        "exists": true,
+        "path": "Asset/Sound/SE/時間操作/time_loop_pause.wav",
+        "writeStamp": 134355031451590426
+      },
+      {
+        "bytes": 352844,
+        "exists": true,
+        "path": "Asset/Sound/SE/時間操作/time_loop_rewind.wav",
+        "writeStamp": 134355031450805192
+      },
+      {
+        "bytes": 123520,
+        "exists": true,
+        "path": "Asset/Sound/SE/時間操作/time_resume.wav",
+        "writeStamp": 134355031450332368
+      },
+      {
+        "bytes": 176444,
+        "exists": true,
+        "path": "Asset/Sound/SE/時間操作/time_rewind_start.wav",
+        "writeStamp": 134355031449556419
+      },
+      {
+        "bytes": 282284,
+        "exists": true,
+        "path": "Asset/Sound/SE/時間操作/time_stop.wav",
+        "writeStamp": 134355031450175145
+      },
+      {
+        "bytes": 5769,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/Effect/Fx2D_Glow.png",
+        "writeStamp": 134351270590467109
+      },
+      {
+        "bytes": 299060,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/Floor/cobblestone_light.png",
+        "writeStamp": 134404745678984175
+      },
+      {
+        "bytes": 261820,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/TimeControl/auto_fast_forward_overlay.png",
+        "writeStamp": 134320992108221592
+      },
+      {
+        "bytes": 267727,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/TimeControl/auto_rewind_overlay.png",
+        "writeStamp": 134320992108136826
+      },
+      {
+        "bytes": 273283,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/TimeControl/time_dial_frame.png",
+        "writeStamp": 134281364276341826
+      },
+      {
+        "bytes": 1096,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/TimeControl/time_gauge_fill.png",
+        "writeStamp": 134321679348791594
+      },
+      {
+        "bytes": 1186,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/TimeControl/time_gauge_fill_depleted.png",
+        "writeStamp": 134321679348925653
+      },
+      {
+        "bytes": 4192,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/TimeControl/time_gauge_frame.png",
+        "writeStamp": 134321679348851267
+      },
+      {
+        "bytes": 1796,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/TimeControl/time_gauge_icon.png",
+        "writeStamp": 134321679348909741
+      },
+      {
+        "bytes": 620,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/TimeControl/time_gauge_lock.png",
+        "writeStamp": 134321679348742803
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "d6f83b3dff5ce907c1b3482b922c919e",
+    "source": "Data/Stage/scn_Tutorial.json",
+    "sourceBytes": 202075,
+    "sourceExists": true,
+    "sourceWriteStamp": 134411560949622648,
+    "type": "scene",
+    "version": 1
+  },
+  "compiledBinary": "Data/Stage/scn_Tutorial.scene.bin",
+  "componentCount": 51,
+  "componentTypeCount": 19,
+  "entityCount": 17,
+  "format": "Project1 Scene Runtime Cache",
+  "note": "JSON is authoritative. Delete this file or .scene.bin at any time; it will be rebuilt automatically.",
+  "source": "Data/Stage/scn_Tutorial.json",
+  "sourceBytes": 202075,
+  "sourceHashFnv1a64": "f3bd7ce22ce323bc",
+  "sourceWriteStamp": 134411560949622648,
+  "uniqueComponentPayloads": 49,
+  "validation": "fast=size+writeStamp; fallback=full FNV1a64 only when source timestamp changes",
+  "version": 3
+}

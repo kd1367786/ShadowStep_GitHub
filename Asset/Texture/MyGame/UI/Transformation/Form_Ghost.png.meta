@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 349652,
+        "cacheWriteStamp": 134371087619708750,
+        "path": "AssetCache/TextureCache/3a3f60d8d9a957afbd198c129b25ba53_linear.dds",
+        "sourceBytes": 23298,
+        "sourceWriteStamp": 134289321882811453,
+        "validationDependencies": [],
+        "validationToken": "5590e8a328cce408",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "3a3f60d8d9a957afbd198c129b25ba53",
+    "source": "Asset/Texture/MyGame/UI/Transformation/Form_Ghost.png",
+    "sourceBytes": 23298,
+    "sourceExists": true,
+    "sourceWriteStamp": 134289321882811453,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 52964,
+        "cacheWriteStamp": 134398993047434173,
+        "path": "AssetCache/SoundCache/88317e3a60159880d85de1d44f6f8814_runtime.wav",
+        "sourceBytes": 52964,
+        "sourceWriteStamp": 134398993047434173,
+        "validationDependencies": [],
+        "validationToken": "efcb2bad38b846c9",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "88317e3a60159880d85de1d44f6f8814",
+    "source": "Asset/Sound/SE/Ghost/ghost_wake.wav",
+    "sourceBytes": 52964,
+    "sourceExists": true,
+    "sourceWriteStamp": 134398993047434173,
+    "type": "sound",
+    "version": 1
+  }
+}

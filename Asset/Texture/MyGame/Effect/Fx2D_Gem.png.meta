@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417668021885509,
+        "path": "AssetCache/TextureCache/a8c03e5a641c6f07ae48e8272de53578_srgb.dds",
+        "sourceBytes": 7653,
+        "sourceWriteStamp": 134395233338227804,
+        "validationDependencies": [],
+        "validationToken": "c6bb30d7b6f39dde",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "a8c03e5a641c6f07ae48e8272de53578",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_Gem.png",
+    "sourceBytes": 7653,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395233338227804,
+    "type": "texture",
+    "version": 1
+  }
+}

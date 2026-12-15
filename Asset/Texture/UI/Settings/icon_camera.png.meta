@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417668019490545,
+        "path": "AssetCache/TextureCache/c50074955b41ed454305b818e3b25006_srgb.dds",
+        "sourceBytes": 3557,
+        "sourceWriteStamp": 134351695860196657,
+        "validationDependencies": [],
+        "validationToken": "d3573d6a209ca6b1",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c50074955b41ed454305b818e3b25006",
+    "source": "Asset/Texture/UI/Settings/icon_camera.png",
+    "sourceBytes": 3557,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351695860196657,
+    "type": "texture",
+    "version": 1
+  }
+}

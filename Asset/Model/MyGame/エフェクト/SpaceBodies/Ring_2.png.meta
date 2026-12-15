@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 22672,
+        "cacheWriteStamp": 134416871482404542,
+        "path": "AssetCache/TextureCache/1915c3dd88fe26d4fe6d7aa4a6c662c3_srgb.dds",
+        "sourceBytes": 1214,
+        "sourceWriteStamp": 134392254111087839,
+        "validationDependencies": [],
+        "validationToken": "f1ecbc1f0b5dc4df",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "1915c3dd88fe26d4fe6d7aa4a6c662c3",
+    "source": "Asset/Model/MyGame/エフェクト/SpaceBodies/Ring_2.png",
+    "sourceBytes": 1214,
+    "sourceExists": true,
+    "sourceWriteStamp": 134392254111087839,
+    "type": "texture",
+    "version": 1
+  }
+}

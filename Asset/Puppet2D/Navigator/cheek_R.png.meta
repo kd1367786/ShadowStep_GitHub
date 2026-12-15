@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 47296,
+        "cacheWriteStamp": 134399242973920835,
+        "path": "AssetCache/TextureCache/c58ba8e6235391fcd012f503cf483d3e_srgb.dds",
+        "sourceBytes": 3696,
+        "sourceWriteStamp": 134399238392804335,
+        "validationDependencies": [],
+        "validationToken": "58f2e1402eb3e71c",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c58ba8e6235391fcd012f503cf483d3e",
+    "source": "Asset/Puppet2D/Navigator/cheek_R.png",
+    "sourceBytes": 3696,
+    "sourceExists": true,
+    "sourceWriteStamp": 134399238392804335,
+    "type": "texture",
+    "version": 1
+  }
+}

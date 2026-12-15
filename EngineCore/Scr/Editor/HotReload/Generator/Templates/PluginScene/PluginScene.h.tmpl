@@ -1,0 +1,21 @@
+#pragma once
+#include "Framework/Scene/BaseScene.h"
+#include "Framework/HotReload/HotReloadPluginAPI.h"
+
+class {{NAME}} final : public BaseScene
+{
+public:
+	{{NAME}}() = default;
+	~{{NAME}}() override = default;
+	static constexpr SceneId StaticSceneId() noexcept { return SceneId::{{NAME}}; }
+
+	bool Init() override;
+	void Event() override;
+	void SaveData(Json& json) override;
+	void LoadData(Json& json) override;
+
+private:
+	int m_debugCounter = 0;
+};
+
+void Register_{{NAME}}(HotReload::HostContext& host, HotReload::SceneContext& scene);

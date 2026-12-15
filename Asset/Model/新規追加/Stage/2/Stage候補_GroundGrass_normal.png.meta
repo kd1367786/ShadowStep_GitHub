@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 5592532,
+        "cacheWriteStamp": 134417667822072163,
+        "path": "AssetCache/TextureCache/110ad9caa0ea366878d55d37a0e91b2e_linear.dds",
+        "sourceBytes": 1453219,
+        "sourceWriteStamp": 134416422316402031,
+        "validationDependencies": [],
+        "validationToken": "d231388dff58e30c",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "110ad9caa0ea366878d55d37a0e91b2e",
+    "source": "Asset/Model/新規追加/Stage/2/Stage候補_GroundGrass_normal.png",
+    "sourceBytes": 1453219,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422316402031,
+    "type": "texture",
+    "version": 1
+  }
+}

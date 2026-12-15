@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 456780,
+        "cacheWriteStamp": 134320227359093830,
+        "path": "AssetCache/TextureCache/1640f2de22dd158b1d7c9de53a8dabae_srgb.dds",
+        "sourceBytes": 14799,
+        "sourceWriteStamp": 134320222141902987,
+        "validationDependencies": [],
+        "validationToken": "fad3748ceb3ed0b8",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "1640f2de22dd158b1d7c9de53a8dabae",
+    "source": "Asset/Texture/MyGame/UI/ControlGuide/stage_select_action.png",
+    "sourceBytes": 14799,
+    "sourceExists": true,
+    "sourceWriteStamp": 134320222141902987,
+    "type": "texture",
+    "version": 1
+  }
+}

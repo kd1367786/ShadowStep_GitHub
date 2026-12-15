@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417678531704095,
+        "path": "AssetCache/TextureCache/5b6f72d6a4f039cab4f9a558b6c0f866_linear.dds",
+        "sourceBytes": 287347,
+        "sourceWriteStamp": 134416422312121024,
+        "validationDependencies": [],
+        "validationToken": "9d24961ed1a35b26",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417678518615939,
+        "path": "AssetCache/TextureCache/5b6f72d6a4f039cab4f9a558b6c0f866_srgb.dds",
+        "sourceBytes": 287347,
+        "sourceWriteStamp": 134416422312121024,
+        "validationDependencies": [],
+        "validationToken": "9d24961ed1a35b26",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "5b6f72d6a4f039cab4f9a558b6c0f866",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_02/遺跡_9_BrickOldGray_depth.png",
+    "sourceBytes": 287347,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422312121024,
+    "type": "texture",
+    "version": 1
+  }
+}

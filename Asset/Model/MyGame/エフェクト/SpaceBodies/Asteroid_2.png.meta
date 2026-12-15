@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 699200,
+        "cacheWriteStamp": 134417667947364012,
+        "path": "AssetCache/TextureCache/625c6b2ab93fda5a4348557830cb591c_srgb.dds",
+        "sourceBytes": 116095,
+        "sourceWriteStamp": 134392254201726588,
+        "validationDependencies": [],
+        "validationToken": "ab17f4f6fb9a9bb9",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "625c6b2ab93fda5a4348557830cb591c",
+    "source": "Asset/Model/MyGame/エフェクト/SpaceBodies/Asteroid_2.png",
+    "sourceBytes": 116095,
+    "sourceExists": true,
+    "sourceWriteStamp": 134392254201726588,
+    "type": "texture",
+    "version": 1
+  }
+}

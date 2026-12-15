@@ -1,0 +1,64 @@
+{
+  "assetDependencyCount": 4,
+  "assetMeta": {
+    "caches": {
+      "scene-runtime": {
+        "cacheBytes": 8691,
+        "cacheWriteStamp": 134414645580798384,
+        "path": "Data/SceneTransition/Flow/flw_IrisOutIn.scene.bin",
+        "sourceBytes": 10879,
+        "sourceWriteStamp": 134414610681480226,
+        "validationDependencies": [],
+        "validationToken": "099dd0ace62bea37",
+        "version": 3
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 16444987,
+        "exists": true,
+        "path": "Asset/Environment/croud.hdr",
+        "writeStamp": 134226738217784722
+      },
+      {
+        "bytes": 16885830,
+        "exists": true,
+        "path": "Asset/Environment/qwantani_dusk_2_puresky_4k.hdr",
+        "writeStamp": 134226058798273196
+      },
+      {
+        "bytes": 12659983,
+        "exists": true,
+        "path": "Asset/Environment/test1.hdr",
+        "writeStamp": 134237284560974397
+      },
+      {
+        "bytes": 3873446,
+        "exists": true,
+        "path": "Asset/Environment/test_sunny1.hdr",
+        "writeStamp": 134230341529862180
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "34fb373d2e7d075351a12219b0fb3041",
+    "source": "Data/SceneTransition/Flow/flw_IrisOutIn.json",
+    "sourceBytes": 10879,
+    "sourceExists": true,
+    "sourceWriteStamp": 134414610681480226,
+    "type": "scene",
+    "version": 1
+  },
+  "compiledBinary": "Data/SceneTransition/Flow/flw_IrisOutIn.scene.bin",
+  "componentCount": 3,
+  "componentTypeCount": 3,
+  "entityCount": 1,
+  "format": "Project1 Scene Runtime Cache",
+  "note": "JSON is authoritative. Delete this file or .scene.bin at any time; it will be rebuilt automatically.",
+  "source": "Data/SceneTransition/Flow/flw_IrisOutIn.json",
+  "sourceBytes": 10879,
+  "sourceHashFnv1a64": "c7641cce1a9f23d3",
+  "sourceWriteStamp": 134414610681480226,
+  "uniqueComponentPayloads": 3,
+  "validation": "fast=size+writeStamp; fallback=full FNV1a64 only when source timestamp changes",
+  "version": 3
+}

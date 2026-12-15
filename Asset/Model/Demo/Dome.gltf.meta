@@ -1,0 +1,128 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 907,
+        "cacheWriteStamp": 134417678393187722,
+        "path": "AssetCache/AnimationImportCache/799b0e61f9e1c319285d2fb0a3aeb9b0.animcache",
+        "sourceBytes": 16788,
+        "sourceWriteStamp": 134416422597319706,
+        "validationDependencies": [
+          {
+            "bytes": 65424,
+            "exists": true,
+            "path": "Asset/Model/Demo/Dome.bin",
+            "writeStamp": 134416422597304589
+          }
+        ],
+        "validationToken": "cd686eb5f8185b88",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 172451,
+        "cacheWriteStamp": 134417678393333045,
+        "path": "AssetCache/ModelCpuCache/799b0e61f9e1c319285d2fb0a3aeb9b0.modelcpu",
+        "sourceBytes": 16788,
+        "sourceWriteStamp": 134416422597319706,
+        "validationDependencies": [
+          {
+            "bytes": 65424,
+            "exists": true,
+            "path": "Asset/Model/Demo/Dome.bin",
+            "writeStamp": 134416422597304589
+          }
+        ],
+        "validationToken": "cd686eb5f8185b88",
+        "version": 4
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 65424,
+        "exists": true,
+        "path": "Asset/Model/Demo/Dome.bin",
+        "writeStamp": 134416422597304589
+      },
+      {
+        "bytes": 856713,
+        "exists": true,
+        "path": "Asset/Model/Demo/Dome_Rock.png",
+        "writeStamp": 134416422308665400
+      },
+      {
+        "bytes": 1832696,
+        "exists": true,
+        "path": "Asset/Model/Demo/Dome_Rock_normal.png",
+        "writeStamp": 134416422308688789
+      },
+      {
+        "bytes": 244271,
+        "exists": true,
+        "path": "Asset/Model/Demo/Dome_Rock_depth.png",
+        "writeStamp": 134416422308698785
+      },
+      {
+        "bytes": 386489,
+        "exists": true,
+        "path": "Asset/Model/Demo/Dome_Rock_orm.png",
+        "writeStamp": 134416422308688789
+      },
+      {
+        "bytes": 549710,
+        "exists": true,
+        "path": "Asset/Model/Demo/Dome_LacquerWood.png",
+        "writeStamp": 134416422308645447
+      },
+      {
+        "bytes": 926969,
+        "exists": true,
+        "path": "Asset/Model/Demo/Dome_LacquerWood_normal.png",
+        "writeStamp": 134416422308655399
+      },
+      {
+        "bytes": 134146,
+        "exists": true,
+        "path": "Asset/Model/Demo/Dome_LacquerWood_depth.png",
+        "writeStamp": 134416422308665400
+      },
+      {
+        "bytes": 172565,
+        "exists": true,
+        "path": "Asset/Model/Demo/Dome_LacquerWood_orm.png",
+        "writeStamp": 134416422308665400
+      },
+      {
+        "bytes": 107881,
+        "exists": true,
+        "path": "Asset/Model/Demo/Dome_HammeredMetal.png",
+        "writeStamp": 134416422306653540
+      },
+      {
+        "bytes": 287832,
+        "exists": true,
+        "path": "Asset/Model/Demo/Dome_HammeredMetal_normal.png",
+        "writeStamp": 134416422308249120
+      },
+      {
+        "bytes": 55976,
+        "exists": true,
+        "path": "Asset/Model/Demo/Dome_HammeredMetal_depth.png",
+        "writeStamp": 134416422308645447
+      },
+      {
+        "bytes": 98377,
+        "exists": true,
+        "path": "Asset/Model/Demo/Dome_HammeredMetal_orm.png",
+        "writeStamp": 134416422308502538
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "799b0e61f9e1c319285d2fb0a3aeb9b0",
+    "source": "Asset/Model/Demo/Dome.gltf",
+    "sourceBytes": 16788,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422597319706,
+    "type": "model",
+    "version": 1
+  }
+}

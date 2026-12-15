@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 44144,
+        "cacheWriteStamp": 134370112466442191,
+        "path": "AssetCache/SoundCache/219367e24be7193f009fb76f1444b8d9_runtime.wav",
+        "sourceBytes": 44144,
+        "sourceWriteStamp": 134370112466442191,
+        "validationDependencies": [],
+        "validationToken": "c374f605317ad431",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "219367e24be7193f009fb76f1444b8d9",
+    "source": "Asset/Sound/SE/Player/land.wav",
+    "sourceBytes": 44144,
+    "sourceExists": true,
+    "sourceWriteStamp": 134370112466442191,
+    "type": "sound",
+    "version": 1
+  }
+}

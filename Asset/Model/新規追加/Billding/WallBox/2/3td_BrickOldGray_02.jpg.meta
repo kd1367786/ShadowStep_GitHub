@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134415368195017286,
+        "path": "AssetCache/TextureCache/b158ce56f4b74f3adaa8792d0b3df0e9_srgb.dds",
+        "sourceBytes": 127768,
+        "sourceWriteStamp": 134272726549537089,
+        "validationDependencies": [],
+        "validationToken": "15133762796d5a77",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "b158ce56f4b74f3adaa8792d0b3df0e9",
+    "source": "Asset/Model/新規追加/Billding/WallBox/2/3td_BrickOldGray_02.jpg",
+    "sourceBytes": 127768,
+    "sourceExists": true,
+    "sourceWriteStamp": 134272726549537089,
+    "type": "texture",
+    "version": 1
+  }
+}

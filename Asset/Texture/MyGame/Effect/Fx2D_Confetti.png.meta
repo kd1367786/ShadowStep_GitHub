@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417668021408660,
+        "path": "AssetCache/TextureCache/a518ac6adda6035d869c9a18a9c33b97_srgb.dds",
+        "sourceBytes": 1946,
+        "sourceWriteStamp": 134395233337535270,
+        "validationDependencies": [],
+        "validationToken": "26ef6c651a2b4ba4",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "a518ac6adda6035d869c9a18a9c33b97",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_Confetti.png",
+    "sourceBytes": 1946,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395233337535270,
+    "type": "texture",
+    "version": 1
+  }
+}

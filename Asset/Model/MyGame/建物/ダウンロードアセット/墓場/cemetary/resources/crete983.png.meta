@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 5592552,
+        "cacheWriteStamp": 134417667789665312,
+        "path": "AssetCache/TextureCache/f6e48272b3f7bf8d91740f9e64209af1_srgb.dds",
+        "sourceBytes": 856203,
+        "sourceWriteStamp": 134274423176177829,
+        "validationDependencies": [],
+        "validationToken": "3dd00c851b72843e",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "f6e48272b3f7bf8d91740f9e64209af1",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/resources/crete983.png",
+    "sourceBytes": 856203,
+    "sourceExists": true,
+    "sourceWriteStamp": 134274423176177829,
+    "type": "texture",
+    "version": 1
+  }
+}

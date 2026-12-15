@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667962782490,
+        "path": "AssetCache/TextureCache/203ffc88ad2892d77f53828f8538e1ef_srgb.dds",
+        "sourceBytes": 3035,
+        "sourceWriteStamp": 134363854608382194,
+        "validationDependencies": [],
+        "validationToken": "a78efa87589aa8b4",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "203ffc88ad2892d77f53828f8538e1ef",
+    "source": "Asset/Texture/UI/Hud/icon_hourglass.png",
+    "sourceBytes": 3035,
+    "sourceExists": true,
+    "sourceWriteStamp": 134363854608382194,
+    "type": "texture",
+    "version": 1
+  }
+}

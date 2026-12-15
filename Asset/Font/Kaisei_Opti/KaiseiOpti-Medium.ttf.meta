@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "font-binary": {
+        "cacheBytes": 4265944,
+        "cacheWriteStamp": 134259580198077217,
+        "path": "AssetCache/FontCache/20581519666c2106b3445e7534a8862e_runtime.fontbin",
+        "sourceBytes": 4265944,
+        "sourceWriteStamp": 134259580198077217,
+        "validationDependencies": [],
+        "validationToken": "18d90aaa2297a372",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "20581519666c2106b3445e7534a8862e",
+    "source": "Asset/Font/Kaisei_Opti/KaiseiOpti-Medium.ttf",
+    "sourceBytes": 4265944,
+    "sourceExists": true,
+    "sourceWriteStamp": 134259580198077217,
+    "type": "font",
+    "version": 1
+  }
+}

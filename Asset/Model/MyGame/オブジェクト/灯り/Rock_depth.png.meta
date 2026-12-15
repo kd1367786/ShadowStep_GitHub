@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417667933599195,
+        "path": "AssetCache/TextureCache/d30b125ab6f0e121355454b55a82e128_linear.dds",
+        "sourceBytes": 244271,
+        "sourceWriteStamp": 134416422303223575,
+        "validationDependencies": [],
+        "validationToken": "5510a84d026b318d",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417667834550868,
+        "path": "AssetCache/TextureCache/d30b125ab6f0e121355454b55a82e128_srgb.dds",
+        "sourceBytes": 244271,
+        "sourceWriteStamp": 134416422303223575,
+        "validationDependencies": [],
+        "validationToken": "5510a84d026b318d",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "d30b125ab6f0e121355454b55a82e128",
+    "source": "Asset/Model/MyGame/オブジェクト/灯り/Rock_depth.png",
+    "sourceBytes": 244271,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422303223575,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 5592552,
+        "cacheWriteStamp": 134417667843314182,
+        "path": "AssetCache/TextureCache/33bbc839515c3b40a0a92a18230c9b42_srgb.dds",
+        "sourceBytes": 4194322,
+        "sourceWriteStamp": 134280300783981415,
+        "validationDependencies": [],
+        "validationToken": "44628e45c98fdb40",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "33bbc839515c3b40a0a92a18230c9b42",
+    "source": "Asset/Effect/Vfx/brackeys_vfx_bundle/brackeys_vfx_bundle/flipbooks/explosion_02_8x8.tga",
+    "sourceBytes": 4194322,
+    "sourceExists": true,
+    "sourceWriteStamp": 134280300783981415,
+    "type": "texture",
+    "version": 1
+  }
+}

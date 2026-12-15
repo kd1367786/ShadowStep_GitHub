@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 5776,
+        "cacheWriteStamp": 134417668019283829,
+        "path": "AssetCache/TextureCache/f0b3c9660064e2965aa145f23eda7f30_srgb.dds",
+        "sourceBytes": 151,
+        "sourceWriteStamp": 134351609979896499,
+        "validationDependencies": [],
+        "validationToken": "e38293a343f996f9",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "f0b3c9660064e2965aa145f23eda7f30",
+    "source": "Asset/Texture/UI/Settings/gradient_h.png",
+    "sourceBytes": 151,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351609979896499,
+    "type": "texture",
+    "version": 1
+  }
+}

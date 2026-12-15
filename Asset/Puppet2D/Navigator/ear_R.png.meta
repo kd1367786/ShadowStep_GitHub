@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 369268,
+        "cacheWriteStamp": 134399242971856742,
+        "path": "AssetCache/TextureCache/54d93b28467a9558eb6865d7b1b6fddf_srgb.dds",
+        "sourceBytes": 8953,
+        "sourceWriteStamp": 134399238018442896,
+        "validationDependencies": [],
+        "validationToken": "389cb9a3fad8e25d",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "54d93b28467a9558eb6865d7b1b6fddf",
+    "source": "Asset/Puppet2D/Navigator/ear_R.png",
+    "sourceBytes": 8953,
+    "sourceExists": true,
+    "sourceWriteStamp": 134399238018442896,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 5592532,
+        "cacheWriteStamp": 134417667807162669,
+        "path": "AssetCache/TextureCache/04c0f53a7a5427cb739594f9cc9a399a_linear.dds",
+        "sourceBytes": 1541104,
+        "sourceWriteStamp": 134416422311977119,
+        "validationDependencies": [],
+        "validationToken": "eaa79fd8a3ea70fb",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "04c0f53a7a5427cb739594f9cc9a399a",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_01/遺跡_8_ConcreteStain_normal.png",
+    "sourceBytes": 1541104,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422311977119,
+    "type": "texture",
+    "version": 1
+  }
+}

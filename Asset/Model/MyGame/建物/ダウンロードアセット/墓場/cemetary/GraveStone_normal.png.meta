@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 5592532,
+        "cacheWriteStamp": 134417667790503863,
+        "path": "AssetCache/TextureCache/44a22fcd6b204ff43d0d49b0480aab59_linear.dds",
+        "sourceBytes": 2002880,
+        "sourceWriteStamp": 134416422308804174,
+        "validationDependencies": [],
+        "validationToken": "41de2c6debfe34b2",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "44a22fcd6b204ff43d0d49b0480aab59",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/GraveStone_normal.png",
+    "sourceBytes": 2002880,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422308804174,
+    "type": "texture",
+    "version": 1
+  }
+}

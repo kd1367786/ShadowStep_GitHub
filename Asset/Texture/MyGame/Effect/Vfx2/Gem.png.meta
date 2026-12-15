@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667977498850,
+        "path": "AssetCache/TextureCache/330a48a56b99e0b7f4a1d365b32ec624_srgb.dds",
+        "sourceBytes": 7754,
+        "sourceWriteStamp": 134395245919033589,
+        "validationDependencies": [],
+        "validationToken": "b59f16a3e1fc1552",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "330a48a56b99e0b7f4a1d365b32ec624",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/Gem.png",
+    "sourceBytes": 7754,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245919033589,
+    "type": "texture",
+    "version": 1
+  }
+}

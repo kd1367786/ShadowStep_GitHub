@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417667924958536,
+        "path": "AssetCache/TextureCache/3956943a89798e7183d4d036d1aada37_linear.dds",
+        "sourceBytes": 244271,
+        "sourceWriteStamp": 134416422320647415,
+        "validationDependencies": [],
+        "validationToken": "0e68424bd91d2379",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417667827798086,
+        "path": "AssetCache/TextureCache/3956943a89798e7183d4d036d1aada37_srgb.dds",
+        "sourceBytes": 244271,
+        "sourceWriteStamp": 134416422320647415,
+        "validationDependencies": [],
+        "validationToken": "0e68424bd91d2379",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "3956943a89798e7183d4d036d1aada37",
+    "source": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_depth.png",
+    "sourceBytes": 244271,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422320647415,
+    "type": "texture",
+    "version": 1
+  }
+}

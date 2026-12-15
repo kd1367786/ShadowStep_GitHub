@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417668021755245,
+        "path": "AssetCache/TextureCache/8fb3de179cc5c873bd8cf41e570f9aae_srgb.dds",
+        "sourceBytes": 8736,
+        "sourceWriteStamp": 134395233338023249,
+        "validationDependencies": [],
+        "validationToken": "951e4d201ab87c85",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "8fb3de179cc5c873bd8cf41e570f9aae",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_FlareHex.png",
+    "sourceBytes": 8736,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395233338023249,
+    "type": "texture",
+    "version": 1
+  }
+}

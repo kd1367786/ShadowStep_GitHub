@@ -1,0 +1,18 @@
+#pragma once
+
+#include "Framework/ECS/ECSWorld.h"
+#include "Framework/HotReload/HotReloadPluginAPI.h"
+
+namespace ECS
+{
+	class {{NAME}} final : public ISystem
+	{
+	public:
+		void Update(World& world, float dt) override;
+	};
+}
+
+// 既存の登録キー・参照名との互換用。新規コードではECS::{{NAME}}を使う。
+using {{NAME}} = ECS::{{NAME}};
+
+void Register_{{NAME}}(HotReload::HostContext& host, HotReload::SceneContext& scene);

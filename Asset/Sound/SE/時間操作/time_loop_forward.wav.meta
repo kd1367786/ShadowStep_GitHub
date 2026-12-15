@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 352844,
+        "cacheWriteStamp": 134355031451238717,
+        "path": "AssetCache/SoundCache/425edeaadf03d1f077d51fab0ca882fe_runtime.wav",
+        "sourceBytes": 352844,
+        "sourceWriteStamp": 134355031451238717,
+        "validationDependencies": [],
+        "validationToken": "f52da35f180da38f",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "425edeaadf03d1f077d51fab0ca882fe",
+    "source": "Asset/Sound/SE/時間操作/time_loop_forward.wav",
+    "sourceBytes": 352844,
+    "sourceExists": true,
+    "sourceWriteStamp": 134355031451238717,
+    "type": "sound",
+    "version": 1
+  }
+}

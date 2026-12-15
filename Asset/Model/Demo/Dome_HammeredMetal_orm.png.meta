@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 349652,
+        "cacheWriteStamp": 134417678391699392,
+        "path": "AssetCache/TextureCache/71fc1bbf3376dcbc3a968ca9573f0d68_linear.dds",
+        "sourceBytes": 98377,
+        "sourceWriteStamp": 134416422308502538,
+        "validationDependencies": [],
+        "validationToken": "20ccc3a47626e929",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "71fc1bbf3376dcbc3a968ca9573f0d68",
+    "source": "Asset/Model/Demo/Dome_HammeredMetal_orm.png",
+    "sourceBytes": 98377,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422308502538,
+    "type": "texture",
+    "version": 1
+  }
+}

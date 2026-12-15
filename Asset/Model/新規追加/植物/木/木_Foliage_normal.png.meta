@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 5592532,
+        "cacheWriteStamp": 134416422883734476,
+        "path": "AssetCache/TextureCache/219f2782cbb09688d6f5d6aa4f916eed_linear.dds",
+        "sourceBytes": 1214940,
+        "sourceWriteStamp": 134416422317892423,
+        "validationDependencies": [],
+        "validationToken": "40dddae2b2b8a922",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "219f2782cbb09688d6f5d6aa4f916eed",
+    "source": "Asset/Model/新規追加/植物/木/木_Foliage_normal.png",
+    "sourceBytes": 0,
+    "sourceExists": false,
+    "sourceWriteStamp": 0,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667978884756,
+        "path": "AssetCache/TextureCache/63c7841d863f47c0438c1175dabf8c1b_srgb.dds",
+        "sourceBytes": 10869,
+        "sourceWriteStamp": 134395245925253616,
+        "validationDependencies": [],
+        "validationToken": "9cbf1df8c0ca5ac3",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "63c7841d863f47c0438c1175dabf8c1b",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/Sun.png",
+    "sourceBytes": 10869,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245925253616,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667960629028,
+        "path": "AssetCache/TextureCache/158af6f6d41490cf7042e3c097dd4c7a_srgb.dds",
+        "sourceBytes": 3922,
+        "sourceWriteStamp": 134351609979841231,
+        "validationDependencies": [],
+        "validationToken": "18cd4de91170d149",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "158af6f6d41490cf7042e3c097dd4c7a",
+    "source": "Asset/Texture/UI/Settings/pill_border.png",
+    "sourceBytes": 3922,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351609979841231,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 5592552,
+        "cacheWriteStamp": 134417676237662671,
+        "path": "AssetCache/TextureCache/5a2facf6dce05e4741707a17c0f2d01e_srgb.dds",
+        "sourceBytes": 4194322,
+        "sourceWriteStamp": 134280300784364899,
+        "validationDependencies": [],
+        "validationToken": "5f54773536883137",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "5a2facf6dce05e4741707a17c0f2d01e",
+    "source": "Asset/Effect/Vfx/brackeys_vfx_bundle/brackeys_vfx_bundle/flipbooks/explosion_smoke_01_8x8.tga",
+    "sourceBytes": 4194322,
+    "sourceExists": true,
+    "sourceWriteStamp": 134280300784364899,
+    "type": "texture",
+    "version": 1
+  }
+}

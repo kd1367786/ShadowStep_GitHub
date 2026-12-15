@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417668023022642,
+        "path": "AssetCache/TextureCache/44eba2844f7a2b5c33cd6ad23816d143_srgb.dds",
+        "sourceBytes": 6825,
+        "sourceWriteStamp": 134395233339740612,
+        "validationDependencies": [],
+        "validationToken": "053df0c08c0ca5ee",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "44eba2844f7a2b5c33cd6ad23816d143",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_Petal.png",
+    "sourceBytes": 6825,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395233339740612,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 7389,
+        "cacheWriteStamp": 134370758020859980,
+        "path": "AssetCache/AnimationImportCache/604d5109afcbbbbfc6a4a8e63ce8b349.animcache",
+        "sourceBytes": 75776,
+        "sourceWriteStamp": 134287338744377357,
+        "validationDependencies": [
+          {
+            "bytes": 204560,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/Characters/SK_Dungeon_KnightFemale_01/SK_Dungeon_KnightFemale_01.bin",
+            "writeStamp": 134287338744333237
+          }
+        ],
+        "validationToken": "4ee15b6159e092f6",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 330450,
+        "cacheWriteStamp": 134370758020965226,
+        "path": "AssetCache/ModelCpuCache/604d5109afcbbbbfc6a4a8e63ce8b349.modelcpu",
+        "sourceBytes": 75776,
+        "sourceWriteStamp": 134287338744377357,
+        "validationDependencies": [
+          {
+            "bytes": 204560,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/Characters/SK_Dungeon_KnightFemale_01/SK_Dungeon_KnightFemale_01.bin",
+            "writeStamp": 134287338744333237
+          }
+        ],
+        "validationToken": "4ee15b6159e092f6",
+        "version": 3
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 204560,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/Characters/SK_Dungeon_KnightFemale_01/SK_Dungeon_KnightFemale_01.bin",
+        "writeStamp": 134287338744333237
+      },
+      {
+        "bytes": 64284,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/Textures/PolygonMinis_Texture_01_A.png",
+        "writeStamp": 134287338754840302
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "604d5109afcbbbbfc6a4a8e63ce8b349",
+    "source": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/人/ローポリ人/Characters/SK_Dungeon_KnightFemale_01/SK_Dungeon_KnightFemale_01.gltf",
+    "sourceBytes": 75776,
+    "sourceExists": true,
+    "sourceWriteStamp": 134287338744377357,
+    "type": "model",
+    "version": 1
+  }
+}

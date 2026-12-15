@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667981556473,
+        "path": "AssetCache/TextureCache/46c2ea7bfee756d2c8705cfca2ef94eb_srgb.dds",
+        "sourceBytes": 6773,
+        "sourceWriteStamp": 134351270596204735,
+        "validationDependencies": [],
+        "validationToken": "8bc253978dcb1fa7",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "46c2ea7bfee756d2c8705cfca2ef94eb",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_Leaf.png",
+    "sourceBytes": 6773,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351270596204735,
+    "type": "texture",
+    "version": 1
+  }
+}

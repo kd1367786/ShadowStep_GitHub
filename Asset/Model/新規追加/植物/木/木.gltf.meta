@@ -1,0 +1,74 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 360,
+        "cacheWriteStamp": 134417676212494858,
+        "path": "AssetCache/AnimationImportCache/f32c549f34ff807bc553e9966f60bb2c.animcache",
+        "sourceBytes": 4746,
+        "sourceWriteStamp": 134416477950942817,
+        "validationDependencies": [
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/新規追加/植物/木/scene.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 21308,
+            "exists": true,
+            "path": "Asset/Model/新規追加/植物/木/木.bin",
+            "writeStamp": 134416477950944875
+          }
+        ],
+        "validationToken": "cda3365a1da0e7a0",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 64416,
+        "cacheWriteStamp": 134417676212580261,
+        "path": "AssetCache/ModelCpuCache/f32c549f34ff807bc553e9966f60bb2c.modelcpu",
+        "sourceBytes": 4746,
+        "sourceWriteStamp": 134416477950942817,
+        "validationDependencies": [
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/新規追加/植物/木/scene.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 21308,
+            "exists": true,
+            "path": "Asset/Model/新規追加/植物/木/木.bin",
+            "writeStamp": 134416477950944875
+          }
+        ],
+        "validationToken": "cda3365a1da0e7a0",
+        "version": 4
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 0,
+        "exists": false,
+        "path": "Asset/Model/新規追加/植物/木/scene.bin",
+        "writeStamp": 0
+      },
+      {
+        "bytes": 21308,
+        "exists": true,
+        "path": "Asset/Model/新規追加/植物/木/木.bin",
+        "writeStamp": 134416477950944875
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "f32c549f34ff807bc553e9966f60bb2c",
+    "source": "Asset/Model/新規追加/植物/木/木.gltf",
+    "sourceBytes": 4746,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416477950942817,
+    "type": "model",
+    "version": 1
+  }
+}

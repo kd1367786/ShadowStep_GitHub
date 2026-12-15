@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 349652,
+        "cacheWriteStamp": 134417678528411673,
+        "path": "AssetCache/TextureCache/b27b7c1a4dcb914dfdf621830f1c5a15_linear.dds",
+        "sourceBytes": 55976,
+        "sourceWriteStamp": 134416422289428528,
+        "validationDependencies": [],
+        "validationToken": "5a176327f0264762",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 349672,
+        "cacheWriteStamp": 134417678525897963,
+        "path": "AssetCache/TextureCache/b27b7c1a4dcb914dfdf621830f1c5a15_srgb.dds",
+        "sourceBytes": 55976,
+        "sourceWriteStamp": 134416422289428528,
+        "validationDependencies": [],
+        "validationToken": "5a176327f0264762",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "b27b7c1a4dcb914dfdf621830f1c5a15",
+    "source": "Asset/Model/MyGame/オブジェクト/時の足場/HammeredMetal_depth.png",
+    "sourceBytes": 55976,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422289428528,
+    "type": "texture",
+    "version": 1
+  }
+}

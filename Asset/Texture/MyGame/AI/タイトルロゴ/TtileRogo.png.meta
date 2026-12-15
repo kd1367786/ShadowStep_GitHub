@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 8385540,
+        "cacheWriteStamp": 134400445047512825,
+        "path": "AssetCache/TextureCache/c11dad5284ad8de6e6151363a2427370_srgb.dds",
+        "sourceBytes": 1604130,
+        "sourceWriteStamp": 134321053317056605,
+        "validationDependencies": [],
+        "validationToken": "02dcb2be23b36881",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c11dad5284ad8de6e6151363a2427370",
+    "source": "Asset/Texture/MyGame/AI/タイトルロゴ/TtileRogo.png",
+    "sourceBytes": 0,
+    "sourceExists": false,
+    "sourceWriteStamp": 0,
+    "type": "texture",
+    "version": 1
+  }
+}

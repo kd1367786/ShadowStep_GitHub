@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417676698368084,
+        "path": "AssetCache/TextureCache/c80d848a29234ea0a1f1294788c752e3_srgb.dds",
+        "sourceBytes": 1796,
+        "sourceWriteStamp": 134321679348909741,
+        "validationDependencies": [],
+        "validationToken": "b503c70e2c06e197",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c80d848a29234ea0a1f1294788c752e3",
+    "source": "Asset/Texture/MyGame/TimeControl/time_gauge_icon.png",
+    "sourceBytes": 1796,
+    "sourceExists": true,
+    "sourceWriteStamp": 134321679348909741,
+    "type": "texture",
+    "version": 1
+  }
+}

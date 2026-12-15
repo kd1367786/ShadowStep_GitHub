@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 349652,
+        "cacheWriteStamp": 134417667787785038,
+        "path": "AssetCache/TextureCache/c7aed22cf147ba6204f2b5bdf35a0a85_linear.dds",
+        "sourceBytes": 98377,
+        "sourceWriteStamp": 134416422295111523,
+        "validationDependencies": [],
+        "validationToken": "6613e5d2c48ac0eb",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c7aed22cf147ba6204f2b5bdf35a0a85",
+    "source": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_HammeredMetal_orm.png",
+    "sourceBytes": 98377,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422295111523,
+    "type": "texture",
+    "version": 1
+  }
+}

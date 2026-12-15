@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417668023667371,
+        "path": "AssetCache/TextureCache/620f641a3647a8ec752ceafa9d36347f_srgb.dds",
+        "sourceBytes": 7876,
+        "sourceWriteStamp": 134395233340498619,
+        "validationDependencies": [],
+        "validationToken": "5ea5485122579003",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "620f641a3647a8ec752ceafa9d36347f",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_Rune2.png",
+    "sourceBytes": 7876,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395233340498619,
+    "type": "texture",
+    "version": 1
+  }
+}

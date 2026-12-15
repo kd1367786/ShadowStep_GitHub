@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667976047207,
+        "path": "AssetCache/TextureCache/2e45bd22151e12d6c989ad2e672cd281_srgb.dds",
+        "sourceBytes": 7102,
+        "sourceWriteStamp": 134395245925564164,
+        "validationDependencies": [],
+        "validationToken": "8c907972ebec0849",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "2e45bd22151e12d6c989ad2e672cd281",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/Twirl.png",
+    "sourceBytes": 7102,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245925564164,
+    "type": "texture",
+    "version": 1
+  }
+}

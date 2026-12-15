@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 5592552,
+        "cacheWriteStamp": 134416422876055101,
+        "path": "AssetCache/TextureCache/222f7930960ea987ad6db798299d5c00_srgb.dds",
+        "sourceBytes": 694570,
+        "sourceWriteStamp": 134416422318085598,
+        "validationDependencies": [],
+        "validationToken": "a72c2e04dac0d103",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "222f7930960ea987ad6db798299d5c00",
+    "source": "Asset/Model/新規追加/植物/枯れ木/Old_Wood.png",
+    "sourceBytes": 0,
+    "sourceExists": false,
+    "sourceWriteStamp": 0,
+    "type": "texture",
+    "version": 1
+  }
+}

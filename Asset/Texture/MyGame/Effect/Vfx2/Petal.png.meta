@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667979473889,
+        "path": "AssetCache/TextureCache/01f104e75f35445a31e3c4fe0464fdd9_srgb.dds",
+        "sourceBytes": 5673,
+        "sourceWriteStamp": 134395245921561100,
+        "validationDependencies": [],
+        "validationToken": "348c28631705ad3b",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "01f104e75f35445a31e3c4fe0464fdd9",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/Petal.png",
+    "sourceBytes": 5673,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245921561100,
+    "type": "texture",
+    "version": 1
+  }
+}

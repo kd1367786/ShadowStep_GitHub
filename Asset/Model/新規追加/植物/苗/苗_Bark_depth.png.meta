@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134416422879862745,
+        "path": "AssetCache/TextureCache/106c81000bf585e5d7f70ce80698246c_linear.dds",
+        "sourceBytes": 245815,
+        "sourceWriteStamp": 134416422318155578,
+        "validationDependencies": [],
+        "validationToken": "2bad9f10b1e27d39",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134416422879702662,
+        "path": "AssetCache/TextureCache/106c81000bf585e5d7f70ce80698246c_srgb.dds",
+        "sourceBytes": 245815,
+        "sourceWriteStamp": 134416422318155578,
+        "validationDependencies": [],
+        "validationToken": "2bad9f10b1e27d39",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "106c81000bf585e5d7f70ce80698246c",
+    "source": "Asset/Model/新規追加/植物/苗/苗_Bark_depth.png",
+    "sourceBytes": 0,
+    "sourceExists": false,
+    "sourceWriteStamp": 0,
+    "type": "texture",
+    "version": 1
+  }
+}

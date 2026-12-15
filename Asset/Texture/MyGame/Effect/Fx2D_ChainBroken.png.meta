@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417668021133304,
+        "path": "AssetCache/TextureCache/42c43f7394a563de5c604a0705635e22_srgb.dds",
+        "sourceBytes": 8816,
+        "sourceWriteStamp": 134395233337044870,
+        "validationDependencies": [],
+        "validationToken": "e710147ed4713d18",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "42c43f7394a563de5c604a0705635e22",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_ChainBroken.png",
+    "sourceBytes": 8816,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395233337044870,
+    "type": "texture",
+    "version": 1
+  }
+}

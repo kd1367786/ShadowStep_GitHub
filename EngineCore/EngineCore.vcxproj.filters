@@ -1,0 +1,1737 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <Filter Include="Scr\Framework\Shader\ShaderHotReload">
+      <UniqueIdentifier>{4f1d7041-5814-4544-a1ef-a6bfa9cf6c3d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\HotReload\Generator\Templates\EcsComponent">
+      <UniqueIdentifier>{8fdca2e1-34c4-4b6a-bfc6-c592a9abf561}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\HotReload\Generator\Templates\EcsInstaller">
+      <UniqueIdentifier>{8b268447-5382-454a-a7d9-1fb1b87099d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\HotReload\Generator\Templates\EcsSystem">
+      <UniqueIdentifier>{9fd3e1b6-bcab-49f6-9f3c-65548b6c590e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\HotReload\Generator\Templates\Examples">
+      <UniqueIdentifier>{8b88af89-e86d-4250-999d-da8280ef5cd0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\HotReload\Generator\Templates\PluginCommandOnly">
+      <UniqueIdentifier>{5ccee262-5195-45f2-be6e-0cb2ecc494c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\HotReload\Generator\Templates\PluginGameObject">
+      <UniqueIdentifier>{8b779e58-cb03-4ad5-85bb-e74782ea84d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\HotReload\Generator\Templates\PluginScene">
+      <UniqueIdentifier>{6561d1dc-3937-4476-b7ec-2241902ad75a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\HotReload\Generator\Templates\SceneJson">
+      <UniqueIdentifier>{a6ece96a-12bf-4aea-9de0-e091c346127c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\HotReload\Generator\Templates">
+      <UniqueIdentifier>{c1f62523-f28e-4f8a-9d5f-4127dbb0e1a2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\NodeGraph">
+      <UniqueIdentifier>{2736b46c-6833-4231-b9d4-faf79806207c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MyLibrary">
+      <UniqueIdentifier>{6683b78e-4f37-8156-e147-edc0ddec41e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MyLibrary\imgui">
+      <UniqueIdentifier>{28b4c134-443f-1ed8-2a1c-0d52193c502b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MyLibrary\magic_enum">
+      <UniqueIdentifier>{cab31790-759b-8068-2072-3f32dbc9f063}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MyLibrary\tinygltf">
+      <UniqueIdentifier>{39748174-68c1-efd1-60d5-631d974034fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr">
+      <UniqueIdentifier>{add6021c-8ad8-9f78-c1e6-d93c3e025baf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor">
+      <UniqueIdentifier>{6e977e41-7db4-5044-2838-d960dc4f2e59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\AssetBrowser">
+      <UniqueIdentifier>{06ae1758-702b-3e88-b8f6-019f7c232b3a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\BaseEditor">
+      <UniqueIdentifier>{d10b8848-f777-6b22-6a35-e806ce244826}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\CsvEditor">
+      <UniqueIdentifier>{61eecdd1-072b-fe3d-9424-1b85530d0e6f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\FreeCamera">
+      <UniqueIdentifier>{aa6085a8-8b2c-e043-7a31-3e0da96048b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\GameScreen">
+      <UniqueIdentifier>{1de94b14-e523-a2be-7e7f-edaeced774a5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\HotReload">
+      <UniqueIdentifier>{91a9e25b-d808-c90c-9ec1-e986cddcfdb9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\HotReload\Build">
+      <UniqueIdentifier>{054d9ae5-881c-6236-216e-43f608221519}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\HotReload\Generator">
+      <UniqueIdentifier>{c094aa87-c059-4423-caff-f36c1db6bc30}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\HotReload\VisualStudio">
+      <UniqueIdentifier>{20ba9319-d410-5509-b8c2-ff91debf45c8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\Inspector">
+      <UniqueIdentifier>{379cdd56-143d-86ec-3916-25817f85593d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\Log">
+      <UniqueIdentifier>{41fc463c-e353-742f-b903-931d293fe980}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\NodeGraph">
+      <UniqueIdentifier>{62f01e72-1ec7-4304-7c7f-7877e4b92656}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\ObjectTree">
+      <UniqueIdentifier>{e98bfcab-8d65-1d12-4446-0201942693f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\ObjectTree\ECSObjectTree">
+      <UniqueIdentifier>{7dffd0fb-93b5-6040-69c2-74277a719be2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\ObjectTree\GameobjectTree">
+      <UniqueIdentifier>{d3d4afae-0323-09d3-6526-3392afb1f9f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\RenderSettings">
+      <UniqueIdentifier>{67c8e2b8-4660-be2f-38e7-9f5da4574508}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\SceneSwitch">
+      <UniqueIdentifier>{7b4adf70-06ba-b19a-8aac-d9779f21c9d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\Selection">
+      <UniqueIdentifier>{9672582d-f76d-27cf-c72c-ccfce9ab6128}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\TransformGizmo">
+      <UniqueIdentifier>{06182964-e0e5-1e0f-4700-de47daec213a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\UndoRedo">
+      <UniqueIdentifier>{ca7f4ae3-01a4-f417-10d3-675da4866856}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor\WeatherHdri">
+      <UniqueIdentifier>{9cb4ee96-64f7-e3ed-21fe-159906815ede}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\EngineCore">
+      <UniqueIdentifier>{0a53bbf9-b957-f5e3-d06f-38648666d343}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework">
+      <UniqueIdentifier>{2aa5b4ee-066d-4fb3-35c2-06b56ee9e04c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Asset">
+      <UniqueIdentifier>{ca10a2ba-df4d-ba01-b6e9-66cf2d66d0c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Audio">
+      <UniqueIdentifier>{c2001124-baa9-2b45-9876-911015cd4496}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Camera">
+      <UniqueIdentifier>{011c9410-26af-62f5-34a2-6344e85b2858}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Core">
+      <UniqueIdentifier>{4e95d65e-837c-801a-2088-8eef635aee36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Data">
+      <UniqueIdentifier>{b9ca7a8f-84a0-d0ed-31b4-ffc5091a63ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Debug">
+      <UniqueIdentifier>{ab5fc44c-ffc2-4814-18ba-e5a5ad2305c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\ECS">
+      <UniqueIdentifier>{bb7244da-c8b5-914c-8b01-fbefb614c7e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\ECS\AutoInstallers">
+      <UniqueIdentifier>{baae38e0-6fab-4be9-ae40-775fd19dc929}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\ECS\Components">
+      <UniqueIdentifier>{12f4c5e2-c68b-b9f9-fa81-07b4e1a685c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\ECS\Components\Move">
+      <UniqueIdentifier>{b71fb013-9578-a0e2-fe17-6d16cbd14733}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\ECS\Systems">
+      <UniqueIdentifier>{373b71b1-78c3-5420-7fbc-dbdaf4801b86}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\ECS\Systems\Move">
+      <UniqueIdentifier>{f277a817-5691-8ff1-83dd-f87e5dfb30cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Effekseer">
+      <UniqueIdentifier>{3022e1ed-d538-970a-4145-0ca8513ae84d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Environment">
+      <UniqueIdentifier>{9399085a-f3c0-4a1f-0a12-12bbe53d1e70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Graphics">
+      <UniqueIdentifier>{585e4f7a-1d17-91e8-0b96-1d63cce3a091}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Graphics\Device">
+      <UniqueIdentifier>{124b1882-0530-882b-28a0-5a97443e2c7d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Graphics\Geometry">
+      <UniqueIdentifier>{105fb668-e784-e60d-cbab-ad8776825990}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Graphics\Lighting">
+      <UniqueIdentifier>{57bc5ed9-ac2d-c18a-c230-8eab73b5ac68}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Graphics\Pipeline">
+      <UniqueIdentifier>{180b8fc2-b543-2642-0e32-f1e37d817bf8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Graphics\RayTracing">
+      <UniqueIdentifier>{01355316-a020-8407-1572-a17db57ae215}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Graphics\Renderer">
+      <UniqueIdentifier>{839db918-427a-3629-5373-4c77d4e6fc68}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Graphics\Resources">
+      <UniqueIdentifier>{6619d3bf-c27a-8aa4-7164-e69681bc4b4f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Graphics\Upscaling">
+      <UniqueIdentifier>{57c85845-a025-079e-b3d7-250ec23f4f22}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\HotReload">
+      <UniqueIdentifier>{90a4678b-c086-450f-d5eb-f9047571f9d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Input">
+      <UniqueIdentifier>{14c6194d-165f-316a-a0ad-483e60cabddc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Object">
+      <UniqueIdentifier>{7e370de2-d5bd-d40d-419f-1b469df394cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Physics">
+      <UniqueIdentifier>{75b46329-d27a-ee0f-1a6d-bc1e18b07f24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Platform">
+      <UniqueIdentifier>{96371fb0-3ed0-2123-d579-e1d9362b1030}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Security">
+      <UniqueIdentifier>{72a0c9e4-8d6f-427a-bef6-cc969fa3e08d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Runtime">
+      <UniqueIdentifier>{53a3fb9d-5bbe-5f6d-59f6-8d5a6b8f6297}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\SaveLoad">
+      <UniqueIdentifier>{d3e741a2-5c1b-d9e0-9108-359569fa8c7e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Scene">
+      <UniqueIdentifier>{3219f213-2acd-5528-d902-648435ca236d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Scene\Loading">
+      <UniqueIdentifier>{6d6c958e-1e61-c084-c9fe-b28f948948a1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader">
+      <UniqueIdentifier>{fc9b896b-7d86-4f8e-86ee-b249b3abb09a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\DebugLineShader">
+      <UniqueIdentifier>{ae165435-a363-0b59-7bbe-253587f6f4c7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\DeferredLightingShader">
+      <UniqueIdentifier>{7c2f438d-cb19-a0c3-6e80-3a020feee375}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\DXRReflectionShader">
+      <UniqueIdentifier>{43041ffe-77c4-a433-3488-7dc98702b9b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\EffectCompositeShader">
+      <UniqueIdentifier>{3729f21f-d96d-45ff-2666-e9406f0dba16}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\GroundIndicatorShader">
+      <UniqueIdentifier>{ced896f3-4b7b-19b9-ce46-5082775b35d4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\GTAOShader">
+      <UniqueIdentifier>{2aef7120-4ca9-b8be-ba77-245a1dd39091}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\HZBOcclusionShader">
+      <UniqueIdentifier>{ec5305d0-41ae-9bdf-b4e1-e552737ca5d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\PlainFogShader">
+      <UniqueIdentifier>{307d2bfc-1a02-2a10-1e01-cc3aab6b2997}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\PostProcessShader">
+      <UniqueIdentifier>{60a92723-9141-007a-2638-813b1bf2442f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\ShadowQueryShader">
+      <UniqueIdentifier>{57016e57-11fb-d630-5806-77e810b881d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\SpriteShader">
+      <UniqueIdentifier>{e55fea02-fabd-afc0-5467-e6347d2b9f8a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\SSGIShader">
+      <UniqueIdentifier>{ef05f287-1fac-d87a-e315-ac474f75da96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\SSRShader">
+      <UniqueIdentifier>{586de31f-80b8-190c-713b-3f9bf26d078f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\StandardShader">
+      <UniqueIdentifier>{5799d74e-2851-40d2-2633-9cfc00175d6f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\StandardShader\Aura">
+      <UniqueIdentifier>{5cefb17c-687a-5128-4b8f-c35d84da3f06}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\StandardShader\Cartoon">
+      <UniqueIdentifier>{a8424e9c-fe3c-0019-19da-db1adeaabc53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\StandardShader\Lit">
+      <UniqueIdentifier>{a62f6a8f-5d1a-c05d-cd81-810bda9f3b1c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\StandardShader\MeshShader">
+      <UniqueIdentifier>{1d494bda-c63b-03d2-704c-ee275acb85b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\StandardShader\Shadow">
+      <UniqueIdentifier>{8817455e-5d0d-eb45-fd68-4b8bdc99b770}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\StandardShader\Skybox">
+      <UniqueIdentifier>{8e79d945-9584-5d38-563c-87a4a16de9d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\StandardShader\Unlit">
+      <UniqueIdentifier>{74ec2fb2-3443-d6e1-9137-eec8c30e1814}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\StandardShader\Velocity">
+      <UniqueIdentifier>{fb0dabfa-0808-be53-4b16-a1dadc14e301}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\TemporalAccumulationShader">
+      <UniqueIdentifier>{d9b30517-9de5-a8ef-3d96-2ff23c583364}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\UpscalingShader">
+      <UniqueIdentifier>{f20517af-4924-76c2-ab4a-398be6a6011f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\VolumetricFogShader">
+      <UniqueIdentifier>{65cb66d9-5c58-fd1a-b8ef-d3ff90736621}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Graphics\Particles">
+      <UniqueIdentifier>{d5c344cf-27a6-4023-8c06-16cdd93dd352}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Framework\Shader\ParticleShader">
+      <UniqueIdentifier>{e9c9ac87-eaac-4553-a3a6-cca43ffc44a9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Scr\Framework\Graphics\Particles\ScreenParticleRenderer.cpp">
+      <Filter>Scr\Framework\Graphics\Particles</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\ShaderHotReload\ShaderHotReload.cpp">
+      <Filter>Scr\Framework\Shader\ShaderHotReload</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Core\EngineEvents.cpp">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Runtime\RuntimeBlackboard.cpp">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Security\SecureCrypto.cpp">
+      <Filter>Scr\Framework\Security</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Security\SecureStorage.cpp">
+      <Filter>Scr\Framework\Security</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Security\ContentIntegrity.cpp">
+      <Filter>Scr\Framework\Security</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Runtime\EditorBridge.cpp">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\EditorBridgeRegistration.cpp">
+      <Filter>Scr\Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Runtime\EditorRuntimeState.cpp">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui.cpp">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui_demo.cpp">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui_draw.cpp">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui_impl_dx12.cpp">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui_impl_win32.cpp">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui_stdlib.cpp">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui_tables.cpp">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui_widgets.cpp">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MyLibrary\imgui\ImGuizmo.cpp">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MyLibrary\tinygltf\TinyGltfmpl.cpp">
+      <Filter>MyLibrary\tinygltf</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\AssetBrowser\AssetBrowserEditor.cpp">
+      <Filter>Scr\Editor\AssetBrowser</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\CsvEditor\CsvEditor.cpp">
+      <Filter>Scr\Editor\CsvEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\EditorManager.cpp">
+      <Filter>Scr\Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\FreeCamera\FreeCamera.cpp">
+      <Filter>Scr\Editor\FreeCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\GameScreen\GameScreen.cpp">
+      <Filter>Scr\Editor\GameScreen</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\HotReload\Build\PluginBuildRunner.cpp">
+      <Filter>Scr\Editor\HotReload\Build</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\HotReload\Generator\GeneratorPaths.cpp">
+      <Filter>Scr\Editor\HotReload\Generator</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\HotReload\Generator\ManagedSources.cpp">
+      <Filter>Scr\Editor\HotReload\Generator</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\HotReload\Generator\SourceGenerator.cpp">
+      <Filter>Scr\Editor\HotReload\Generator</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\HotReload\Generator\SourceTemplates.cpp">
+      <Filter>Scr\Editor\HotReload\Generator</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\HotReload\HotReload.cpp">
+      <Filter>Scr\Editor\HotReload</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\HotReload\HotReloadEditorCommon.cpp">
+      <Filter>Scr\Editor\HotReload</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\HotReload\HotReloadEditorSettings.cpp">
+      <Filter>Scr\Editor\HotReload</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\HotReload\HotReloadOperationQueue.cpp">
+      <Filter>Scr\Editor\HotReload</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\HotReload\ShellOpen.cpp">
+      <Filter>Scr\Editor\HotReload</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\HotReload\VisualStudio\VsDteAutomation.cpp">
+      <Filter>Scr\Editor\HotReload\VisualStudio</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\HotReload\VisualStudio\VsProjectFile.cpp">
+      <Filter>Scr\Editor\HotReload\VisualStudio</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\ImGuiManager.cpp">
+      <Filter>Scr\Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\Inspector\Inspector.cpp">
+      <Filter>Scr\Editor\Inspector</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\Log\Log.cpp">
+      <Filter>Scr\Editor\Log</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\NodeGraph\NodeGraphEditor.cpp">
+      <Filter>Scr\Editor\NodeGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\NodeGraph\NodeGraphFunctionRegistry.cpp">
+      <Filter>Scr\Framework\NodeGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\NodeGraph\NodeGraphSignalRegistry.cpp">
+      <Filter>Scr\Framework\NodeGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\NodeGraph\NodeGraphTargetRegistry.cpp">
+      <Filter>Scr\Framework\NodeGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\NodeGraph\NodeGraphNodeTypes.cpp">
+      <Filter>Scr\Framework\NodeGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\NodeGraph\NodeGraphTypes.cpp">
+      <Filter>Scr\Framework\NodeGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\ObjectTree\ECSObjectTree\ECSObjectTree.cpp">
+      <Filter>Scr\Editor\ObjectTree\ECSObjectTree</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\ObjectTree\GameobjectTree\GameObjectTree.cpp">
+      <Filter>Scr\Editor\ObjectTree\GameobjectTree</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\RenderSettings\RenderSettingsWindow.cpp">
+      <Filter>Scr\Editor\RenderSettings</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Runtime\RuntimeFontManager.cpp">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\SceneSwitch\SceneSwitch.cpp">
+      <Filter>Scr\Editor\SceneSwitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\Selection\EditorSelection.cpp">
+      <Filter>Scr\Editor\Selection</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\TransformGizmo\TransformGizmoEditor.cpp">
+      <Filter>Scr\Editor\TransformGizmo</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\UndoRedo\EditorUndoRedo.cpp">
+      <Filter>Scr\Editor\UndoRedo</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Editor\WeatherHdri\WeatherHdriEditor.cpp">
+      <Filter>Scr\Editor\WeatherHdri</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\EngineCore\dllmain.cpp">
+      <Filter>Scr\EngineCore</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\EngineCore\Pch.cpp">
+      <Filter>Scr\EngineCore</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Asset\AssetMeta.cpp">
+      <Filter>Scr\Framework\Asset</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Audio\MyAudio.cpp">
+      <Filter>Scr\Framework\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Camera\Camera.cpp">
+      <Filter>Scr\Framework\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Core\AssetsDX12.cpp">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Core\Logger.cpp">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Core\FiniteMath.cpp">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Core\FrameLimiter.cpp">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Core\JobSystem.cpp">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Data\CsvDatabase.cpp">
+      <Filter>Scr\Framework\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Data\CsvTable.cpp">
+      <Filter>Scr\Framework\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Debug\CpuScopeProfiler.cpp">
+      <Filter>Scr\Framework\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Debug\DebugLineRenderer.cpp">
+      <Filter>Scr\Framework\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Debug\FPSCounter.cpp">
+      <Filter>Scr\Framework\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Debug\GpuProfiler.cpp">
+      <Filter>Scr\Framework\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Debug\Win32DebugExceptionFilter.cpp">
+      <Filter>Scr\Framework\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\ECS\AutoInstallers\DefaultECSInstallers.cpp">
+      <Filter>Scr\Framework\ECS\AutoInstallers</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\ECS\ECSComponentFactory.cpp">
+      <Filter>Scr\Framework\ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Effekseer\Effekseer_12.cpp">
+      <Filter>Scr\Framework\Effekseer</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Effekseer\EffekseerManagerDX12.cpp">
+      <Filter>Scr\Framework\Effekseer</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Environment\EnvironmentController.cpp">
+      <Filter>Scr\Framework\Environment</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Environment\SolarPosition.cpp">
+      <Filter>Scr\Framework\Environment</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Environment\WeatherProfile.cpp">
+      <Filter>Scr\Framework\Environment</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Device\DescriptorAllocator.cpp">
+      <Filter>Scr\Framework\Graphics\Device</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Device\Dx12Device.cpp">
+      <Filter>Scr\Framework\Graphics\Device</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Device\Sprite2DPassTarget.cpp">
+      <Filter>Scr\Framework\Graphics\Device</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Geometry\Mesh.cpp">
+      <Filter>Scr\Framework\Graphics\Geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Geometry\Model.cpp">
+      <Filter>Scr\Framework\Graphics\Geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Geometry\Polygon.cpp">
+      <Filter>Scr\Framework\Graphics\Geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Geometry\TrailPolygon.cpp">
+      <Filter>Scr\Framework\Graphics\Geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Lighting\HdriLoader.cpp">
+      <Filter>Scr\Framework\Graphics\Lighting</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Lighting\IblBaker.cpp">
+      <Filter>Scr\Framework\Graphics\Lighting</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Pipeline\PipelineState.cpp">
+      <Filter>Scr\Framework\Graphics\Pipeline</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\RayTracing\DxrReflection.cpp">
+      <Filter>Scr\Framework\Graphics\RayTracing</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\RayTracing\DxrSceneRegistration.cpp">
+      <Filter>Scr\Framework\Graphics\RayTracing</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Renderer\FrameRenderer.cpp">
+      <Filter>Scr\Framework\Graphics\Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Resources\RenderTarget.cpp">
+      <Filter>Scr\Framework\Graphics\Resources</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Resources\ShadowMap.cpp">
+      <Filter>Scr\Framework\Graphics\Resources</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Resources\Texture.cpp">
+      <Filter>Scr\Framework\Graphics\Resources</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Upscaling\Fsr3FrameGenerator.cpp">
+      <Filter>Scr\Framework\Graphics\Upscaling</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Upscaling\Fsr3Upscaler.cpp">
+      <Filter>Scr\Framework\Graphics\Upscaling</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Graphics\Upscaling\TemporalJitter.cpp">
+      <Filter>Scr\Framework\Graphics\Upscaling</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\HotReload\HotReloadDllManager.cpp">
+      <Filter>Scr\Framework\HotReload</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\HotReload\HotReloadPluginLocator.cpp">
+      <Filter>Scr\Framework\HotReload</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Input\Key.cpp">
+      <Filter>Scr\Framework\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Input\Mouse.cpp">
+      <Filter>Scr\Framework\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Input\SoftwareCursor.cpp">
+      <Filter>Scr\Framework\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Object\GameObject.cpp">
+      <Filter>Scr\Framework\Object</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Object\GameObjectFactory.cpp">
+      <Filter>Scr\Framework\Object</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Physics\BulletDebugDrawer.cpp">
+      <Filter>Scr\Framework\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Physics\ModelColliderBuilder.cpp">
+      <Filter>Scr\Framework\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Physics\PhysicsWorld.cpp">
+      <Filter>Scr\Framework\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Platform\Win32AppWindow.cpp">
+      <Filter>Scr\Framework\Platform</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Platform\Win32FileDialog.cpp">
+      <Filter>Scr\Framework\Platform</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Platform\Win32PathUtils.cpp">
+      <Filter>Scr\Framework\Platform</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Runtime\GamePauseState.cpp">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Runtime\RuntimeDisplaySettings.cpp">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Runtime\RuntimeGroundIndicators.cpp">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Runtime\RuntimePlainFogSettings.cpp">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Runtime\RuntimeSeeThrough.cpp">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Runtime\RuntimeShadowQuery.cpp">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Runtime\UserSettings.cpp">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\SaveLoad\SaveLoad.cpp">
+      <Filter>Scr\Framework\SaveLoad</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Scene\BaseScene.cpp">
+      <Filter>Scr\Framework\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Scene\Loading\SceneAssetWarmup.cpp">
+      <Filter>Scr\Framework\Scene\Loading</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Scene\Loading\SceneTransitionIris.cpp">
+      <Filter>Scr\Framework\Scene\Loading</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Scene\SceneFactory.cpp">
+      <Filter>Scr\Framework\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Scene\SceneManager.cpp">
+      <Filter>Scr\Framework\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Scene\SceneTransitionRuntimeState.cpp">
+      <Filter>Scr\Framework\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\DeferredLightingShader\DeferredLightingFullscreenPass.cpp">
+      <Filter>Scr\Framework\Shader\DeferredLightingShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\EffectCompositeShader\EffectCompositeShader.cpp">
+      <Filter>Scr\Framework\Shader\EffectCompositeShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\GroundIndicatorShader\GroundIndicatorShader.cpp">
+      <Filter>Scr\Framework\Shader\GroundIndicatorShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\GTAOShader\GtaoShader.cpp">
+      <Filter>Scr\Framework\Shader\GTAOShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\HZBOcclusionShader\HZBOcclusionBuffer.cpp">
+      <Filter>Scr\Framework\Shader\HZBOcclusionShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\PlainFogShader\PlainFogShader.cpp">
+      <Filter>Scr\Framework\Shader\PlainFogShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\PostProcessShader\PostProcessShader.cpp">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\ShaderManager.cpp">
+      <Filter>Scr\Framework\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\ShadowQueryShader\ShadowQueryPass.cpp">
+      <Filter>Scr\Framework\Shader\ShadowQueryShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\SpriteShader\SpriteShader.cpp">
+      <Filter>Scr\Framework\Shader\SpriteShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\SSGIShader\SsgiShader.cpp">
+      <Filter>Scr\Framework\Shader\SSGIShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\SSRShader\ScreenSpaceReflectionFullscreenPass.cpp">
+      <Filter>Scr\Framework\Shader\SSRShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\Aura\AuraShader.cpp">
+      <Filter>Scr\Framework\Shader\StandardShader\Aura</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\Cartoon\CartoonShader.cpp">
+      <Filter>Scr\Framework\Shader\StandardShader\Cartoon</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\Lit\LitShader.cpp">
+      <Filter>Scr\Framework\Shader\StandardShader\Lit</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\Shadow\ShadowShader.cpp">
+      <Filter>Scr\Framework\Shader\StandardShader\Shadow</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\StandardShader.cpp">
+      <Filter>Scr\Framework\Shader\StandardShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\StandardShader_SkyBodies.cpp">
+      <Filter>Scr\Framework\Shader\StandardShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\Unlit\UnLitShader.cpp">
+      <Filter>Scr\Framework\Shader\StandardShader\Unlit</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\Velocity\VelocityShader.cpp">
+      <Filter>Scr\Framework\Shader\StandardShader\Velocity</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\TemporalAccumulationShader\TemporalAccumulationShader.cpp">
+      <Filter>Scr\Framework\Shader\TemporalAccumulationShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\UpscalingShader\MotionVectorsPass.cpp">
+      <Filter>Scr\Framework\Shader\UpscalingShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Framework\Shader\VolumetricFogShader\VolumetricFogShader.cpp">
+      <Filter>Scr\Framework\Shader\VolumetricFogShader</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Scr\Framework\Graphics\Particles\ScreenParticleRenderer.h">
+      <Filter>Scr\Framework\Graphics\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\ShaderHotReload\ShaderHotReload.h">
+      <Filter>Scr\Framework\Shader\ShaderHotReload</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\EngineEvents.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\ProjectSettingsBridge.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Runtime\RuntimeBlackboard.h">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Security\SecureCrypto.h">
+      <Filter>Scr\Framework\Security</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Security\SecureStorage.h">
+      <Filter>Scr\Framework\Security</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Security\ProtectedValue.h">
+      <Filter>Scr\Framework\Security</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Security\ContentIntegrity.h">
+      <Filter>Scr\Framework\Security</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Security\ContentSigningPublicKey.inl">
+      <Filter>Scr\Framework\Security</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Runtime\EditorBridge.h">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\EditorBridgeRegistration.h">
+      <Filter>Scr\Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Resources\TextureHitTest.h">
+      <Filter>Scr\Framework\Graphics\Resources</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Runtime\EditorRuntimeState.h">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\imgui\imconfig.h">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\imgui\imgui.h">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\imgui\imgui_impl_dx12.h">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\imgui\imgui_impl_win32.h">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\imgui\imgui_internal.h">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\imgui\imgui_stdlib.h">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\imgui\ImGuizmo.h">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\imgui\imstb_rectpack.h">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\imgui\imstb_textedit.h">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\imgui\imstb_truetype.h">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\imgui\ja_glyph_ranges.h">
+      <Filter>MyLibrary\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum.hpp">
+      <Filter>MyLibrary\magic_enum</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_all.hpp">
+      <Filter>MyLibrary\magic_enum</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_containers.hpp">
+      <Filter>MyLibrary\magic_enum</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_flags.hpp">
+      <Filter>MyLibrary\magic_enum</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_format.hpp">
+      <Filter>MyLibrary\magic_enum</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_fuse.hpp">
+      <Filter>MyLibrary\magic_enum</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_iostream.hpp">
+      <Filter>MyLibrary\magic_enum</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_switch.hpp">
+      <Filter>MyLibrary\magic_enum</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_utility.hpp">
+      <Filter>MyLibrary\magic_enum</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\tinygltf\json.hpp">
+      <Filter>MyLibrary\tinygltf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\tinygltf\stb_image.h">
+      <Filter>MyLibrary\tinygltf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\tinygltf\stb_image_write.h">
+      <Filter>MyLibrary\tinygltf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MyLibrary\tinygltf\tiny_gltf.h">
+      <Filter>MyLibrary\tinygltf</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\AssetBrowser\AssetBrowserEditor.h">
+      <Filter>Scr\Editor\AssetBrowser</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\BaseEditor\BaseEditor.h">
+      <Filter>Scr\Editor\BaseEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\CsvEditor\CsvEditor.h">
+      <Filter>Scr\Editor\CsvEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\Editor.h">
+      <Filter>Scr\Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\EditorManager.h">
+      <Filter>Scr\Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\FreeCamera\FreeCamera.h">
+      <Filter>Scr\Editor\FreeCamera</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\GameScreen\GameScreen.h">
+      <Filter>Scr\Editor\GameScreen</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\HotReload\Build\PluginBuildRunner.h">
+      <Filter>Scr\Editor\HotReload\Build</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\HotReload\Generator\GeneratorPaths.h">
+      <Filter>Scr\Editor\HotReload\Generator</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\HotReload\Generator\ManagedSources.h">
+      <Filter>Scr\Editor\HotReload\Generator</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\HotReload\Generator\SourceGenerator.h">
+      <Filter>Scr\Editor\HotReload\Generator</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\HotReload\Generator\SourceTemplates.h">
+      <Filter>Scr\Editor\HotReload\Generator</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\HotReload\HotReload.h">
+      <Filter>Scr\Editor\HotReload</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\HotReload\HotReloadEditorCommon.h">
+      <Filter>Scr\Editor\HotReload</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\HotReload\HotReloadEditorSettings.h">
+      <Filter>Scr\Editor\HotReload</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\HotReload\HotReloadOperationQueue.h">
+      <Filter>Scr\Editor\HotReload</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\HotReload\ShellOpen.h">
+      <Filter>Scr\Editor\HotReload</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\HotReload\VisualStudio\VsDteAutomation.h">
+      <Filter>Scr\Editor\HotReload\VisualStudio</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\HotReload\VisualStudio\VsProjectFile.h">
+      <Filter>Scr\Editor\HotReload\VisualStudio</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\ImGuiManager.h">
+      <Filter>Scr\Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\Inspector\Inspector.h">
+      <Filter>Scr\Editor\Inspector</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\Log\Log.h">
+      <Filter>Scr\Editor\Log</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\NodeGraph\NodeGraphEditor.h">
+      <Filter>Scr\Editor\NodeGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\NodeGraph\NodeGraphFunctionRegistry.h">
+      <Filter>Scr\Framework\NodeGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\NodeGraph\NodeGraphSignalRegistry.h">
+      <Filter>Scr\Framework\NodeGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\NodeGraph\NodeGraphTargetRegistry.h">
+      <Filter>Scr\Framework\NodeGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\NodeGraph\NodeGraphNodeTypes.h">
+      <Filter>Scr\Framework\NodeGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\NodeGraph\NodeGraphTypes.h">
+      <Filter>Scr\Framework\NodeGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\ObjectTree\ECSObjectTree\ECSObjectTree.h">
+      <Filter>Scr\Editor\ObjectTree\ECSObjectTree</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\ObjectTree\GameobjectTree\GameObjectTree.h">
+      <Filter>Scr\Editor\ObjectTree\GameobjectTree</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\RenderSettings\RenderSettingsWindow.h">
+      <Filter>Scr\Editor\RenderSettings</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\RuntimeFontManager.h">
+      <Filter>Scr\Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Runtime\RuntimeFontManager.h">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\SceneSwitch\SceneSwitch.h">
+      <Filter>Scr\Editor\SceneSwitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Geometry\ModelRaycast.h">
+      <Filter>Scr\Framework\Graphics\Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\Selection\EditorSelection.h">
+      <Filter>Scr\Editor\Selection</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\Selection\EditorTextureHitTest.h">
+      <Filter>Scr\Editor\Selection</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\TransformGizmo\TransformGizmoEditor.h">
+      <Filter>Scr\Editor\TransformGizmo</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\UndoRedo\EditorUndoRedo.h">
+      <Filter>Scr\Editor\UndoRedo</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\WeatherHdri\WeatherHdriEditor.h">
+      <Filter>Scr\Editor\WeatherHdri</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\EngineCore\Pch.h">
+      <Filter>Scr\EngineCore</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Asset\AssetMeta.h">
+      <Filter>Scr\Framework\Asset</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Audio\MyAudio.h">
+      <Filter>Scr\Framework\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Camera\Camera.h">
+      <Filter>Scr\Framework\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\AppMath.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\Easing.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\AssetsDX12.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\CpuTimer.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\DataStorageDX12.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\EngineCoreAPI.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\FactoryRegistrationKey.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\Logger.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\ExceptionDiagnostics.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\FiniteMath.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\FrameLimiter.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\JobSystem.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\Random.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\StringUtil.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\Transform.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Core\Utf8StringUtil.h">
+      <Filter>Scr\Framework\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Data\CsvDatabase.h">
+      <Filter>Scr\Framework\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Data\CsvTable.h">
+      <Filter>Scr\Framework\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Debug\CpuScopeProfiler.h">
+      <Filter>Scr\Framework\Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Debug\DebugLineRenderer.h">
+      <Filter>Scr\Framework\Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Debug\FPSCounter.h">
+      <Filter>Scr\Framework\Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Debug\GpuProfiler.h">
+      <Filter>Scr\Framework\Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Debug\Win32DebugExceptionFilter.h">
+      <Filter>Scr\Framework\Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\ECS\Components\Move\TransformComponent.h">
+      <Filter>Scr\Framework\ECS\Components\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\ECS\ECSAutoRegistry.h">
+      <Filter>Scr\Framework\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\ECS\ECSComponentEditorRegistry.h">
+      <Filter>Scr\Framework\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\ECS\ECSComponentFactory.h">
+      <Filter>Scr\Framework\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\ECS\ECSConvenience.h">
+      <Filter>Scr\Framework\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\ECS\ECSObject.h">
+      <Filter>Scr\Framework\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\ECS\ECSWorld.h">
+      <Filter>Scr\Framework\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\ECS\Systems\Move\ParallelTransformHierarchy.h">
+      <Filter>Scr\Framework\ECS\Systems\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\ECS\Systems\Move\TransformHierarchySystem.h">
+      <Filter>Scr\Framework\ECS\Systems\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Effekseer\Effekseer_12.h">
+      <Filter>Scr\Framework\Effekseer</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Effekseer\EffekseerManagerDX12.h">
+      <Filter>Scr\Framework\Effekseer</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Environment\EnvironmentController.h">
+      <Filter>Scr\Framework\Environment</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Environment\SolarPosition.h">
+      <Filter>Scr\Framework\Environment</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Environment\WeatherProfile.h">
+      <Filter>Scr\Framework\Environment</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Framework.h">
+      <Filter>Scr\Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Device\D3D12MeshShaderSupport.h">
+      <Filter>Scr\Framework\Graphics\Device</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Device\DescriptorAllocator.h">
+      <Filter>Scr\Framework\Graphics\Device</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Device\Dx12Device.h">
+      <Filter>Scr\Framework\Graphics\Device</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Device\Sprite2DPassTarget.h">
+      <Filter>Scr\Framework\Graphics\Device</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Geometry\Material.h">
+      <Filter>Scr\Framework\Graphics\Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Geometry\Mesh.h">
+      <Filter>Scr\Framework\Graphics\Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Geometry\Model.h">
+      <Filter>Scr\Framework\Graphics\Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Geometry\Polygon.h">
+      <Filter>Scr\Framework\Graphics\Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Geometry\TrailPolygon.h">
+      <Filter>Scr\Framework\Graphics\Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Lighting\HdriLoader.h">
+      <Filter>Scr\Framework\Graphics\Lighting</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Lighting\IblBaker.h">
+      <Filter>Scr\Framework\Graphics\Lighting</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Pipeline\PipelineState.h">
+      <Filter>Scr\Framework\Graphics\Pipeline</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Pipeline\ResourceStateUtil.h">
+      <Filter>Scr\Framework\Graphics\Pipeline</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\RayTracing\DxrReflection.h">
+      <Filter>Scr\Framework\Graphics\RayTracing</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\RayTracing\DxrSceneRegistration.h">
+      <Filter>Scr\Framework\Graphics\RayTracing</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Renderer\FrameRenderer.h">
+      <Filter>Scr\Framework\Graphics\Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Renderer\RenderConfig.h">
+      <Filter>Scr\Framework\Graphics\Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Resources\ConstantBuffer.h">
+      <Filter>Scr\Framework\Graphics\Resources</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Resources\RenderTarget.h">
+      <Filter>Scr\Framework\Graphics\Resources</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Resources\ShadowMap.h">
+      <Filter>Scr\Framework\Graphics\Resources</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Resources\Texture.h">
+      <Filter>Scr\Framework\Graphics\Resources</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Upscaling\Fsr3FrameGenerator.h">
+      <Filter>Scr\Framework\Graphics\Upscaling</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Upscaling\Fsr3Upscaler.h">
+      <Filter>Scr\Framework\Graphics\Upscaling</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Graphics\Upscaling\TemporalJitter.h">
+      <Filter>Scr\Framework\Graphics\Upscaling</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\HotReload\HotReloadDllManager.h">
+      <Filter>Scr\Framework\HotReload</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\HotReload\HotReloadPluginAPI.h">
+      <Filter>Scr\Framework\HotReload</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\HotReload\HotReloadPluginGameObject.h">
+      <Filter>Scr\Framework\HotReload</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\HotReload\HotReloadPluginLocator.h">
+      <Filter>Scr\Framework\HotReload</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\HotReload\HotReloadRegistrationHelpers.h">
+      <Filter>Scr\Framework\HotReload</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Input\Key.h">
+      <Filter>Scr\Framework\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Input\Mouse.h">
+      <Filter>Scr\Framework\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Input\SoftwareCursor.h">
+      <Filter>Scr\Framework\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Object\GameObject.h">
+      <Filter>Scr\Framework\Object</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Object\GameObjectFactory.h">
+      <Filter>Scr\Framework\Object</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Physics\BulletDebugDrawer.h">
+      <Filter>Scr\Framework\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Physics\CollisionMath.h">
+      <Filter>Scr\Framework\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Physics\ModelColliderBuilder.h">
+      <Filter>Scr\Framework\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Physics\PhysicsConfig.h">
+      <Filter>Scr\Framework\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Physics\PhysicsEasy.h">
+      <Filter>Scr\Framework\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Physics\PhysicsTypes.h">
+      <Filter>Scr\Framework\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Physics\PhysicsWorld.h">
+      <Filter>Scr\Framework\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Platform\Win32AppWindow.h">
+      <Filter>Scr\Framework\Platform</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Platform\Win32FileDialog.h">
+      <Filter>Scr\Framework\Platform</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Platform\Win32PathUtils.h">
+      <Filter>Scr\Framework\Platform</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Runtime\GamePauseState.h">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Runtime\RuntimeDisplaySettings.h">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Runtime\RuntimeGroundIndicators.h">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Runtime\RuntimePlainFogSettings.h">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Runtime\RuntimeSeeThrough.h">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Runtime\RuntimeShadowQuery.h">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Runtime\UserSettings.h">
+      <Filter>Scr\Framework\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\SaveLoad\SaveLoad.h">
+      <Filter>Scr\Framework\SaveLoad</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Scene\BaseScene.h">
+      <Filter>Scr\Framework\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Scene\Loading\SceneAssetWarmup.h">
+      <Filter>Scr\Framework\Scene\Loading</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Scene\Loading\SceneTransitionIris.h">
+      <Filter>Scr\Framework\Scene\Loading</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Scene\SceneFactory.h">
+      <Filter>Scr\Framework\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Scene\SceneId.h">
+      <Filter>Scr\Framework\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Scene\SceneManager.h">
+      <Filter>Scr\Framework\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Scene\SceneTransitionRuntimeState.h">
+      <Filter>Scr\Framework\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\DeferredLightingShader\DeferredLightingFullscreenPass.h">
+      <Filter>Scr\Framework\Shader\DeferredLightingShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\EffectCompositeShader\EffectCompositeShader.h">
+      <Filter>Scr\Framework\Shader\EffectCompositeShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\GroundIndicatorShader\GroundIndicatorShader.h">
+      <Filter>Scr\Framework\Shader\GroundIndicatorShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\GTAOShader\GtaoShader.h">
+      <Filter>Scr\Framework\Shader\GTAOShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\HZBOcclusionShader\HZBOcclusionBuffer.h">
+      <Filter>Scr\Framework\Shader\HZBOcclusionShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\PlainFogShader\PlainFogShader.h">
+      <Filter>Scr\Framework\Shader\PlainFogShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\PostProcessShader\PostProcessShader.h">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\ShaderBytecodeCache.h">
+      <Filter>Scr\Framework\Shader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\ShaderManager.h">
+      <Filter>Scr\Framework\Shader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\ShaderPhase.h">
+      <Filter>Scr\Framework\Shader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\ShadowQueryShader\ShadowQueryPass.h">
+      <Filter>Scr\Framework\Shader\ShadowQueryShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\SpriteShader\Sprite2DCanvas.h">
+      <Filter>Scr\Framework\Shader\SpriteShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\SpriteShader\SpriteShader.h">
+      <Filter>Scr\Framework\Shader\SpriteShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\SSGIShader\SsgiShader.h">
+      <Filter>Scr\Framework\Shader\SSGIShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\SSRShader\ScreenSpaceReflectionFullscreenPass.h">
+      <Filter>Scr\Framework\Shader\SSRShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\Aura\AuraShader.h">
+      <Filter>Scr\Framework\Shader\StandardShader\Aura</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\Cartoon\CartoonShader.h">
+      <Filter>Scr\Framework\Shader\StandardShader\Cartoon</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\Lit\LitShader.h">
+      <Filter>Scr\Framework\Shader\StandardShader\Lit</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\MeshShaderPipelineUtils.h">
+      <Filter>Scr\Framework\Shader\StandardShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\Shadow\ShadowShader.h">
+      <Filter>Scr\Framework\Shader\StandardShader\Shadow</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\StandardShader.h">
+      <Filter>Scr\Framework\Shader\StandardShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\Unlit\UnLitShader.h">
+      <Filter>Scr\Framework\Shader\StandardShader\Unlit</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\Velocity\VelocityShader.h">
+      <Filter>Scr\Framework\Shader\StandardShader\Velocity</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\TemporalAccumulationShader\TemporalAccumulationShader.h">
+      <Filter>Scr\Framework\Shader\TemporalAccumulationShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\UpscalingShader\MotionVectorsPass.h">
+      <Filter>Scr\Framework\Shader\UpscalingShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Framework\Shader\VolumetricFogShader\VolumetricFogShader.h">
+      <Filter>Scr\Framework\Shader\VolumetricFogShader</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Scr\Framework\Shader\DebugLineShader\DebugLine_PS.hlsl">
+      <Filter>Scr\Framework\Shader\DebugLineShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\DebugLineShader\DebugLine_VS.hlsl">
+      <Filter>Scr\Framework\Shader\DebugLineShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\BloomAdd_PS.hlsl">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\BloomBlur_PS.hlsl">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\BloomCombine_PS.hlsl">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\BloomDownsample_PS.hlsl">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\BloomExtract_PS.hlsl">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\Copy_PS.hlsl">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\HDR10_PS.hlsl">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\PostProcess_PS.hlsl">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\PostProcess_VS.hlsl">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\SpriteShader\Sprite_PS.hlsl">
+      <Filter>Scr\Framework\Shader\SpriteShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\SpriteShader\Sprite_VS.hlsl">
+      <Filter>Scr\Framework\Shader\SpriteShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Cartoon\Cartoon_PS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Cartoon</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Cartoon\Cartoon_VS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Cartoon</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Lit\Lit_PS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Lit</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Lit\Lit_VS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Lit</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Shadow\Shadow_PS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Shadow</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Shadow\Shadow_VS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Shadow</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Unlit\UnLit_BrightMask_PS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Unlit</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Unlit\UnLit_PS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Unlit</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Unlit\UnLit_VS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Unlit</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Velocity\Velocity_PS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Velocity</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Velocity\Velocity_VS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Velocity</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\UpscalingShader\MotionVectors_PS.hlsl">
+      <Filter>Scr\Framework\Shader\UpscalingShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\UpscalingShader\MotionVectors_VS.hlsl">
+      <Filter>Scr\Framework\Shader\UpscalingShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\UpscalingShader\SpatialUpscale_PS.hlsl">
+      <Filter>Scr\Framework\Shader\UpscalingShader</Filter>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\UpscalingShader\SpatialUpscale_VS.hlsl">
+      <Filter>Scr\Framework\Shader\UpscalingShader</Filter>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Scr\Framework\Shader\ParticleShader\WorldParticle.hlsl">
+      <Filter>Scr\Framework\Shader\ParticleShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\ParticleShader\ParticleCommon.hlsli">
+      <Filter>Scr\Framework\Shader\ParticleShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\ParticleShader\ScreenParticle.hlsl">
+      <Filter>Scr\Framework\Shader\ParticleShader</Filter>
+    </None>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\Examples\HotReloadPlugin_GameObjectSample.cpp">
+      <Filter>Scr\Editor\HotReload\Generator\Templates\Examples</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\DebugLineShader\DebugLine_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\DebugLineShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\DebugLineShader\DebugLine_VS.shaderInc">
+      <Filter>Scr\Framework\Shader\DebugLineShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\DeferredLightingShader\DeferredLighting_PS.hlsl">
+      <Filter>Scr\Framework\Shader\DeferredLightingShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\DeferredLightingShader\DeferredShadowSampling.hlsli">
+      <Filter>Scr\Framework\Shader\DeferredLightingShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\DXRReflectionShader\DxrReflection.hlsl">
+      <Filter>Scr\Framework\Shader\DXRReflectionShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\DXRReflectionShader\DXRReflectionComposite_PS.hlsl">
+      <Filter>Scr\Framework\Shader\DXRReflectionShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\DXRReflectionShader\DxrReflectionInline_CS.hlsl">
+      <Filter>Scr\Framework\Shader\DXRReflectionShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\EffectCompositeShader\EffectComposite_PS.hlsl">
+      <Filter>Scr\Framework\Shader\EffectCompositeShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\GroundIndicatorShader\GroundIndicator_PS.hlsl">
+      <Filter>Scr\Framework\Shader\GroundIndicatorShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\GTAOShader\GTAO_Composite_PS.hlsl">
+      <Filter>Scr\Framework\Shader\GTAOShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\GTAOShader\GTAO_PS.hlsl">
+      <Filter>Scr\Framework\Shader\GTAOShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\GTAOShader\GTAO_Raw_PS.hlsl">
+      <Filter>Scr\Framework\Shader\GTAOShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\HZBOcclusionShader\HZB_Build_CS.hlsl">
+      <Filter>Scr\Framework\Shader\HZBOcclusionShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\inc_ShaderHeader.hlsli">
+      <Filter>Scr\Framework\Shader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\PlainFogShader\PlainFog_PS.hlsl">
+      <Filter>Scr\Framework\Shader\PlainFogShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\PostProcessShader\BloomAdd_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\PostProcessShader\BloomBlur_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\PostProcessShader\BloomCombine_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\PostProcessShader\BloomDownsample_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\PostProcessShader\BloomExtract_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\PostProcessShader\Copy_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\PostProcessShader\HDR10_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\PostProcessShader\PostProcess_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\PostProcessShader\PostProcess_VS.shaderInc">
+      <Filter>Scr\Framework\Shader\PostProcessShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\ShadowQueryShader\ShadowQuery_CS.hlsl">
+      <Filter>Scr\Framework\Shader\ShadowQueryShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\SpriteShader\Sprite_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\SpriteShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\SpriteShader\Sprite_VS.shaderInc">
+      <Filter>Scr\Framework\Shader\SpriteShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\SSGIShader\SSGI_Composite_PS.hlsl">
+      <Filter>Scr\Framework\Shader\SSGIShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\SSGIShader\SSGI_PS.hlsl">
+      <Filter>Scr\Framework\Shader\SSGIShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\SSGIShader\SSGI_Raw_PS.hlsl">
+      <Filter>Scr\Framework\Shader\SSGIShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\SSRShader\SSR_Composite_PS.hlsl">
+      <Filter>Scr\Framework\Shader\SSRShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Aura\Aura_PS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Aura</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Aura\Aura_VS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Aura</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Cartoon\Cartoon_MS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Cartoon</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Cartoon\Cartoon_Outline_PS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Cartoon</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Cartoon\Cartoon_Outline_VS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Cartoon</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Cartoon\Cartoon_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\StandardShader\Cartoon</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Cartoon\Cartoon_VS.shaderInc">
+      <Filter>Scr\Framework\Shader\StandardShader\Cartoon</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_DeferredGBuffer_PS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Lit</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_GBuffer_PS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Lit</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_MS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Lit</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\StandardShader\Lit</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_VS.shaderInc">
+      <Filter>Scr\Framework\Shader\StandardShader\Lit</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\MeshShader\MeshletCommon.hlsli">
+      <Filter>Scr\Framework\Shader\StandardShader\MeshShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\MeshShader\MeshShaderCulling.hlsli">
+      <Filter>Scr\Framework\Shader\StandardShader\MeshShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\MeshShader\MeshShaderTypes.hlsli">
+      <Filter>Scr\Framework\Shader\StandardShader\MeshShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\MeshShader\MeshShaderVertexFetch.hlsli">
+      <Filter>Scr\Framework\Shader\StandardShader\MeshShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Shadow\Shadow_DepthOnly_MS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Shadow</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Shadow\Shadow_MS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Shadow</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Shadow\Shadow_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\StandardShader\Shadow</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Shadow\Shadow_VS.shaderInc">
+      <Filter>Scr\Framework\Shader\StandardShader\Shadow</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Skybox\Skybox_PS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Skybox</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Skybox\Skybox_VS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Skybox</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Skybox\SkyBody.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Skybox</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Unlit\UnLit_BrightMask_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\StandardShader\Unlit</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Unlit\UnLit_MS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Unlit</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Unlit\UnLit_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\StandardShader\Unlit</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Unlit\UnLit_VS.shaderInc">
+      <Filter>Scr\Framework\Shader\StandardShader\Unlit</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Velocity\Velocity_MS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Velocity</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Velocity\Velocity_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\StandardShader\Velocity</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Velocity\Velocity_VS.shaderInc">
+      <Filter>Scr\Framework\Shader\StandardShader\Velocity</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\TemporalAccumulationShader\TemporalAccumulation_PS.hlsl">
+      <Filter>Scr\Framework\Shader\TemporalAccumulationShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\TemporalAccumulationShader\TemporalDepthCopy_PS.hlsl">
+      <Filter>Scr\Framework\Shader\TemporalAccumulationShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\UpscalingShader\MotionVectors_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\UpscalingShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\UpscalingShader\MotionVectors_VS.shaderInc">
+      <Filter>Scr\Framework\Shader\UpscalingShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\UpscalingShader\SpatialUpscale_PS.shaderInc">
+      <Filter>Scr\Framework\Shader\UpscalingShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\UpscalingShader\SpatialUpscale_VS.shaderInc">
+      <Filter>Scr\Framework\Shader\UpscalingShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\VolumetricFogShader\VolumetricFog_PS.hlsl">
+      <Filter>Scr\Framework\Shader\VolumetricFogShader</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\EcsComponent\EcsComponent.cpp.tmpl">
+      <Filter>Scr\Editor\HotReload\Generator\Templates\EcsComponent</Filter>
+    </None>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\EcsComponent\EcsComponent.h.tmpl">
+      <Filter>Scr\Editor\HotReload\Generator\Templates\EcsComponent</Filter>
+    </None>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\EcsInstaller\EcsInstaller.cpp.tmpl">
+      <Filter>Scr\Editor\HotReload\Generator\Templates\EcsInstaller</Filter>
+    </None>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\EcsInstaller\EcsInstaller.h.tmpl">
+      <Filter>Scr\Editor\HotReload\Generator\Templates\EcsInstaller</Filter>
+    </None>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\EcsSystem\EcsSystem.cpp.tmpl">
+      <Filter>Scr\Editor\HotReload\Generator\Templates\EcsSystem</Filter>
+    </None>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\EcsSystem\EcsSystem.h.tmpl">
+      <Filter>Scr\Editor\HotReload\Generator\Templates\EcsSystem</Filter>
+    </None>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\PluginCommandOnly\PluginCommandOnly.cpp.tmpl">
+      <Filter>Scr\Editor\HotReload\Generator\Templates\PluginCommandOnly</Filter>
+    </None>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\PluginCommandOnly\PluginCommandOnly.h.tmpl">
+      <Filter>Scr\Editor\HotReload\Generator\Templates\PluginCommandOnly</Filter>
+    </None>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\PluginGameObject\PluginGameObject.cpp.tmpl">
+      <Filter>Scr\Editor\HotReload\Generator\Templates\PluginGameObject</Filter>
+    </None>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\PluginGameObject\PluginGameObject.h.tmpl">
+      <Filter>Scr\Editor\HotReload\Generator\Templates\PluginGameObject</Filter>
+    </None>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\PluginScene\PluginScene.cpp.tmpl">
+      <Filter>Scr\Editor\HotReload\Generator\Templates\PluginScene</Filter>
+    </None>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\PluginScene\PluginScene.h.tmpl">
+      <Filter>Scr\Editor\HotReload\Generator\Templates\PluginScene</Filter>
+    </None>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\README.md">
+      <Filter>Scr\Editor\HotReload\Generator\Templates</Filter>
+    </None>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\SceneJson\SceneJson.json.tmpl">
+      <Filter>Scr\Editor\HotReload\Generator\Templates\SceneJson</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\LitVaryings.hlsli">
+      <Filter>Scr\Framework\Shader\StandardShader\Lit</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_DeferredGBuffer_EarlyDepth_PS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Lit</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_EarlyDepth_PS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Lit</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_GBuffer_EarlyDepth_PS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\Lit</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\StandardShader\MeshShader\MeshletCulling_AS.hlsl">
+      <Filter>Scr\Framework\Shader\StandardShader\MeshShader</Filter>
+    </None>
+    <None Include="Scr\Framework\Shader\VolumetricFogShader\SunGlare_PS.hlsl">
+      <Filter>Scr\Framework\Shader\VolumetricFogShader</Filter>
+    </None>
+  </ItemGroup>
+</Project>

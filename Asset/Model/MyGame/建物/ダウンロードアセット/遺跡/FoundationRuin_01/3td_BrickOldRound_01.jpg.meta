@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134415368188390066,
+        "path": "AssetCache/TextureCache/90676825ff50c9db6cdc7fe05c6bd6cb_srgb.dds",
+        "sourceBytes": 136480,
+        "sourceWriteStamp": 134280349213067118,
+        "validationDependencies": [],
+        "validationToken": "90f889fc676ff0ad",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "90676825ff50c9db6cdc7fe05c6bd6cb",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/FoundationRuin_01/3td_BrickOldRound_01.jpg",
+    "sourceBytes": 136480,
+    "sourceExists": true,
+    "sourceWriteStamp": 134280349213067118,
+    "type": "texture",
+    "version": 1
+  }
+}

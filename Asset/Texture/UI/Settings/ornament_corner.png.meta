@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 49292,
+        "cacheWriteStamp": 134417667961586163,
+        "path": "AssetCache/TextureCache/bb079e4c89f7c1c985df899ad1eb4228_srgb.dds",
+        "sourceBytes": 816,
+        "sourceWriteStamp": 134351609982550246,
+        "validationDependencies": [],
+        "validationToken": "2676d3214a8541dd",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "bb079e4c89f7c1c985df899ad1eb4228",
+    "source": "Asset/Texture/UI/Settings/ornament_corner.png",
+    "sourceBytes": 816,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351609982550246,
+    "type": "texture",
+    "version": 1
+  }
+}

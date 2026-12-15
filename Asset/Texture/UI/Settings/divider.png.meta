@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 174992,
+        "cacheWriteStamp": 134417668019153555,
+        "path": "AssetCache/TextureCache/8bb6b01d54fc267e975755b78fffc439_srgb.dds",
+        "sourceBytes": 1287,
+        "sourceWriteStamp": 134351609982611813,
+        "validationDependencies": [],
+        "validationToken": "5c91fb36f6366699",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "8bb6b01d54fc267e975755b78fffc439",
+    "source": "Asset/Texture/UI/Settings/divider.png",
+    "sourceBytes": 1287,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351609982611813,
+    "type": "texture",
+    "version": 1
+  }
+}

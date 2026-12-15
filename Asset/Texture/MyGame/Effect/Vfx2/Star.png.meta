@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667979938041,
+        "path": "AssetCache/TextureCache/bb86f2bd01ca17e6ed0900716c6b5a2a_srgb.dds",
+        "sourceBytes": 7942,
+        "sourceWriteStamp": 134395245924546731,
+        "validationDependencies": [],
+        "validationToken": "9d22293daf6b4734",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "bb86f2bd01ca17e6ed0900716c6b5a2a",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/Star.png",
+    "sourceBytes": 7942,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245924546731,
+    "type": "texture",
+    "version": 1
+  }
+}

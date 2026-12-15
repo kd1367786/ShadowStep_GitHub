@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 21992,
+        "cacheWriteStamp": 134417667961676304,
+        "path": "AssetCache/TextureCache/ef2321ecf781938f7fdf4da8ca6f314c_srgb.dds",
+        "sourceBytes": 1320,
+        "sourceWriteStamp": 134369424797228504,
+        "validationDependencies": [],
+        "validationToken": "190dc674c9dea30e",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "ef2321ecf781938f7fdf4da8ca6f314c",
+    "source": "Asset/Texture/UI/Hud/v2/keycap.png",
+    "sourceBytes": 1320,
+    "sourceExists": true,
+    "sourceWriteStamp": 134369424797228504,
+    "type": "texture",
+    "version": 1
+  }
+}

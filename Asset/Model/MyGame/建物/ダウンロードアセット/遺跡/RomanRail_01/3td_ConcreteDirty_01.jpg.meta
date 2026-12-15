@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134415368180672392,
+        "path": "AssetCache/TextureCache/b5d5377f1ecdfb34e5b470a4a34d51c9_srgb.dds",
+        "sourceBytes": 89044,
+        "sourceWriteStamp": 134272723539683867,
+        "validationDependencies": [],
+        "validationToken": "cb2f0e4bd9268112",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "b5d5377f1ecdfb34e5b470a4a34d51c9",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RomanRail_01/3td_ConcreteDirty_01.jpg",
+    "sourceBytes": 89044,
+    "sourceExists": true,
+    "sourceWriteStamp": 134272723539683867,
+    "type": "texture",
+    "version": 1
+  }
+}

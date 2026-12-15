@@ -1,0 +1,51 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 10420,
+        "cacheWriteStamp": 134417678394535275,
+        "path": "AssetCache/AnimationImportCache/f6d8c320f2883fea6ea91e115c848db8.animcache",
+        "sourceBytes": 8250,
+        "sourceWriteStamp": 134398991838072489,
+        "validationDependencies": [
+          {
+            "bytes": 141044,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost2.bin",
+            "writeStamp": 134416422597189444
+          },
+          {
+            "bytes": 8004,
+            "exists": true,
+            "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost2_Pet.bin",
+            "writeStamp": 134398991838057432
+          }
+        ],
+        "validationToken": "dbabf480dd4c89dc",
+        "version": 1
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 141044,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost2.bin",
+        "writeStamp": 134416422597189444
+      },
+      {
+        "bytes": 8004,
+        "exists": true,
+        "path": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost2_Pet.bin",
+        "writeStamp": 134398991838057432
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "f6d8c320f2883fea6ea91e115c848db8",
+    "source": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost2_Pet.gltf",
+    "sourceBytes": 8250,
+    "sourceExists": true,
+    "sourceWriteStamp": 134398991838072489,
+    "type": "model",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 5592532,
+        "cacheWriteStamp": 134416422878773060,
+        "path": "AssetCache/TextureCache/d27d2a4ae7b48361d10d19e1ebb70dbf_linear.dds",
+        "sourceBytes": 1462063,
+        "sourceWriteStamp": 134416422318466496,
+        "validationDependencies": [],
+        "validationToken": "d49e599825c3b1b4",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "d27d2a4ae7b48361d10d19e1ebb70dbf",
+    "source": "Asset/Model/新規追加/植物/苗/苗_BigLeaf_normal.png",
+    "sourceBytes": 0,
+    "sourceExists": false,
+    "sourceWriteStamp": 0,
+    "type": "texture",
+    "version": 1
+  }
+}

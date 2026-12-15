@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667974692232,
+        "path": "AssetCache/TextureCache/3fecb3bb6abfddcdcb9c1095a0eab461_srgb.dds",
+        "sourceBytes": 6639,
+        "sourceWriteStamp": 134395245924032145,
+        "validationDependencies": [],
+        "validationToken": "e9e8846b7e6f1b7d",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "3fecb3bb6abfddcdcb9c1095a0eab461",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/Sparkle.png",
+    "sourceBytes": 6639,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245924032145,
+    "type": "texture",
+    "version": 1
+  }
+}

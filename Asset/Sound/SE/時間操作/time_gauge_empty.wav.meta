@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 158804,
+        "cacheWriteStamp": 134370112468855152,
+        "path": "AssetCache/SoundCache/cd4c136334b580171da5cb04fb8ba1be_runtime.wav",
+        "sourceBytes": 158804,
+        "sourceWriteStamp": 134370112468855152,
+        "validationDependencies": [],
+        "validationToken": "133a70bb0699d6e1",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "cd4c136334b580171da5cb04fb8ba1be",
+    "source": "Asset/Sound/SE/時間操作/time_gauge_empty.wav",
+    "sourceBytes": 158804,
+    "sourceExists": true,
+    "sourceWriteStamp": 134370112468855152,
+    "type": "sound",
+    "version": 1
+  }
+}

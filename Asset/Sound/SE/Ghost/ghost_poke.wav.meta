@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 35324,
+        "cacheWriteStamp": 134398993047188698,
+        "path": "AssetCache/SoundCache/e638111460f7d649e3ec70613c6ee7b7_runtime.wav",
+        "sourceBytes": 35324,
+        "sourceWriteStamp": 134398993047188698,
+        "validationDependencies": [],
+        "validationToken": "6d53d2e3bf15e64b",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "e638111460f7d649e3ec70613c6ee7b7",
+    "source": "Asset/Sound/SE/Ghost/ghost_poke.wav",
+    "sourceBytes": 35324,
+    "sourceExists": true,
+    "sourceWriteStamp": 134398993047188698,
+    "type": "sound",
+    "version": 1
+  }
+}

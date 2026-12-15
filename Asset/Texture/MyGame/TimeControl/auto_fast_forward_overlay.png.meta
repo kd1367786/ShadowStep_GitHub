@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 5592552,
+        "cacheWriteStamp": 134417676693982363,
+        "path": "AssetCache/TextureCache/e4c022753959dab1999b5bf4e1aa3f49_srgb.dds",
+        "sourceBytes": 261820,
+        "sourceWriteStamp": 134320992108221592,
+        "validationDependencies": [],
+        "validationToken": "18bc17cbdcc6154d",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "e4c022753959dab1999b5bf4e1aa3f49",
+    "source": "Asset/Texture/MyGame/TimeControl/auto_fast_forward_overlay.png",
+    "sourceBytes": 261820,
+    "sourceExists": true,
+    "sourceWriteStamp": 134320992108221592,
+    "type": "texture",
+    "version": 1
+  }
+}

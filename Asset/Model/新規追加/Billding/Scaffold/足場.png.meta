@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417678519825717,
+        "path": "AssetCache/TextureCache/7445befa4fcbe0f96b38d49c32ca8952_srgb.dds",
+        "sourceBytes": 587131,
+        "sourceWriteStamp": 134416422329714369,
+        "validationDependencies": [],
+        "validationToken": "da7c053cbe320db4",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "7445befa4fcbe0f96b38d49c32ca8952",
+    "source": "Asset/Model/新規追加/Billding/Scaffold/足場.png",
+    "sourceBytes": 587131,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422329714369,
+    "type": "texture",
+    "version": 1
+  }
+}

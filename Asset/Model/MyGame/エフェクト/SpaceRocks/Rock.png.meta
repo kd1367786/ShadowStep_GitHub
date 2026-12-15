@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 5592552,
+        "cacheWriteStamp": 134417667826349961,
+        "path": "AssetCache/TextureCache/572ea792c1f54fbda73c586cf7c6bceb_srgb.dds",
+        "sourceBytes": 856713,
+        "sourceWriteStamp": 134416422320617339,
+        "validationDependencies": [],
+        "validationToken": "0395986db07c0566",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "572ea792c1f54fbda73c586cf7c6bceb",
+    "source": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock.png",
+    "sourceBytes": 856713,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422320617339,
+    "type": "texture",
+    "version": 1
+  }
+}

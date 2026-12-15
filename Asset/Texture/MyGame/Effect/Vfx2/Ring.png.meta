@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667975058316,
+        "path": "AssetCache/TextureCache/b427d5af7766e56c98cd61def813f837_srgb.dds",
+        "sourceBytes": 6526,
+        "sourceWriteStamp": 134395245922097887,
+        "validationDependencies": [],
+        "validationToken": "8235ba964de6f183",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "b427d5af7766e56c98cd61def813f837",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/Ring.png",
+    "sourceBytes": 6526,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245922097887,
+    "type": "texture",
+    "version": 1
+  }
+}

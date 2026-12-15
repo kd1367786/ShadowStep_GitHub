@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667976956734,
+        "path": "AssetCache/TextureCache/8dda65c3377d73626868ae89bfcb8bba_srgb.dds",
+        "sourceBytes": 6406,
+        "sourceWriteStamp": 134395245921791586,
+        "validationDependencies": [],
+        "validationToken": "eba56912cc69863e",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "8dda65c3377d73626868ae89bfcb8bba",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/Rays.png",
+    "sourceBytes": 6406,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245921791586,
+    "type": "texture",
+    "version": 1
+  }
+}

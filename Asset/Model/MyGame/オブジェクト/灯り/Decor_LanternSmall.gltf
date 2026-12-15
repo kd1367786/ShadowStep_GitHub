@@ -1,0 +1,258 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_decor_light_meshes.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "Decor_LanternSmall",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Decor_LanternSmall",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5
+     },
+     "indices": 6,
+     "material": 1
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "DL_Iron",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.1,
+     0.09,
+     0.085,
+     1.0
+    ],
+    "metallicFactor": 0.85,
+    "roughnessFactor": 0.45,
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 3,
+     "heightScale": 0.01,
+     "maxOffset": 0.025,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  },
+  {
+   "name": "DL_LanternGlow",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     0.72,
+     0.38,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.4
+   },
+   "emissiveFactor": [
+    6.0,
+    3.4,
+    1.2
+   ]
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "Decor_LanternSmall.bin",
+   "byteLength": 12624
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 3312,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 3312,
+   "byteLength": 3312,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 6624,
+   "byteLength": 2208,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 8832,
+   "byteLength": 1104,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 9936,
+   "byteLength": 1152,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 11088,
+   "byteLength": 1152,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 12240,
+   "byteLength": 384,
+   "target": 34963
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "count": 276,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -0.1599999964237213,
+    0.0,
+    -0.1599999964237213
+   ],
+   "max": [
+    0.1599999964237213,
+    0.6299999952316284,
+    0.1599999964237213
+   ]
+  },
+  {
+   "bufferView": 1,
+   "count": 276,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "count": 276,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "count": 276,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "count": 96,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -0.085,
+    0.08,
+    -0.085
+   ],
+   "max": [
+    0.085,
+    0.4,
+    0.085
+   ]
+  },
+  {
+   "bufferView": 5,
+   "count": 96,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "count": 96,
+   "componentType": 5125,
+   "type": "SCALAR"
+  }
+ ],
+ "images": [
+  {
+   "uri": "HammeredMetal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "HammeredMetal_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "HammeredMetal_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "HammeredMetal_depth.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ]
+}

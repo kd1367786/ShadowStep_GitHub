@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 349652,
+        "cacheWriteStamp": 134417667836999919,
+        "path": "AssetCache/TextureCache/18f1d21cc1cbcd9fff564d88e42f0315_linear.dds",
+        "sourceBytes": 98377,
+        "sourceWriteStamp": 134416422302513932,
+        "validationDependencies": [],
+        "validationToken": "d5b301bbd1971671",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "18f1d21cc1cbcd9fff564d88e42f0315",
+    "source": "Asset/Model/MyGame/オブジェクト/灯り/HammeredMetal_orm.png",
+    "sourceBytes": 98377,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422302513932,
+    "type": "texture",
+    "version": 1
+  }
+}

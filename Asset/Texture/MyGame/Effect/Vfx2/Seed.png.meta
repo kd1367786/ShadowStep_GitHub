@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667979602182,
+        "path": "AssetCache/TextureCache/655bdc493c25bef9edbefa34ef08ee32_srgb.dds",
+        "sourceBytes": 7615,
+        "sourceWriteStamp": 134395245923244851,
+        "validationDependencies": [],
+        "validationToken": "bcd0efc30b62bc63",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "655bdc493c25bef9edbefa34ef08ee32",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/Seed.png",
+    "sourceBytes": 7615,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245923244851,
+    "type": "texture",
+    "version": 1
+  }
+}

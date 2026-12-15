@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 141164,
+        "cacheWriteStamp": 134398993047454211,
+        "path": "AssetCache/SoundCache/e82e88888a4d6e83831fd2af518969ef_runtime.wav",
+        "sourceBytes": 141164,
+        "sourceWriteStamp": 134398993047454211,
+        "validationDependencies": [],
+        "validationToken": "72a20b1169d67bed",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "e82e88888a4d6e83831fd2af518969ef",
+    "source": "Asset/Sound/SE/Ghost/ghost_dizzy.wav",
+    "sourceBytes": 141164,
+    "sourceExists": true,
+    "sourceWriteStamp": 134398993047454211,
+    "type": "sound",
+    "version": 1
+  }
+}

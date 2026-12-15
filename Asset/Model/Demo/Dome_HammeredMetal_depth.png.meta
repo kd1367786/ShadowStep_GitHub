@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 349652,
+        "cacheWriteStamp": 134417678393052295,
+        "path": "AssetCache/TextureCache/7e853101efcdd9f3afb890432635a3f9_linear.dds",
+        "sourceBytes": 55976,
+        "sourceWriteStamp": 134416422308645447,
+        "validationDependencies": [],
+        "validationToken": "50dcbc9532397a13",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 349672,
+        "cacheWriteStamp": 134417678391563844,
+        "path": "AssetCache/TextureCache/7e853101efcdd9f3afb890432635a3f9_srgb.dds",
+        "sourceBytes": 55976,
+        "sourceWriteStamp": 134416422308645447,
+        "validationDependencies": [],
+        "validationToken": "50dcbc9532397a13",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "7e853101efcdd9f3afb890432635a3f9",
+    "source": "Asset/Model/Demo/Dome_HammeredMetal_depth.png",
+    "sourceBytes": 55976,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422308645447,
+    "type": "texture",
+    "version": 1
+  }
+}

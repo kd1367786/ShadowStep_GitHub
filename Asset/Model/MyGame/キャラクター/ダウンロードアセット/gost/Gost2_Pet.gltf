@@ -1,0 +1,525 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_pet_animation.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    8
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "Bip001 Head",
+   "rotation": [
+    2.2564178303596805e-10,
+    7.762586733406351e-07,
+    -0.00039821502286940813,
+    0.9999999403953552
+   ],
+   "translation": [
+    0.8501710295677185,
+    0.0014841556549072266,
+    -2.0674811821663752e-05
+   ],
+   "scale": [
+    0.9999998807907104,
+    0.9999998807907104,
+    0.9999998807907104
+   ]
+  },
+  {
+   "name": "Bip001 Neck",
+   "children": [
+    0
+   ],
+   "rotation": [
+    -2.2573234947920184e-10,
+    -7.762586164972163e-07,
+    0.0003982186899520457,
+    0.9999999403953552
+   ],
+   "translation": [
+    13.92151165008545,
+    0.008923530578613281,
+    1.8739963707048446e-05
+   ]
+  },
+  {
+   "name": "Bip001 Spine",
+   "children": [
+    1
+   ],
+   "rotation": [
+    -2.0801994651264977e-06,
+    1.7763568394002505e-15,
+    1.862825449450156e-09,
+    1
+   ],
+   "translation": [
+    0.012547381222248077,
+    -0.011083722114562988,
+    1.4819896421158774e-08
+   ]
+  },
+  {
+   "name": "Bip001 Pelvis",
+   "children": [
+    2
+   ],
+   "rotation": [
+    -0.7071067690849304,
+    -0.7071067690849304,
+    5.057621592641226e-07,
+    4.748537207888148e-07
+   ],
+   "translation": [
+    -5.960450266684347e-08,
+    5.491077899932861e-06,
+    -7.958078640513122e-13
+   ],
+   "scale": [
+    1.0000001192092896,
+    1,
+    1.0000001192092896
+   ]
+  },
+  {
+   "name": "Bip001 Xtra0102",
+   "rotation": [
+    3.388400671155978e-13,
+    7.105427357601002e-15,
+    1.862645149230957e-09,
+    1
+   ],
+   "translation": [
+    19.229568481445312,
+    -0.003621994983404875,
+    -7.968547288328409e-05
+   ]
+  },
+  {
+   "name": "Bip001 Xtra01",
+   "children": [
+    4
+   ],
+   "rotation": [
+    0.7071067690849304,
+    -0.7071067690849304,
+    -1.4440577160712564e-06,
+    1.474966211389983e-06
+   ],
+   "translation": [
+    0.015314221382141113,
+    3.725290298461914e-07,
+    -2.077069893857697e-08
+   ],
+   "scale": [
+    1.0000001192092896,
+    1,
+    1.0000001192092896
+   ]
+  },
+  {
+   "name": "ma071_EvilGhost"
+  },
+  {
+   "name": "Bip001",
+   "children": [
+    6,
+    3,
+    5
+   ],
+   "rotation": [
+    0.02764175646007061,
+    -0.7065657377243042,
+    -0.027641795575618744,
+    0.7065669298171997
+   ],
+   "translation": [
+    0,
+    0.4730134606361389,
+    0.009600070305168629
+   ],
+   "scale": [
+    0.009999999776482582,
+    0.009999999776482582,
+    0.009999999776482582
+   ]
+  },
+  {
+   "name": "エンプティ",
+   "children": [
+    7
+   ],
+   "rotation": [
+    0,
+    -1,
+    0,
+    4.371138828673793e-08
+   ]
+  }
+ ],
+ "animations": [
+  {
+   "name": "Pet",
+   "samplers": [
+    {
+     "input": 0,
+     "output": 7,
+     "interpolation": "LINEAR"
+    },
+    {
+     "input": 0,
+     "output": 8,
+     "interpolation": "LINEAR"
+    },
+    {
+     "input": 0,
+     "output": 9,
+     "interpolation": "LINEAR"
+    },
+    {
+     "input": 0,
+     "output": 10,
+     "interpolation": "LINEAR"
+    },
+    {
+     "input": 0,
+     "output": 11,
+     "interpolation": "LINEAR"
+    },
+    {
+     "input": 0,
+     "output": 12,
+     "interpolation": "LINEAR"
+    },
+    {
+     "input": 0,
+     "output": 13,
+     "interpolation": "LINEAR"
+    },
+    {
+     "input": 0,
+     "output": 14,
+     "interpolation": "LINEAR"
+    }
+   ],
+   "channels": [
+    {
+     "sampler": 0,
+     "target": {
+      "node": 2,
+      "path": "rotation"
+     }
+    },
+    {
+     "sampler": 1,
+     "target": {
+      "node": 1,
+      "path": "rotation"
+     }
+    },
+    {
+     "sampler": 2,
+     "target": {
+      "node": 0,
+      "path": "rotation"
+     }
+    },
+    {
+     "sampler": 3,
+     "target": {
+      "node": 5,
+      "path": "rotation"
+     }
+    },
+    {
+     "sampler": 4,
+     "target": {
+      "node": 4,
+      "path": "rotation"
+     }
+    },
+    {
+     "sampler": 5,
+     "target": {
+      "node": 5,
+      "path": "translation"
+     }
+    },
+    {
+     "sampler": 6,
+     "target": {
+      "node": 4,
+      "path": "translation"
+     }
+    },
+    {
+     "sampler": 7,
+     "target": {
+      "node": 7,
+      "path": "translation"
+     }
+    }
+   ]
+  },
+  {
+   "name": "PetStroke",
+   "samplers": [
+    {
+     "input": 1,
+     "output": 2,
+     "interpolation": "LINEAR"
+    },
+    {
+     "input": 1,
+     "output": 3,
+     "interpolation": "LINEAR"
+    },
+    {
+     "input": 1,
+     "output": 4,
+     "interpolation": "LINEAR"
+    },
+    {
+     "input": 1,
+     "output": 5,
+     "interpolation": "LINEAR"
+    },
+    {
+     "input": 1,
+     "output": 6,
+     "interpolation": "LINEAR"
+    }
+   ],
+   "channels": [
+    {
+     "sampler": 0,
+     "target": {
+      "node": 2,
+      "path": "rotation"
+     }
+    },
+    {
+     "sampler": 1,
+     "target": {
+      "node": 1,
+      "path": "rotation"
+     }
+    },
+    {
+     "sampler": 2,
+     "target": {
+      "node": 0,
+      "path": "rotation"
+     }
+    },
+    {
+     "sampler": 3,
+     "target": {
+      "node": 5,
+      "path": "rotation"
+     }
+    },
+    {
+     "sampler": 4,
+     "target": {
+      "node": 4,
+      "path": "rotation"
+     }
+    }
+   ]
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "Gost2_Pet.bin",
+   "byteLength": 8004
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 208
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 208,
+   "byteLength": 84
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 292,
+   "byteLength": 336
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 628,
+   "byteLength": 336
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 964,
+   "byteLength": 336
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1300,
+   "byteLength": 336
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1636,
+   "byteLength": 336
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1972,
+   "byteLength": 832
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 2804,
+   "byteLength": 832
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 3636,
+   "byteLength": 832
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 4468,
+   "byteLength": 832
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 5300,
+   "byteLength": 832
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 6132,
+   "byteLength": 624
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 6756,
+   "byteLength": 624
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 7380,
+   "byteLength": 624
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 52,
+   "type": "SCALAR",
+   "min": [
+    0.0
+   ],
+   "max": [
+    1.7000000476837158
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 21,
+   "type": "SCALAR",
+   "min": [
+    0.0
+   ],
+   "max": [
+    1.0
+   ]
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 21,
+   "type": "VEC4"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5126,
+   "count": 21,
+   "type": "VEC4"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 21,
+   "type": "VEC4"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 21,
+   "type": "VEC4"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 21,
+   "type": "VEC4"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5126,
+   "count": 52,
+   "type": "VEC4"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 52,
+   "type": "VEC4"
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 52,
+   "type": "VEC4"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 52,
+   "type": "VEC4"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5126,
+   "count": 52,
+   "type": "VEC4"
+  },
+  {
+   "bufferView": 12,
+   "componentType": 5126,
+   "count": 52,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 13,
+   "componentType": 5126,
+   "count": 52,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 14,
+   "componentType": 5126,
+   "count": 52,
+   "type": "VEC3"
+  }
+ ]
+}

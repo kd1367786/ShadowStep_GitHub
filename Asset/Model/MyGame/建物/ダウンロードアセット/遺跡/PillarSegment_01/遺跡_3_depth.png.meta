@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417667905052916,
+        "path": "AssetCache/TextureCache/b7ade5f55937646af06ffc6a19c31d02_linear.dds",
+        "sourceBytes": 324155,
+        "sourceWriteStamp": 134416422310487280,
+        "validationDependencies": [],
+        "validationToken": "91994c305ecb71e8",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417667798797562,
+        "path": "AssetCache/TextureCache/b7ade5f55937646af06ffc6a19c31d02_srgb.dds",
+        "sourceBytes": 324155,
+        "sourceWriteStamp": 134416422310487280,
+        "validationDependencies": [],
+        "validationToken": "91994c305ecb71e8",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "b7ade5f55937646af06ffc6a19c31d02",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/PillarSegment_01/遺跡_3_depth.png",
+    "sourceBytes": 324155,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422310487280,
+    "type": "texture",
+    "version": 1
+  }
+}

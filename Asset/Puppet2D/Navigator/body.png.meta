@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1357368,
+        "cacheWriteStamp": 134399242972144692,
+        "path": "AssetCache/TextureCache/ea22bbbd6fe8d4d5f7a5b0bb807ce0c6_srgb.dds",
+        "sourceBytes": 38202,
+        "sourceWriteStamp": 134399238096732655,
+        "validationDependencies": [],
+        "validationToken": "ef8d2e5780a4f9b2",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "ea22bbbd6fe8d4d5f7a5b0bb807ce0c6",
+    "source": "Asset/Puppet2D/Navigator/body.png",
+    "sourceBytes": 38202,
+    "sourceExists": true,
+    "sourceWriteStamp": 134399238096732655,
+    "type": "texture",
+    "version": 1
+  }
+}

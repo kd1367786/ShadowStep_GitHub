@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667981802323,
+        "path": "AssetCache/TextureCache/c30115f8cce28583080d98bc0ad3711f_srgb.dds",
+        "sourceBytes": 11640,
+        "sourceWriteStamp": 134351270597123802,
+        "validationDependencies": [],
+        "validationToken": "d8bee57958bc0897",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c30115f8cce28583080d98bc0ad3711f",
+    "source": "Asset/Texture/MyGame/Effect/Fx2D_Rays.png",
+    "sourceBytes": 11640,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351270597123802,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 12392,
+        "cacheWriteStamp": 134355031450348404,
+        "path": "AssetCache/SoundCache/67f9b22c6168f050a7e22dc606591327_runtime.wav",
+        "sourceBytes": 12392,
+        "sourceWriteStamp": 134355031450348404,
+        "validationDependencies": [],
+        "validationToken": "a250c3b4720562f3",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "67f9b22c6168f050a7e22dc606591327",
+    "source": "Asset/Sound/SE/時間操作/time_dial_tick.wav",
+    "sourceBytes": 12392,
+    "sourceExists": true,
+    "sourceWriteStamp": 134355031450348404,
+    "type": "sound",
+    "version": 1
+  }
+}

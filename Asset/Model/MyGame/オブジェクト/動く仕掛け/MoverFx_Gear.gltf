@@ -1,0 +1,419 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_mover_motive_meshes.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "MoverFx_Gear",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "name": "MoverFx_Gear",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 11,
+     "material": 2
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "MF_Bronze",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.66,
+     0.43,
+     0.18,
+     1.0
+    ],
+    "metallicFactor": 0.8,
+    "roughnessFactor": 0.7,
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "emissiveFactor": [
+    0.12,
+    0.065,
+    0.015
+   ],
+   "extras": {
+    "baseRoughness": 0.35,
+    "parallax": {
+     "texture": 3,
+     "heightScale": 0.007,
+     "maxOffset": 0.0175,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   },
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "emissiveTexture": {
+    "index": 0
+   }
+  },
+  {
+   "name": "MF_GearGlow",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     0.74,
+     0.28,
+     1.0
+    ],
+    "metallicFactor": 0.2,
+    "roughnessFactor": 0.6,
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "emissiveFactor": [
+    1.6,
+    0.95,
+    0.25
+   ],
+   "extras": {
+    "baseRoughness": 0.3,
+    "parallax": {
+     "texture": 3,
+     "heightScale": 0.007,
+     "maxOffset": 0.0175,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   },
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "emissiveTexture": {
+    "index": 0
+   }
+  },
+  {
+   "name": "MF_Steel",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.42,
+     0.44,
+     0.48,
+     1.0
+    ],
+    "metallicFactor": 0.9,
+    "roughnessFactor": 0.64,
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "emissiveFactor": [
+    0.03,
+    0.03,
+    0.035
+   ],
+   "extras": {
+    "baseRoughness": 0.32,
+    "parallax": {
+     "texture": 3,
+     "heightScale": 0.007,
+     "maxOffset": 0.0175,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   },
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "emissiveTexture": {
+    "index": 0
+   }
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "MoverFx_Gear.bin",
+   "byteLength": 235440
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 44064,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 44064,
+   "byteLength": 44064,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 88128,
+   "byteLength": 29376,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 117504,
+   "byteLength": 14688,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 132192,
+   "byteLength": 9648,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 141840,
+   "byteLength": 9648,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 151488,
+   "byteLength": 6432,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 157920,
+   "byteLength": 3216,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 161136,
+   "byteLength": 24768,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 185904,
+   "byteLength": 24768,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 210672,
+   "byteLength": 16512,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 227184,
+   "byteLength": 8256,
+   "target": 34963
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "count": 3672,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -0.9925992488861084,
+    -0.14000000059604645,
+    -0.9925992488861084
+   ],
+   "max": [
+    0.9925992488861084,
+    0.14000000059604645,
+    0.9925992488861084
+   ]
+  },
+  {
+   "bufferView": 1,
+   "count": 3672,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "count": 3672,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "count": 3672,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "count": 804,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -0.27000001072883606,
+    -0.16500000655651093,
+    -0.27000001072883606
+   ],
+   "max": [
+    0.27000001072883606,
+    0.16500000655651093,
+    0.8288000226020813
+   ]
+  },
+  {
+   "bufferView": 5,
+   "count": 804,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "count": 804,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "count": 804,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "count": 2064,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -0.19854483008384705,
+    -0.20999999344348907,
+    -0.2194448709487915
+   ],
+   "max": [
+    0.19854483008384705,
+    0.20999999344348907,
+    0.2194448709487915
+   ]
+  },
+  {
+   "bufferView": 9,
+   "count": 2064,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "count": 2064,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "count": 2064,
+   "componentType": 5125,
+   "type": "SCALAR"
+  }
+ ],
+ "images": [
+  {
+   "uri": "MoverFx_Gear.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "MoverFx_Gear_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "MoverFx_Gear_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "MoverFx_Gear_depth.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ]
+}

@@ -1,0 +1,523 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.1.18",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    8
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "detail200"
+  },
+  {
+   "mesh": 0,
+   "name": " ",
+   "translation": [
+    -6.978251934051514,
+    -5.418328762054443,
+    12.128740310668945
+   ]
+  },
+  {
+   "children": [
+    1
+   ],
+   "name": "collision",
+   "rotation": [
+    0.4999999403953552,
+    -0.5000000596046448,
+    -0.5000001192092896,
+    0.5000000596046448
+   ],
+   "scale": [
+    0.18199661374092102,
+    0.18199661374092102,
+    0.18199661374092102
+   ],
+   "translation": [
+    -0.6146481037139893,
+    3.280181884765625,
+    1.829859972000122
+   ]
+  },
+  {
+   "mesh": 1,
+   "name": " .001",
+   "translation": [
+    -6.97825288772583,
+    -5.418328762054443,
+    12.128741264343262
+   ]
+  },
+  {
+   "children": [
+    3
+   ],
+   "name": "foundationRuinOne200",
+   "rotation": [
+    0.4999999403953552,
+    -0.5000000596046448,
+    -0.5000001192092896,
+    0.5000000596046448
+   ],
+   "scale": [
+    0.17686311900615692,
+    0.17686311900615692,
+    0.17686311900615692
+   ],
+   "translation": [
+    -0.6767864227294922,
+    3.256834030151367,
+    1.829859972000122
+   ]
+  },
+  {
+   "children": [
+    2,
+    4
+   ],
+   "name": "Start01"
+  },
+  {
+   "children": [
+    0,
+    5
+   ],
+   "name": "Base01",
+   "rotation": [
+    -0.70710688829422,
+    0,
+    0,
+    0.7071066498756409
+   ],
+   "translation": [
+    0.2626686096191406,
+    0,
+    1.4367129802703857
+   ]
+  },
+  {
+   "name": "EnvironmentAmbientLight",
+   "rotation": [
+    -0.70710688829422,
+    0,
+    0,
+    0.7071066498756409
+   ]
+  },
+  {
+   "children": [
+    6,
+    7
+   ],
+   "name": "foundationRuin_01"
+  }
+ ],
+ "materials": [
+  {
+   "name": "BrickOldRound1",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 3,
+     "heightScale": 0.011,
+     "maxOffset": 0.0275,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  },
+  {
+   "name": "LoneBrick1",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 4
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 5
+    }
+   },
+   "occlusionTexture": {
+    "index": 5,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 6,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 7,
+     "heightScale": 0.01,
+     "maxOffset": 0.025,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": " ",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 1
+    }
+   ]
+  },
+  {
+   "name": " .001",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 3,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 11,
+      "NORMAL": 12,
+      "TEXCOORD_0": 13
+     },
+     "indices": 7,
+     "material": 1
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  },
+  {
+   "sampler": 0,
+   "source": 4
+  },
+  {
+   "sampler": 0,
+   "source": 5
+  },
+  {
+   "sampler": 0,
+   "source": 6
+  },
+  {
+   "sampler": 0,
+   "source": 7
+  }
+ ],
+ "images": [
+  {
+   "uri": "遺跡_2_BrickOldRound.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_2_BrickOldRound_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_2_BrickOldRound_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_2_BrickOldRound_depth.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_2_LoneBrick.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_2_LoneBrick_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_2_LoneBrick_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_2_LoneBrick_depth.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 145,
+   "max": [
+    21.193450927734375,
+    13.977290153503418,
+    7.3939290046691895
+   ],
+   "min": [
+    -8.180808067321777,
+    -5.188512802124023,
+    -32.84257125854492
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 145,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 145,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 252,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 72,
+   "max": [
+    22.137310028076172,
+    16.025169372558594,
+    8.585092544555664
+   ],
+   "min": [
+    9.193843841552734,
+    13.998430252075195,
+    -4.870680809020996
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 72,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 72,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 108,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 145,
+   "max": [
+    21.193450927734375,
+    13.977290153503418,
+    7.3939290046691895
+   ],
+   "min": [
+    -8.180808067321777,
+    -5.188512802124023,
+    -32.84257125854492
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 145,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 145,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5126,
+   "count": 72,
+   "max": [
+    22.137310028076172,
+    16.025169372558594,
+    8.585092544555664
+   ],
+   "min": [
+    9.193843841552734,
+    13.998430252075195,
+    -4.870680809020996
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 12,
+   "componentType": 5126,
+   "count": 72,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 13,
+   "componentType": 5126,
+   "count": 72,
+   "type": "VEC2"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 1740,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1740,
+   "byteOffset": 1740,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1160,
+   "byteOffset": 3480,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 504,
+   "byteOffset": 4640,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 864,
+   "byteOffset": 5144,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 864,
+   "byteOffset": 6008,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 576,
+   "byteOffset": 6872,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 216,
+   "byteOffset": 7448,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1740,
+   "byteOffset": 7664,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1740,
+   "byteOffset": 9404,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1160,
+   "byteOffset": 11144,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 864,
+   "byteOffset": 12304,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 864,
+   "byteOffset": 13168,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 576,
+   "byteOffset": 14032,
+   "target": 34962
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 14608,
+   "uri": "%E9%81%BA%E8%B7%A1_2.bin"
+  }
+ ]
+}

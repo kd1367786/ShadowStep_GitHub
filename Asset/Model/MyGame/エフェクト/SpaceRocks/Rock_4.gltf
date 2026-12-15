@@ -1,0 +1,289 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_space_rocks.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "Rock_4",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Rock_4",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 1
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.17,
+     0.145,
+     0.19,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.92,
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "name": "SpaceRock_Rock",
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 3,
+     "heightScale": 0.02,
+     "maxOffset": 0.05,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  },
+  {
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.085,
+     0.075,
+     0.11,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.95,
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "name": "SpaceRock_RockDark",
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 3,
+     "heightScale": 0.02,
+     "maxOffset": 0.05,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "Rock_4.bin",
+   "byteLength": 34560
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 7704,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 7704,
+   "byteLength": 7704,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 15408,
+   "byteLength": 5136,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 20544,
+   "byteLength": 2568,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 23112,
+   "byteLength": 3816,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 26928,
+   "byteLength": 3816,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 30744,
+   "byteLength": 2544,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 33288,
+   "byteLength": 1272,
+   "target": 34963
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "count": 642,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -1.0997496843338013,
+    -0.554230272769928,
+    -0.8001841902732849
+   ],
+   "max": [
+    0.7882078886032104,
+    0.6420341730117798,
+    0.987917959690094
+   ]
+  },
+  {
+   "bufferView": 1,
+   "count": 642,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "count": 642,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "count": 642,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "count": 318,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -1.0997496843338013,
+    -0.554230272769928,
+    -0.8001841902732849
+   ],
+   "max": [
+    0.7882078886032104,
+    0.6420341730117798,
+    0.987917959690094
+   ]
+  },
+  {
+   "bufferView": 5,
+   "count": 318,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "count": 318,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "count": 318,
+   "componentType": 5125,
+   "type": "SCALAR"
+  }
+ ],
+ "images": [
+  {
+   "uri": "Rock.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Rock_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Rock_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Rock_depth.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ]
+}

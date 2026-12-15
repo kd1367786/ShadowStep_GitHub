@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667977067428,
+        "path": "AssetCache/TextureCache/e336095fcda644977fd96ec7d6a9c32f_srgb.dds",
+        "sourceBytes": 1857,
+        "sourceWriteStamp": 134395245924817472,
+        "validationDependencies": [],
+        "validationToken": "ff60e561be070758",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "e336095fcda644977fd96ec7d6a9c32f",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/Streak.png",
+    "sourceBytes": 1857,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245924817472,
+    "type": "texture",
+    "version": 1
+  }
+}

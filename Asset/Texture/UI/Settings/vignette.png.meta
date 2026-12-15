@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417667961145005,
+        "path": "AssetCache/TextureCache/82da81f7f99f5585b4d42ec5abae4319_srgb.dds",
+        "sourceBytes": 36477,
+        "sourceWriteStamp": 134351609982490228,
+        "validationDependencies": [],
+        "validationToken": "00f62656b7a2d2e6",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "82da81f7f99f5585b4d42ec5abae4319",
+    "source": "Asset/Texture/UI/Settings/vignette.png",
+    "sourceBytes": 36477,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351609982490228,
+    "type": "texture",
+    "version": 1
+  }
+}

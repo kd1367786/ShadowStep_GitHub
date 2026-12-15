@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 22160,
+        "cacheWriteStamp": 134417667960939633,
+        "path": "AssetCache/TextureCache/cb0c7ea96b81327eec4cd2eb2fa191ca_srgb.dds",
+        "sourceBytes": 212,
+        "sourceWriteStamp": 134351609979931617,
+        "validationDependencies": [],
+        "validationToken": "11ea4999f6bb569a",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "cb0c7ea96b81327eec4cd2eb2fa191ca",
+    "source": "Asset/Texture/UI/Settings/line_fade.png",
+    "sourceBytes": 212,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351609979931617,
+    "type": "texture",
+    "version": 1
+  }
+}

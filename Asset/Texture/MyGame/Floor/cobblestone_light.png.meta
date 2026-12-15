@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134411579772360495,
+        "path": "AssetCache/TextureCache/76c7b215b779a1582f7a219b4300f106_srgb.dds",
+        "sourceBytes": 299060,
+        "sourceWriteStamp": 134404745678984175,
+        "validationDependencies": [],
+        "validationToken": "8ff01b4aa87c229a",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "76c7b215b779a1582f7a219b4300f106",
+    "source": "Asset/Texture/MyGame/Floor/cobblestone_light.png",
+    "sourceBytes": 299060,
+    "sourceExists": true,
+    "sourceWriteStamp": 134404745678984175,
+    "type": "texture",
+    "version": 1
+  }
+}

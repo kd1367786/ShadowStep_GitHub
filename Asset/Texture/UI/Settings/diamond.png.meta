@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 21992,
+        "cacheWriteStamp": 134417667961475947,
+        "path": "AssetCache/TextureCache/c8f3344c4591fe2ac8da62b5e65d1ff5_srgb.dds",
+        "sourceBytes": 681,
+        "sourceWriteStamp": 134351609982530298,
+        "validationDependencies": [],
+        "validationToken": "9125e41c57597e3c",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c8f3344c4591fe2ac8da62b5e65d1ff5",
+    "source": "Asset/Texture/UI/Settings/diamond.png",
+    "sourceBytes": 681,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351609982530298,
+    "type": "texture",
+    "version": 1
+  }
+}

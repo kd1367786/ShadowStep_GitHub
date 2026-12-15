@@ -1,0 +1,88 @@
+{
+  "assetDependencyCount": 8,
+  "assetMeta": {
+    "caches": {
+      "scene-runtime": {
+        "cacheBytes": 7680,
+        "cacheWriteStamp": 134414667692994821,
+        "path": "Data/Scene/scn_Setting.scene.bin",
+        "sourceBytes": 9042,
+        "sourceWriteStamp": 134414666431194315,
+        "validationDependencies": [],
+        "validationToken": "b5f80a5574f53bea",
+        "version": 3
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 16444987,
+        "exists": true,
+        "path": "Asset/Environment/croud.hdr",
+        "writeStamp": 134226738217784722
+      },
+      {
+        "bytes": 16885830,
+        "exists": true,
+        "path": "Asset/Environment/qwantani_dusk_2_puresky_4k.hdr",
+        "writeStamp": 134226058798273196
+      },
+      {
+        "bytes": 12659983,
+        "exists": true,
+        "path": "Asset/Environment/test1.hdr",
+        "writeStamp": 134237284560974397
+      },
+      {
+        "bytes": 3873446,
+        "exists": true,
+        "path": "Asset/Environment/test_sunny1.hdr",
+        "writeStamp": 134230341529862180
+      },
+      {
+        "bytes": 17357866,
+        "exists": true,
+        "path": "Asset/Sound/BGM/setting/Peritune_Nocturnal_Bloom_loop.wav",
+        "writeStamp": 134370128609496239
+      },
+      {
+        "bytes": 203118,
+        "exists": true,
+        "path": "Asset/Sound/SE/ボタン/決定/決定ボタンを押す31.wav",
+        "writeStamp": 134321806060044293
+      },
+      {
+        "bytes": 170510,
+        "exists": true,
+        "path": "Asset/Sound/SE/ボタン/選択/カーソル移動4.wav",
+        "writeStamp": 134321806060189704
+      },
+      {
+        "bytes": 183,
+        "exists": true,
+        "path": "Asset/Texture/MyGame/kenney_fantasy-ui-borders/PNG/Double/Border/panel-border-007.png",
+        "writeStamp": 134256302201859927
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "0ae0dea1d16047204944569a72545010",
+    "source": "Data/Scene/scn_Setting.json",
+    "sourceBytes": 9042,
+    "sourceExists": true,
+    "sourceWriteStamp": 134414666431194315,
+    "type": "scene",
+    "version": 1
+  },
+  "compiledBinary": "Data/Scene/scn_Setting.scene.bin",
+  "componentCount": 8,
+  "componentTypeCount": 5,
+  "entityCount": 2,
+  "format": "Project1 Scene Runtime Cache",
+  "note": "JSON is authoritative. Delete this file or .scene.bin at any time; it will be rebuilt automatically.",
+  "source": "Data/Scene/scn_Setting.json",
+  "sourceBytes": 9042,
+  "sourceHashFnv1a64": "e58fbb4b4771e29c",
+  "sourceWriteStamp": 134414666431194315,
+  "uniqueComponentPayloads": 8,
+  "validation": "fast=size+writeStamp; fallback=full FNV1a64 only when source timestamp changes",
+  "version": 3
+}

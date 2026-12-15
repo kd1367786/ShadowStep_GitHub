@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 11058768,
+        "cacheWriteStamp": 134417668036218750,
+        "path": "AssetCache/TextureCache/b674a93316633c83ff2a60f22a7c4f80_srgb.dds",
+        "sourceBytes": 1503643,
+        "sourceWriteStamp": 134405527489254152,
+        "validationDependencies": [],
+        "validationToken": "bc3fca2b289f4371",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "b674a93316633c83ff2a60f22a7c4f80",
+    "source": "Asset/Texture/MyGame/Stageview/Stage2-4.png",
+    "sourceBytes": 1503643,
+    "sourceExists": true,
+    "sourceWriteStamp": 134405527489254152,
+    "type": "texture",
+    "version": 1
+  }
+}

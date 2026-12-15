@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 2796352,
+        "cacheWriteStamp": 134416871484613605,
+        "path": "AssetCache/TextureCache/9f1f6a0100e37f54b579c80bb3f6c81e_srgb.dds",
+        "sourceBytes": 316194,
+        "sourceWriteStamp": 134392254160149141,
+        "validationDependencies": [],
+        "validationToken": "3b2c16f0aae25059",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "9f1f6a0100e37f54b579c80bb3f6c81e",
+    "source": "Asset/Model/MyGame/エフェクト/SpaceBodies/Moon_2.png",
+    "sourceBytes": 316194,
+    "sourceExists": true,
+    "sourceWriteStamp": 134392254160149141,
+    "type": "texture",
+    "version": 1
+  }
+}

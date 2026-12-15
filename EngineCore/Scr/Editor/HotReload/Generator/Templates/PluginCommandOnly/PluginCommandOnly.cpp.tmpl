@@ -1,0 +1,52 @@
+#include "Pch.h"
+#include "{{NAME}}.h"
+
+namespace {{NS}}
+{
+	static constexpr const char* kTypeKey = HOTRELOAD_TYPE_KEY({{NAME}});
+
+	static bool g_enabled = false;
+	static float g_accum = 0.0f;
+
+	static void Cmd_Toggle(HotReload::HostContext& host, HotReload::SceneContext& scene)
+	{
+		(void)scene;
+		g_enabled = !g_enabled;
+		if (host.Log)
+		{
+			const std::string message = HotReload::MakeCommandLabel(kTypeKey, g_enabled ? ": enabled" : ": disabled");
+			host.Log(message.c_str());
+		}
+	}
+
+	static void Tick(HotReload::HostContext& host, HotReload::SceneContext& scene, float dt)
+	{
+		(void)scene;
+		if (!g_enabled) return;
+		if (dt < 0.0f) dt = 0.0f;
+		if (dt > 0.25f) dt = 0.25f;
+		g_accum += dt;
+		if (g_accum >= 2.0f)
+		{
+			g_accum = 0.0f;
+			if (host.Log)
+			{
+				const std::string message = HotReload::MakeCommandLabel(kTypeKey, ": tick");
+				host.Log(message.c_str());
+			}
+		}
+	}
+}
+
+void Register_{{NAME}}(HotReload::HostContext& host, HotReload::SceneContext& scene)
+{
+	(void)scene;
+	const std::string tickName = HotReload::MakeCommandLabel({{NS}}::kTypeKey, ".Tick");
+	HOTRELOAD_REGISTER_TOGGLE_COMMAND_AUTO(host, {{NAME}}, &{{NS}}::Cmd_Toggle);
+	if (host.RegisterTickCallback) host.RegisterTickCallback(tickName.c_str(), 1000, &{{NS}}::Tick);
+	if (host.Log)
+	{
+		const std::string message = HotReload::MakePrefixedLabel("Registered command-only plugin module: ", {{NS}}::kTypeKey);
+		host.Log(message.c_str());
+	}
+}

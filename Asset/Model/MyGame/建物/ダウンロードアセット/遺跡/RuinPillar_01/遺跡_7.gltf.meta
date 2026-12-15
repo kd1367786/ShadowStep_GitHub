@@ -1,0 +1,97 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 291,
+        "cacheWriteStamp": 134417667911681309,
+        "path": "AssetCache/AnimationImportCache/a5b88c583af1b7d9a47c20085ac72a1a.animcache",
+        "sourceBytes": 5212,
+        "sourceWriteStamp": 134416422597384921,
+        "validationDependencies": [
+          {
+            "bytes": 36132,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinPillar_01/遺跡_7.bin",
+            "writeStamp": 134272725890716852
+          }
+        ],
+        "validationToken": "0254bef63f0ade31",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 109361,
+        "cacheWriteStamp": 134417667911791626,
+        "path": "AssetCache/ModelCpuCache/a5b88c583af1b7d9a47c20085ac72a1a.modelcpu",
+        "sourceBytes": 5212,
+        "sourceWriteStamp": 134416422597384921,
+        "validationDependencies": [
+          {
+            "bytes": 36132,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinPillar_01/遺跡_7.bin",
+            "writeStamp": 134272725890716852
+          }
+        ],
+        "validationToken": "0254bef63f0ade31",
+        "version": 4
+      },
+      "static-collider-skinned": {
+        "cacheBytes": 16936,
+        "cacheWriteStamp": 134417667953014427,
+        "path": "AssetCache/StaticColliderCache/417fedaf8119b919.tricache",
+        "sourceBytes": 5212,
+        "sourceWriteStamp": 134416422597384921,
+        "validationDependencies": [
+          {
+            "bytes": 36132,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinPillar_01/遺跡_7.bin",
+            "writeStamp": 134272725890716852
+          }
+        ],
+        "validationToken": "0254bef63f0ade31",
+        "version": 1
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 36132,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinPillar_01/遺跡_7.bin",
+        "writeStamp": 134272725890716852
+      },
+      {
+        "bytes": 562840,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinPillar_01/遺跡_7.png",
+        "writeStamp": 134416422325076321
+      },
+      {
+        "bytes": 1486136,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinPillar_01/遺跡_7_normal.png",
+        "writeStamp": 134416422311065028
+      },
+      {
+        "bytes": 324155,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinPillar_01/遺跡_7_depth.png",
+        "writeStamp": 134416422311075146
+      },
+      {
+        "bytes": 322694,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinPillar_01/遺跡_7_orm.png",
+        "writeStamp": 134416422311075146
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "a5b88c583af1b7d9a47c20085ac72a1a",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinPillar_01/遺跡_7.gltf",
+    "sourceBytes": 5212,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422597384921,
+    "type": "model",
+    "version": 1
+  }
+}

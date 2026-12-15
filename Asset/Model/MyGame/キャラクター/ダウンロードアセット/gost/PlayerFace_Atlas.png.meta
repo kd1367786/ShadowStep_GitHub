@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 22369768,
+        "cacheWriteStamp": 134417667842558574,
+        "path": "AssetCache/TextureCache/0a167a2ccabff564ab826aa51cd9f53f_srgb.dds",
+        "sourceBytes": 222457,
+        "sourceWriteStamp": 134403909298034186,
+        "validationDependencies": [],
+        "validationToken": "6a61fbd73fdb1805",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "0a167a2ccabff564ab826aa51cd9f53f",
+    "source": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/PlayerFace_Atlas.png",
+    "sourceBytes": 222457,
+    "sourceExists": true,
+    "sourceWriteStamp": 134403909298034186,
+    "type": "texture",
+    "version": 1
+  }
+}

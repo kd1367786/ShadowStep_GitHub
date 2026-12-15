@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 38852,
+        "cacheWriteStamp": 134398993047509392,
+        "path": "AssetCache/SoundCache/98eb60b7d999df27880f686e0c26fb5a_runtime.wav",
+        "sourceBytes": 38852,
+        "sourceWriteStamp": 134398993047509392,
+        "validationDependencies": [],
+        "validationToken": "53812eb20689847e",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "98eb60b7d999df27880f686e0c26fb5a",
+    "source": "Asset/Sound/SE/Ghost/ghost_stroke.wav",
+    "sourceBytes": 38852,
+    "sourceExists": true,
+    "sourceWriteStamp": 134398993047509392,
+    "type": "sound",
+    "version": 1
+  }
+}

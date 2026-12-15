@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417667902374923,
+        "path": "AssetCache/TextureCache/bf1e93c08163f82720b8fdbf78f51140_linear.dds",
+        "sourceBytes": 299377,
+        "sourceWriteStamp": 134416422317150746,
+        "validationDependencies": [],
+        "validationToken": "dc4cf3ef582542e8",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417667824416359,
+        "path": "AssetCache/TextureCache/bf1e93c08163f82720b8fdbf78f51140_srgb.dds",
+        "sourceBytes": 299377,
+        "sourceWriteStamp": 134416422317150746,
+        "validationDependencies": [],
+        "validationToken": "dc4cf3ef582542e8",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "bf1e93c08163f82720b8fdbf78f51140",
+    "source": "Asset/Model/新規追加/Stage/2/Stage候補_GroundStone_depth.png",
+    "sourceBytes": 299377,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422317150746,
+    "type": "texture",
+    "version": 1
+  }
+}

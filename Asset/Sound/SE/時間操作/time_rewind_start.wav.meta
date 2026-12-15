@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 176444,
+        "cacheWriteStamp": 134355031449556419,
+        "path": "AssetCache/SoundCache/1d12128531be8e97e5423eecd1b3bbdc_runtime.wav",
+        "sourceBytes": 176444,
+        "sourceWriteStamp": 134355031449556419,
+        "validationDependencies": [],
+        "validationToken": "df215dc36d4e17d5",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "1d12128531be8e97e5423eecd1b3bbdc",
+    "source": "Asset/Sound/SE/時間操作/time_rewind_start.wav",
+    "sourceBytes": 176444,
+    "sourceExists": true,
+    "sourceWriteStamp": 134355031449556419,
+    "type": "sound",
+    "version": 1
+  }
+}

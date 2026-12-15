@@ -1,0 +1,298 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.1.18",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0,
+    1
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "Object_2"
+  },
+  {
+   "mesh": 1,
+   "name": "Object_7"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "Material__1.002",
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 0
+    }
+   },
+   "occlusionTexture": {
+    "index": 0,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 1,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 2,
+     "heightScale": 0.008,
+     "maxOffset": 0.02,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  },
+  {
+   "doubleSided": true,
+   "name": "Material__5.004",
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 3
+    }
+   },
+   "occlusionTexture": {
+    "index": 3,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 4,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 5,
+     "heightScale": 0.012,
+     "maxOffset": 0.03,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Object_0.002",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "Object_5.003",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 1
+    }
+   ]
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 1931,
+   "max": [
+    25.68418312072754,
+    -0.1202722117304802,
+    21.624364852905273
+   ],
+   "min": [
+    -21.475217819213867,
+    -1.2234716415405273,
+    -24.33414077758789
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 1931,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 1931,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 7488,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 18595,
+   "max": [
+    26.146137237548828,
+    -0.2983075678348541,
+    21.978899002075195
+   ],
+   "min": [
+    -21.67537498474121,
+    -53.01091766357422,
+    -24.744041442871094
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 18595,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 18595,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 52932,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 23172,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 23172,
+   "byteOffset": 23172,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 15448,
+   "byteOffset": 46344,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 14976,
+   "byteOffset": 61792,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 223140,
+   "byteOffset": 76768,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 223140,
+   "byteOffset": 299908,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 148760,
+   "byteOffset": 523048,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 105864,
+   "byteOffset": 671808,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 777672,
+   "uri": "Stage%E5%80%99%E8%A3%9C.bin"
+  }
+ ],
+ "images": [
+  {
+   "uri": "Stage候補_GroundGrass_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Stage候補_GroundGrass_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Stage候補_GroundGrass_depth.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Stage候補_GroundStone_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Stage候補_GroundStone_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Stage候補_GroundStone_depth.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  },
+  {
+   "sampler": 0,
+   "source": 4
+  },
+  {
+   "sampler": 0,
+   "source": 5
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ]
+}

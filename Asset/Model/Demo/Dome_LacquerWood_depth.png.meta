@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417678392572680,
+        "path": "AssetCache/TextureCache/96894f8e1e8a99060f658f2b575bf37f_linear.dds",
+        "sourceBytes": 134146,
+        "sourceWriteStamp": 134416422308665400,
+        "validationDependencies": [],
+        "validationToken": "46af24385897f8ae",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417678389859324,
+        "path": "AssetCache/TextureCache/96894f8e1e8a99060f658f2b575bf37f_srgb.dds",
+        "sourceBytes": 134146,
+        "sourceWriteStamp": 134416422308665400,
+        "validationDependencies": [],
+        "validationToken": "46af24385897f8ae",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "96894f8e1e8a99060f658f2b575bf37f",
+    "source": "Asset/Model/Demo/Dome_LacquerWood_depth.png",
+    "sourceBytes": 134146,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422308665400,
+    "type": "texture",
+    "version": 1
+  }
+}

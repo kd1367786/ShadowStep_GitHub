@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 211724,
+        "cacheWriteStamp": 134370112468733583,
+        "path": "AssetCache/SoundCache/b2f36a019d810879b58c59a9df4204c3_runtime.wav",
+        "sourceBytes": 211724,
+        "sourceWriteStamp": 134370112468733583,
+        "validationDependencies": [],
+        "validationToken": "17488effcd359baa",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "b2f36a019d810879b58c59a9df4204c3",
+    "source": "Asset/Sound/SE/Gimmick/tree_grow.wav",
+    "sourceBytes": 211724,
+    "sourceExists": true,
+    "sourceWriteStamp": 134370112468733583,
+    "type": "sound",
+    "version": 1
+  }
+}

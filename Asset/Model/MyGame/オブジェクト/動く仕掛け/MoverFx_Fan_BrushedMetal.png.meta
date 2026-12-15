@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417676226309579,
+        "path": "AssetCache/TextureCache/22d1b7493ce0d5793fb845cbf0c4e75a_srgb.dds",
+        "sourceBytes": 164058,
+        "sourceWriteStamp": 134416422278468920,
+        "validationDependencies": [],
+        "validationToken": "7bb64c29971bf2cc",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "22d1b7493ce0d5793fb845cbf0c4e75a",
+    "source": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan_BrushedMetal.png",
+    "sourceBytes": 164058,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422278468920,
+    "type": "texture",
+    "version": 1
+  }
+}

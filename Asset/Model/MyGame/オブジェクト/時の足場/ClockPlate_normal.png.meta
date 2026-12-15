@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 5592532,
+        "cacheWriteStamp": 134417678523688400,
+        "path": "AssetCache/TextureCache/00e35b6ea0ed443419ae90f6fb156511_linear.dds",
+        "sourceBytes": 1594949,
+        "sourceWriteStamp": 134416422285996532,
+        "validationDependencies": [],
+        "validationToken": "5c1f8d7b4750b73f",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "00e35b6ea0ed443419ae90f6fb156511",
+    "source": "Asset/Model/MyGame/オブジェクト/時の足場/ClockPlate_normal.png",
+    "sourceBytes": 1594949,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422285996532,
+    "type": "texture",
+    "version": 1
+  }
+}

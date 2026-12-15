@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 2896,
+        "cacheWriteStamp": 134417667961966505,
+        "path": "AssetCache/TextureCache/d4017abd9d3ec9f30172e5cf2595ae8f_srgb.dds",
+        "sourceBytes": 183,
+        "sourceWriteStamp": 134363854607679027,
+        "validationDependencies": [],
+        "validationToken": "e5d0e476f39394ed",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "d4017abd9d3ec9f30172e5cf2595ae8f",
+    "source": "Asset/Texture/UI/Hud/arc_glow.png",
+    "sourceBytes": 183,
+    "sourceExists": true,
+    "sourceWriteStamp": 134363854607679027,
+    "type": "texture",
+    "version": 1
+  }
+}

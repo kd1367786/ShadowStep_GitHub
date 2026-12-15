@@ -1,0 +1,163 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 518,
+        "cacheWriteStamp": 134417667916335112,
+        "path": "AssetCache/AnimationImportCache/c910e2a6da7e239b588e0b6e9d2e53d4.animcache",
+        "sourceBytes": 14973,
+        "sourceWriteStamp": 134416422597419866,
+        "validationDependencies": [
+          {
+            "bytes": 166448,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11.bin",
+            "writeStamp": 134272728485986030
+          }
+        ],
+        "validationToken": "22fd330d79e7df1c",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 491128,
+        "cacheWriteStamp": 134417667916520630,
+        "path": "AssetCache/ModelCpuCache/c910e2a6da7e239b588e0b6e9d2e53d4.modelcpu",
+        "sourceBytes": 14973,
+        "sourceWriteStamp": 134416422597419866,
+        "validationDependencies": [
+          {
+            "bytes": 166448,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11.bin",
+            "writeStamp": 134272728485986030
+          }
+        ],
+        "validationToken": "22fd330d79e7df1c",
+        "version": 4
+      },
+      "static-collider-skinned": {
+        "cacheBytes": 123748,
+        "cacheWriteStamp": 134417667953134689,
+        "path": "AssetCache/StaticColliderCache/801cbfe45831184c.tricache",
+        "sourceBytes": 14973,
+        "sourceWriteStamp": 134416422597419866,
+        "validationDependencies": [
+          {
+            "bytes": 166448,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11.bin",
+            "writeStamp": 134272728485986030
+          }
+        ],
+        "validationToken": "22fd330d79e7df1c",
+        "version": 1
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 166448,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11.bin",
+        "writeStamp": 134272728485986030
+      },
+      {
+        "bytes": 668023,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_BrickRoundGrass.png",
+        "writeStamp": 134416422327836370
+      },
+      {
+        "bytes": 1566227,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_BrickRoundGrass_normal.png",
+        "writeStamp": 134416422312682481
+      },
+      {
+        "bytes": 333017,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_BrickRoundGrass_depth.png",
+        "writeStamp": 134416422312924864
+      },
+      {
+        "bytes": 336383,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_BrickRoundGrass_orm.png",
+        "writeStamp": 134416422312819711
+      },
+      {
+        "bytes": 522800,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_BrickOldSharp.png",
+        "writeStamp": 134416422328306568
+      },
+      {
+        "bytes": 1207375,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_BrickOldSharp_normal.png",
+        "writeStamp": 134416422312256095
+      },
+      {
+        "bytes": 237050,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_BrickOldSharp_depth.png",
+        "writeStamp": 134416422312528143
+      },
+      {
+        "bytes": 255886,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_BrickOldSharp_orm.png",
+        "writeStamp": 134416422312366811
+      },
+      {
+        "bytes": 587131,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_BrickOldGray.png",
+        "writeStamp": 134416422328745259
+      },
+      {
+        "bytes": 1428012,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_BrickOldGray_normal.png",
+        "writeStamp": 134416422312141065
+      },
+      {
+        "bytes": 287347,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_BrickOldGray_depth.png",
+        "writeStamp": 134416422312151014
+      },
+      {
+        "bytes": 300399,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_BrickOldGray_orm.png",
+        "writeStamp": 134416422312151014
+      },
+      {
+        "bytes": 447235,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_ConcreteMossy.png",
+        "writeStamp": 134416422329263913
+      },
+      {
+        "bytes": 1106358,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_ConcreteMossy_normal.png",
+        "writeStamp": 134416422312934862
+      },
+      {
+        "bytes": 280852,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_ConcreteMossy_orm.png",
+        "writeStamp": 134416422312944859
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "c910e2a6da7e239b588e0b6e9d2e53d4",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11.gltf",
+    "sourceBytes": 14973,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422597419866,
+    "type": "model",
+    "version": 1
+  }
+}

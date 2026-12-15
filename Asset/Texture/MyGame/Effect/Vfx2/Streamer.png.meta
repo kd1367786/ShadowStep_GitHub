@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667980183866,
+        "path": "AssetCache/TextureCache/14b3cd5071b1fad1cd6dfbb94c14683d_srgb.dds",
+        "sourceBytes": 5442,
+        "sourceWriteStamp": 134395245924968104,
+        "validationDependencies": [],
+        "validationToken": "64fc282dc91f9cee",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "14b3cd5071b1fad1cd6dfbb94c14683d",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/Streamer.png",
+    "sourceBytes": 5442,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245924968104,
+    "type": "texture",
+    "version": 1
+  }
+}

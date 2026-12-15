@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 349652,
+        "cacheWriteStamp": 134417667784948581,
+        "path": "AssetCache/TextureCache/f0f96cf048213c4d8b40d126d9939bb9_linear.dds",
+        "sourceBytes": 65845,
+        "sourceWriteStamp": 134416422298976644,
+        "validationDependencies": [],
+        "validationToken": "b046dd4bae64c8b4",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "f0f96cf048213c4d8b40d126d9939bb9",
+    "source": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_Quilt_orm.png",
+    "sourceBytes": 65845,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422298976644,
+    "type": "texture",
+    "version": 1
+  }
+}

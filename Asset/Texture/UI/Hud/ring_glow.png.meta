@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 349672,
+        "cacheWriteStamp": 134417667962101815,
+        "path": "AssetCache/TextureCache/f686b90472cba8abc2d0b035cd85086a_srgb.dds",
+        "sourceBytes": 15996,
+        "sourceWriteStamp": 134363854608007978,
+        "validationDependencies": [],
+        "validationToken": "297a0fc2fc96d788",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "f686b90472cba8abc2d0b035cd85086a",
+    "source": "Asset/Texture/UI/Hud/ring_glow.png",
+    "sourceBytes": 15996,
+    "sourceExists": true,
+    "sourceWriteStamp": 134363854608007978,
+    "type": "texture",
+    "version": 1
+  }
+}

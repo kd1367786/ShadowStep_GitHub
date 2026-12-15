@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417667799923988,
+        "path": "AssetCache/TextureCache/2996757686077d4066f0723d7e20186d_srgb.dds",
+        "sourceBytes": 465115,
+        "sourceWriteStamp": 134416422323475621,
+        "validationDependencies": [],
+        "validationToken": "786144dd3afaff6c",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "2996757686077d4066f0723d7e20186d",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RomanRail_01/遺跡_4.png",
+    "sourceBytes": 465115,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422323475621,
+    "type": "texture",
+    "version": 1
+  }
+}

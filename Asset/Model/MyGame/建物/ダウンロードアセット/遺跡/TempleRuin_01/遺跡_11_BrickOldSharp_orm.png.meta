@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417667816856783,
+        "path": "AssetCache/TextureCache/46df21cd20f38199947fb3477d0741a9_linear.dds",
+        "sourceBytes": 255886,
+        "sourceWriteStamp": 134416422312366811,
+        "validationDependencies": [],
+        "validationToken": "fbde42c41aa9e4c0",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "46df21cd20f38199947fb3477d0741a9",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/遺跡_11_BrickOldSharp_orm.png",
+    "sourceBytes": 255886,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422312366811,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134415368184783100,
+        "path": "AssetCache/TextureCache/e75472f011802614363e087bd24f9384_srgb.dds",
+        "sourceBytes": 127768,
+        "sourceWriteStamp": 134272726549537089,
+        "validationDependencies": [],
+        "validationToken": "d4fb2d4d1c0e1cd8",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "e75472f011802614363e087bd24f9384",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_01/3td_BrickOldGray_02.jpg",
+    "sourceBytes": 127768,
+    "sourceExists": true,
+    "sourceWriteStamp": 134272726549537089,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 11184960,
+        "cacheWriteStamp": 134399610014089751,
+        "path": "AssetCache/TextureCache/f3609e35d9f0c81f2a30fc3fe6246857_srgb.dds",
+        "sourceBytes": 177909,
+        "sourceWriteStamp": 134399598940333086,
+        "validationDependencies": [],
+        "validationToken": "b1dabeafdd9b5463",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "f3609e35d9f0c81f2a30fc3fe6246857",
+    "source": "Asset/Puppet2D/Ghost/ghost_atlas.png",
+    "sourceBytes": 177909,
+    "sourceExists": true,
+    "sourceWriteStamp": 134399598940333086,
+    "type": "texture",
+    "version": 1
+  }
+}

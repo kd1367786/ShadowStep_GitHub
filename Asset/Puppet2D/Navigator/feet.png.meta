@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 83280,
+        "cacheWriteStamp": 134399242971966578,
+        "path": "AssetCache/TextureCache/40d877eda20924d4f883471c262afe20_srgb.dds",
+        "sourceBytes": 2591,
+        "sourceWriteStamp": 134399238059032580,
+        "validationDependencies": [],
+        "validationToken": "3d4a3ea2e256f4a9",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "40d877eda20924d4f883471c262afe20",
+    "source": "Asset/Puppet2D/Navigator/feet.png",
+    "sourceBytes": 2591,
+    "sourceExists": true,
+    "sourceWriteStamp": 134399238059032580,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667964048744,
+        "path": "AssetCache/TextureCache/91e0d948393b46f0695997f5efb0319e_srgb.dds",
+        "sourceBytes": 2383,
+        "sourceWriteStamp": 134365168574719637,
+        "validationDependencies": [],
+        "validationToken": "1cdf09996964ca52",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "91e0d948393b46f0695997f5efb0319e",
+    "source": "Asset/Texture/UI/Hud/key_badge_rim.png",
+    "sourceBytes": 2383,
+    "sourceExists": true,
+    "sourceWriteStamp": 134365168574719637,
+    "type": "texture",
+    "version": 1
+  }
+}

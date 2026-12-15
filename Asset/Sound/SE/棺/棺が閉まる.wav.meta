@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 235086,
+        "cacheWriteStamp": 134370123224138436,
+        "path": "AssetCache/SoundCache/43967891621bfc93adc871d3f0e296af_runtime.wav",
+        "sourceBytes": 235086,
+        "sourceWriteStamp": 134370123224138436,
+        "validationDependencies": [],
+        "validationToken": "94c7bd24e02992a9",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "43967891621bfc93adc871d3f0e296af",
+    "source": "Asset/Sound/SE/棺/棺が閉まる.wav",
+    "sourceBytes": 235086,
+    "sourceExists": true,
+    "sourceWriteStamp": 134370123224138436,
+    "type": "sound",
+    "version": 1
+  }
+}

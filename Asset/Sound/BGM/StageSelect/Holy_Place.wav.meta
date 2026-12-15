@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 39097738,
+        "cacheWriteStamp": 134321840252932694,
+        "path": "AssetCache/SoundCache/687889791df319ce052be4d592160c4d_runtime.wav",
+        "sourceBytes": 39097738,
+        "sourceWriteStamp": 134321840252932694,
+        "validationDependencies": [],
+        "validationToken": "d99571bcf6bafdf9",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "687889791df319ce052be4d592160c4d",
+    "source": "Asset/Sound/BGM/StageSelect/Holy_Place.wav",
+    "sourceBytes": 39097738,
+    "sourceExists": true,
+    "sourceWriteStamp": 134321840252932694,
+    "type": "sound",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 5592532,
+        "cacheWriteStamp": 134417667810921560,
+        "path": "AssetCache/TextureCache/d1779c18d999b5d57122aa50ca37a32d_linear.dds",
+        "sourceBytes": 1428012,
+        "sourceWriteStamp": 134416422311250556,
+        "validationDependencies": [],
+        "validationToken": "53c7b8d136041d9f",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "d1779c18d999b5d57122aa50ca37a32d",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_01/遺跡_8_BrickOldGray_normal.png",
+    "sourceBytes": 1428012,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422311250556,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 282284,
+        "cacheWriteStamp": 134355031450175145,
+        "path": "AssetCache/SoundCache/2cff7e0330ef49bc12de9c167ad11453_runtime.wav",
+        "sourceBytes": 282284,
+        "sourceWriteStamp": 134355031450175145,
+        "validationDependencies": [],
+        "validationToken": "5e0b309f4a09c158",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "2cff7e0330ef49bc12de9c167ad11453",
+    "source": "Asset/Sound/SE/時間操作/time_stop.wav",
+    "sourceBytes": 282284,
+    "sourceExists": true,
+    "sourceWriteStamp": 134355031450175145,
+    "type": "sound",
+    "version": 1
+  }
+}

@@ -1,0 +1,415 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_space_rocks.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "Rock_0",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Rock_0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 11,
+     "material": 2
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.17,
+     0.145,
+     0.19,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.92,
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "name": "SpaceRock_Rock",
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 3,
+     "heightScale": 0.02,
+     "maxOffset": 0.05,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  },
+  {
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.085,
+     0.075,
+     0.11,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.95,
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "name": "SpaceRock_RockDark",
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 3,
+     "heightScale": 0.02,
+     "maxOffset": 0.05,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  },
+  {
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.55,
+     0.35,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.15,
+    "baseColorTexture": {
+     "index": 4
+    },
+    "metallicRoughnessTexture": {
+     "index": 5
+    }
+   },
+   "emissiveFactor": [
+    1.6,
+    0.8,
+    3.0
+   ],
+   "name": "SpaceRock_Crystal",
+   "emissiveTexture": {
+    "index": 4
+   },
+   "occlusionTexture": {
+    "index": 5,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 6,
+    "scale": 1.0
+   }
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "Rock_0.bin",
+   "byteLength": 37260
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 8280,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 8280,
+   "byteLength": 8280,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 16560,
+   "byteLength": 5520,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 22080,
+   "byteLength": 2760,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 24840,
+   "byteLength": 3240,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 28080,
+   "byteLength": 3240,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 31320,
+   "byteLength": 2160,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 33480,
+   "byteLength": 1080,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 34560,
+   "byteLength": 900,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 35460,
+   "byteLength": 900,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 36360,
+   "byteLength": 600,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 36960,
+   "byteLength": 300,
+   "target": 34963
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "count": 690,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -1.2510040998458862,
+    -0.7177469730377197,
+    -0.9988895058631897
+   ],
+   "max": [
+    1.2360643148422241,
+    1.048497200012207,
+    0.7647901177406311
+   ]
+  },
+  {
+   "bufferView": 1,
+   "count": 690,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "count": 690,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "count": 690,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "count": 270,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -1.1983343362808228,
+    -0.7177469730377197,
+    -0.9988895058631897
+   ],
+   "max": [
+    1.2360643148422241,
+    1.048497200012207,
+    0.7630228400230408
+   ]
+  },
+  {
+   "bufferView": 5,
+   "count": 270,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "count": 270,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "count": 270,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "count": 75,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -0.9787231087684631,
+    -0.40332552790641785,
+    -0.22609306871891022
+   ],
+   "max": [
+    1.4269466400146484,
+    1.0122873783111572,
+    1.2655881643295288
+   ]
+  },
+  {
+   "bufferView": 9,
+   "count": 75,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "count": 75,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "count": 75,
+   "componentType": 5125,
+   "type": "SCALAR"
+  }
+ ],
+ "images": [
+  {
+   "uri": "Rock.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Rock_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Rock_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Rock_depth.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Crystal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Crystal_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Crystal_normal.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  },
+  {
+   "sampler": 0,
+   "source": 4
+  },
+  {
+   "sampler": 0,
+   "source": 5
+  },
+  {
+   "sampler": 0,
+   "source": 6
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ]
+}

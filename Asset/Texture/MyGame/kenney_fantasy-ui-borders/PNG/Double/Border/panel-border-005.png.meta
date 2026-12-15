@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 49292,
+        "cacheWriteStamp": 134417667850072919,
+        "path": "AssetCache/TextureCache/78ccf1c13612779f6bfa840ff8db9975_srgb.dds",
+        "sourceBytes": 175,
+        "sourceWriteStamp": 134256302201791306,
+        "validationDependencies": [],
+        "validationToken": "172ff43d839bedf1",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "78ccf1c13612779f6bfa840ff8db9975",
+    "source": "Asset/Texture/MyGame/kenney_fantasy-ui-borders/PNG/Double/Border/panel-border-005.png",
+    "sourceBytes": 175,
+    "sourceExists": true,
+    "sourceWriteStamp": 134256302201791306,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 39,
+        "cacheWriteStamp": 134417676244781091,
+        "path": "AssetCache/AnimationImportCache/98a0fc838527a9a1149af3f00e518fb3.animcache",
+        "sourceBytes": 8721,
+        "sourceWriteStamp": 134416422597841880,
+        "validationDependencies": [
+          {
+            "bytes": 12528,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Isle_0.bin",
+            "writeStamp": 134416422597801882
+          },
+          {
+            "bytes": 12528,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Isle_1.bin",
+            "writeStamp": 134416422597831882
+          },
+          {
+            "bytes": 37260,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_0.bin",
+            "writeStamp": 134416422597635597
+          },
+          {
+            "bytes": 10260,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_1.bin",
+            "writeStamp": 134416422597655598
+          },
+          {
+            "bytes": 36720,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_2.bin",
+            "writeStamp": 134416422597696713
+          },
+          {
+            "bytes": 8640,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_3.bin",
+            "writeStamp": 134416422597716779
+          },
+          {
+            "bytes": 34560,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_4.bin",
+            "writeStamp": 134416422597756631
+          },
+          {
+            "bytes": 8640,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_5.bin",
+            "writeStamp": 134416422597781887
+          }
+        ],
+        "validationToken": "710181e2c0cca204",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 38848,
+        "cacheWriteStamp": 134417676245051459,
+        "path": "AssetCache/ModelCpuCache/98a0fc838527a9a1149af3f00e518fb3.modelcpu",
+        "sourceBytes": 8721,
+        "sourceWriteStamp": 134416422597841880,
+        "validationDependencies": [
+          {
+            "bytes": 12528,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Isle_0.bin",
+            "writeStamp": 134416422597801882
+          },
+          {
+            "bytes": 12528,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Isle_1.bin",
+            "writeStamp": 134416422597831882
+          },
+          {
+            "bytes": 37260,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_0.bin",
+            "writeStamp": 134416422597635597
+          },
+          {
+            "bytes": 10260,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_1.bin",
+            "writeStamp": 134416422597655598
+          },
+          {
+            "bytes": 36720,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_2.bin",
+            "writeStamp": 134416422597696713
+          },
+          {
+            "bytes": 8640,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_3.bin",
+            "writeStamp": 134416422597716779
+          },
+          {
+            "bytes": 34560,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_4.bin",
+            "writeStamp": 134416422597756631
+          },
+          {
+            "bytes": 8640,
+            "exists": true,
+            "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_5.bin",
+            "writeStamp": 134416422597781887
+          }
+        ],
+        "validationToken": "710181e2c0cca204",
+        "version": 4
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 12528,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Isle_0.bin",
+        "writeStamp": 134416422597801882
+      },
+      {
+        "bytes": 12528,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Isle_1.bin",
+        "writeStamp": 134416422597831882
+      },
+      {
+        "bytes": 37260,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_0.bin",
+        "writeStamp": 134416422597635597
+      },
+      {
+        "bytes": 10260,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_1.bin",
+        "writeStamp": 134416422597655598
+      },
+      {
+        "bytes": 36720,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_2.bin",
+        "writeStamp": 134416422597696713
+      },
+      {
+        "bytes": 8640,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_3.bin",
+        "writeStamp": 134416422597716779
+      },
+      {
+        "bytes": 34560,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_4.bin",
+        "writeStamp": 134416422597756631
+      },
+      {
+        "bytes": 8640,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_5.bin",
+        "writeStamp": 134416422597781887
+      },
+      {
+        "bytes": 384316,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Foliage.png",
+        "writeStamp": 134416422320657415
+      },
+      {
+        "bytes": 1214940,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Foliage_normal.png",
+        "writeStamp": 134416422320667418
+      },
+      {
+        "bytes": 212210,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Foliage_depth.png",
+        "writeStamp": 134416422320672623
+      },
+      {
+        "bytes": 243849,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Foliage_orm.png",
+        "writeStamp": 134416422320672623
+      },
+      {
+        "bytes": 856713,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock.png",
+        "writeStamp": 134416422320617339
+      },
+      {
+        "bytes": 1832696,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_normal.png",
+        "writeStamp": 134416422320637416
+      },
+      {
+        "bytes": 244271,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_depth.png",
+        "writeStamp": 134416422320647415
+      },
+      {
+        "bytes": 386489,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Rock_orm.png",
+        "writeStamp": 134416422320647415
+      },
+      {
+        "bytes": 168106,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Crystal.png",
+        "writeStamp": 134416422319302632
+      },
+      {
+        "bytes": 371891,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Crystal_normal.png",
+        "writeStamp": 134416422320315749
+      },
+      {
+        "bytes": 92867,
+        "exists": true,
+        "path": "Asset/Model/MyGame/エフェクト/SpaceRocks/Crystal_orm.png",
+        "writeStamp": 134416422320607416
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "98a0fc838527a9a1149af3f00e518fb3",
+    "source": "Asset/Model/MyGame/エフェクト/SpaceRocks/Isle_1.gltf",
+    "sourceBytes": 8721,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422597841880,
+    "type": "model",
+    "version": 1
+  }
+}

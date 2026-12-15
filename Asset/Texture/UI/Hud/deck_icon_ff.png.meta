@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667963823156,
+        "path": "AssetCache/TextureCache/0fce5def3b6fd160561285ce66bc969b_srgb.dds",
+        "sourceBytes": 2837,
+        "sourceWriteStamp": 134365168574118464,
+        "validationDependencies": [],
+        "validationToken": "b380a2eb42fa4eaa",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "0fce5def3b6fd160561285ce66bc969b",
+    "source": "Asset/Texture/UI/Hud/deck_icon_ff.png",
+    "sourceBytes": 2837,
+    "sourceExists": true,
+    "sourceWriteStamp": 134365168574118464,
+    "type": "texture",
+    "version": 1
+  }
+}

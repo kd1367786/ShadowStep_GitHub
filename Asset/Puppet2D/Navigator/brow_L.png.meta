@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 15076,
+        "cacheWriteStamp": 134399242973132717,
+        "path": "AssetCache/TextureCache/86d71528cc5676aa6bafd426affb13a8_srgb.dds",
+        "sourceBytes": 521,
+        "sourceWriteStamp": 134399238260613541,
+        "validationDependencies": [],
+        "validationToken": "5a1529a618897c04",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "86d71528cc5676aa6bafd426affb13a8",
+    "source": "Asset/Puppet2D/Navigator/brow_L.png",
+    "sourceBytes": 521,
+    "sourceExists": true,
+    "sourceWriteStamp": 134399238260613541,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 5592532,
+        "cacheWriteStamp": 134416422886040936,
+        "path": "AssetCache/TextureCache/b0d49bb96c7069591e44ec7efd4dab22_linear.dds",
+        "sourceBytes": 1761264,
+        "sourceWriteStamp": 134416422317407350,
+        "validationDependencies": [],
+        "validationToken": "bbcb47759e94c466",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "b0d49bb96c7069591e44ec7efd4dab22",
+    "source": "Asset/Model/新規追加/植物/木/木_Bark_normal.png",
+    "sourceBytes": 0,
+    "sourceExists": false,
+    "sourceWriteStamp": 0,
+    "type": "texture",
+    "version": 1
+  }
+}

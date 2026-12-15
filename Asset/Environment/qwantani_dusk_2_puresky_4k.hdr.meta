@@ -1,0 +1,14 @@
+{
+  "assetMeta": {
+    "caches": {},
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "a957b9667de0ae015a8a3c8ef7b86f6b",
+    "source": "Asset/Environment/qwantani_dusk_2_puresky_4k.hdr",
+    "sourceBytes": 16885830,
+    "sourceExists": true,
+    "sourceWriteStamp": 134226058798273196,
+    "type": "texture",
+    "version": 1
+  }
+}

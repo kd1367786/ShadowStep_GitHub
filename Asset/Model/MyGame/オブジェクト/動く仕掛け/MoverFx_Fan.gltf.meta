@@ -1,0 +1,134 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 44,
+        "cacheWriteStamp": 134417676226715897,
+        "path": "AssetCache/AnimationImportCache/af069d4d5e7edcd52b5a037df3035d7d.animcache",
+        "sourceBytes": 6490,
+        "sourceWriteStamp": 134416422596605938,
+        "validationDependencies": [
+          {
+            "bytes": 47520,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan.bin",
+            "writeStamp": 134416422596605938
+          },
+          {
+            "bytes": 235440,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Gear.bin",
+            "writeStamp": 134416422596546980
+          },
+          {
+            "bytes": 2016,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_WindStreak.bin",
+            "writeStamp": 134393567363941234
+          }
+        ],
+        "validationToken": "6d1d973ed969cffa",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 135206,
+        "cacheWriteStamp": 134417676226863446,
+        "path": "AssetCache/ModelCpuCache/af069d4d5e7edcd52b5a037df3035d7d.modelcpu",
+        "sourceBytes": 6490,
+        "sourceWriteStamp": 134416422596605938,
+        "validationDependencies": [
+          {
+            "bytes": 47520,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan.bin",
+            "writeStamp": 134416422596605938
+          },
+          {
+            "bytes": 235440,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Gear.bin",
+            "writeStamp": 134416422596546980
+          },
+          {
+            "bytes": 2016,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_WindStreak.bin",
+            "writeStamp": 134393567363941234
+          }
+        ],
+        "validationToken": "6d1d973ed969cffa",
+        "version": 4
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 47520,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan.bin",
+        "writeStamp": 134416422596605938
+      },
+      {
+        "bytes": 235440,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Gear.bin",
+        "writeStamp": 134416422596546980
+      },
+      {
+        "bytes": 2016,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_WindStreak.bin",
+        "writeStamp": 134393567363941234
+      },
+      {
+        "bytes": 107881,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan_HammeredMetal.png",
+        "writeStamp": 134416422283286981
+      },
+      {
+        "bytes": 287832,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan_HammeredMetal_normal.png",
+        "writeStamp": 134416422285018380
+      },
+      {
+        "bytes": 55976,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan_HammeredMetal_depth.png",
+        "writeStamp": 134416422285763858
+      },
+      {
+        "bytes": 98377,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan_HammeredMetal_orm.png",
+        "writeStamp": 134416422285448195
+      },
+      {
+        "bytes": 164058,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan_BrushedMetal.png",
+        "writeStamp": 134416422278468920
+      },
+      {
+        "bytes": 207745,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan_BrushedMetal_normal.png",
+        "writeStamp": 134416422281513287
+      },
+      {
+        "bytes": 92798,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan_BrushedMetal_orm.png",
+        "writeStamp": 134416422281984799
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "af069d4d5e7edcd52b5a037df3035d7d",
+    "source": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan.gltf",
+    "sourceBytes": 6490,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422596605938,
+    "type": "model",
+    "version": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "assetMeta": {
+    "caches": {},
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "35f75ae5463bf13de0ecfb16be15af67",
+    "source": "Asset/Environment/test_sunny1.hdr",
+    "sourceBytes": 3873446,
+    "sourceExists": true,
+    "sourceWriteStamp": 134230341529862180,
+    "type": "texture",
+    "version": 1
+  }
+}

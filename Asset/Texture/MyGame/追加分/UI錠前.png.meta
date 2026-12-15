@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 8380124,
+        "cacheWriteStamp": 134417678392766669,
+        "path": "AssetCache/TextureCache/bd1a78bd4b7c04e5084f3ae4c57a25e9_srgb.dds",
+        "sourceBytes": 548594,
+        "sourceWriteStamp": 134328011766312911,
+        "validationDependencies": [],
+        "validationToken": "28124b6439dd9d31",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "bd1a78bd4b7c04e5084f3ae4c57a25e9",
+    "source": "Asset/Texture/MyGame/追加分/UI錠前.png",
+    "sourceBytes": 548594,
+    "sourceExists": true,
+    "sourceWriteStamp": 134328011766312911,
+    "type": "texture",
+    "version": 1
+  }
+}

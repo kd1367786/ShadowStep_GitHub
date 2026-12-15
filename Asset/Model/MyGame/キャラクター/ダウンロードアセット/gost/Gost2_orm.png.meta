@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 6990640,
+        "cacheWriteStamp": 134417667840691807,
+        "path": "AssetCache/TextureCache/ca45aa203c32bd05758b67575512cf08_linear.dds",
+        "sourceBytes": 95990,
+        "sourceWriteStamp": 134416422305434487,
+        "validationDependencies": [],
+        "validationToken": "a100f1e517f35e61",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "ca45aa203c32bd05758b67575512cf08",
+    "source": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/Gost2_orm.png",
+    "sourceBytes": 95990,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422305434487,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 49436,
+        "cacheWriteStamp": 134370112466427009,
+        "path": "AssetCache/SoundCache/6913d88053c436cd33e75edd8a7440fa_runtime.wav",
+        "sourceBytes": 49436,
+        "sourceWriteStamp": 134370112466427009,
+        "validationDependencies": [],
+        "validationToken": "d425bef4df5f96c0",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "6913d88053c436cd33e75edd8a7440fa",
+    "source": "Asset/Sound/SE/Player/jump.wav",
+    "sourceBytes": 49436,
+    "sourceExists": true,
+    "sourceWriteStamp": 134370112466427009,
+    "type": "sound",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134415368178131144,
+        "path": "AssetCache/TextureCache/38561c69f2ef1c9ba52724cfb88e15d7_srgb.dds",
+        "sourceBytes": 125964,
+        "sourceWriteStamp": 134272722489692357,
+        "validationDependencies": [],
+        "validationToken": "974d2f41b4737030",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "38561c69f2ef1c9ba52724cfb88e15d7",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/PillarSegment_01/3td_ConcreteRough_01.jpg",
+    "sourceBytes": 125964,
+    "sourceExists": true,
+    "sourceWriteStamp": 134272722489692357,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,2998 @@
+{
+ "canvas": [
+  512,
+  512
+ ],
+ "parameters": [
+  {
+   "id": "AngleX",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "AngleY",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "AngleZ",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "BodyX",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "BodyY",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "Breath",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "EyeOpenL",
+   "min": 0,
+   "max": 1,
+   "default": 1
+  },
+  {
+   "id": "EyeOpenR",
+   "min": 0,
+   "max": 1,
+   "default": 1
+  },
+  {
+   "id": "EyeBallX",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "EyeBallY",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "EyeSmile",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "Surprise",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "Worry",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "Cheek",
+   "min": 0,
+   "max": 1,
+   "default": 0.25
+  },
+  {
+   "id": "MouthOpen",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "MouthForm",
+   "min": -1,
+   "max": 1,
+   "default": 0.4
+  },
+  {
+   "id": "Sweat",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "WingL",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "WingR",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "WingSwayL",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "WingSwayR",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "EarL",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "EarR",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "id": "Tuft",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  }
+ ],
+ "parts": [
+  {
+   "id": "root",
+   "order": 0,
+   "pivot": [
+    0.0,
+    -126.0
+   ],
+   "keys": [
+    {
+     "param": "BodyX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -22,
+       "rot": 5
+      },
+      {},
+      {
+       "x": 22,
+       "rot": -5
+      }
+     ]
+    },
+    {
+     "param": "BodyY",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "y": -10
+      },
+      {},
+      {
+       "y": 18
+      }
+     ]
+    },
+    {
+     "param": "AngleZ",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "rot": 9
+      },
+      {},
+      {
+       "rot": -9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wing_L",
+   "order": 10,
+   "texture": "wing_L.png",
+   "parent": "root",
+   "rect": [
+    -164.75,
+    36.25,
+    160.5,
+    162.5
+   ],
+   "pivot": [
+    -98,
+    10
+   ],
+   "grid": [
+    6,
+    5
+   ],
+   "keys": [
+    {
+     "param": "WingL",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "rot": 30.400000000000002,
+       "sy": 0.9,
+       "bendY": 10
+      },
+      {},
+      {
+       "rot": -38,
+       "sy": 1.05,
+       "bendY": -14
+      }
+     ]
+    },
+    {
+     "param": "WingSwayL",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "rot": 12
+      },
+      {},
+      {
+       "rot": -12
+      }
+     ]
+    },
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": 10,
+       "sx": 0.86
+      },
+      {},
+      {
+       "x": -10,
+       "sx": 1.06
+      }
+     ]
+    },
+    {
+     "param": "BodyY",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "rot": -10
+      },
+      {},
+      {
+       "rot": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wing_R",
+   "order": 10,
+   "texture": "wing_R.png",
+   "parent": "root",
+   "rect": [
+    164.75,
+    36.25,
+    160.5,
+    162.5
+   ],
+   "pivot": [
+    98,
+    10
+   ],
+   "grid": [
+    6,
+    5
+   ],
+   "keys": [
+    {
+     "param": "WingR",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "rot": -30.400000000000002,
+       "sy": 0.9,
+       "bendY": 10
+      },
+      {},
+      {
+       "rot": 38,
+       "sy": 1.05,
+       "bendY": -14
+      }
+     ]
+    },
+    {
+     "param": "WingSwayR",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "rot": -12
+      },
+      {},
+      {
+       "rot": 12
+      }
+     ]
+    },
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": 10,
+       "sx": 1.06
+      },
+      {},
+      {
+       "x": -10,
+       "sx": 0.86
+      }
+     ]
+    },
+    {
+     "param": "BodyY",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "rot": 10
+      },
+      {},
+      {
+       "rot": -6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ear_L",
+   "order": 20,
+   "texture": "ear_L.png",
+   "parent": "root",
+   "rect": [
+    -86.0,
+    139.75,
+    110.0,
+    158.5
+   ],
+   "pivot": [
+    -66,
+    82
+   ],
+   "grid": [
+    3,
+    6
+   ],
+   "keys": [
+    {
+     "param": "EarL",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "rot": -14,
+       "bendX": -16
+      },
+      {},
+      {
+       "rot": 14,
+       "bendX": 16
+      }
+     ]
+    },
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": 12
+      },
+      {},
+      {
+       "x": -12
+      }
+     ]
+    },
+    {
+     "param": "AngleY",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "y": 6
+      },
+      {},
+      {
+       "y": -6
+      }
+     ]
+    },
+    {
+     "param": "Surprise",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "rot": 8,
+       "sy": 1.1
+      }
+     ]
+    },
+    {
+     "param": "Worry",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "rot": 26,
+       "sy": 0.92
+      }
+     ]
+    },
+    {
+     "param": "BodyY",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "sy": 0.94
+      },
+      {},
+      {
+       "sy": 1.05
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ear_R",
+   "order": 20,
+   "texture": "ear_R.png",
+   "parent": "root",
+   "rect": [
+    85.75,
+    139.75,
+    109.5,
+    158.5
+   ],
+   "pivot": [
+    66,
+    82
+   ],
+   "grid": [
+    3,
+    6
+   ],
+   "keys": [
+    {
+     "param": "EarR",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "rot": -14,
+       "bendX": -16
+      },
+      {},
+      {
+       "rot": 14,
+       "bendX": 16
+      }
+     ]
+    },
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": 12
+      },
+      {},
+      {
+       "x": -12
+      }
+     ]
+    },
+    {
+     "param": "AngleY",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "y": 6
+      },
+      {},
+      {
+       "y": -6
+      }
+     ]
+    },
+    {
+     "param": "Surprise",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "rot": -8,
+       "sy": 1.1
+      }
+     ]
+    },
+    {
+     "param": "Worry",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "rot": -26,
+       "sy": 0.92
+      }
+     ]
+    },
+    {
+     "param": "BodyY",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "sy": 0.94
+      },
+      {},
+      {
+       "sy": 1.05
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feet",
+   "order": 30,
+   "texture": "feet.png",
+   "parent": "root",
+   "rect": [
+    0.25,
+    -122.25,
+    120.5,
+    32.5
+   ],
+   "pivot": [
+    0,
+    -116.0
+   ],
+   "grid": [
+    2,
+    1
+   ],
+   "keys": [
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -6
+      },
+      {},
+      {
+       "x": 6
+      }
+     ]
+    },
+    {
+     "param": "BodyY",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "y": 4,
+       "sy": 0.9
+      },
+      {},
+      {
+       "y": -6,
+       "sy": 1.05
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "order": 40,
+   "texture": "body.png",
+   "parent": "root",
+   "rect": [
+    0.25,
+    -6.25,
+    260.5,
+    244.5
+   ],
+   "pivot": [
+    0.0,
+    -126.0
+   ],
+   "grid": [
+    6,
+    6
+   ],
+   "keys": [
+    {
+     "param": "BodyY",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "sx": 1.07,
+       "sy": 0.92
+      },
+      {},
+      {
+       "sx": 0.96,
+       "sy": 1.05
+      }
+     ]
+    },
+    {
+     "param": "Breath",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "sy": 1.022,
+       "sx": 0.995
+      }
+     ]
+    },
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "skewX": -6
+      },
+      {},
+      {
+       "skewX": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "belly",
+   "order": 44,
+   "texture": "belly.png",
+   "parent": "body",
+   "rect": [
+    0.0,
+    -94.0,
+    126.0,
+    67.0
+   ],
+   "pivot": [
+    0,
+    -96
+   ],
+   "grid": [
+    4,
+    2
+   ],
+   "keys": [
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -22,
+       "sx": 0.94
+      },
+      {},
+      {
+       "x": 22,
+       "sx": 0.94
+      }
+     ]
+    },
+    {
+     "param": "AngleY",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "y": -8
+      },
+      {},
+      {
+       "y": 6
+      }
+     ]
+    },
+    {
+     "param": "Breath",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "y": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tuft",
+   "order": 46,
+   "texture": "tuft.png",
+   "parent": "body",
+   "rect": [
+    1.0,
+    134.75,
+    60.0,
+    71.5
+   ],
+   "pivot": [
+    2,
+    106
+   ],
+   "grid": [
+    3,
+    4
+   ],
+   "keys": [
+    {
+     "param": "Tuft",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "rot": 20,
+       "bendX": -14
+      },
+      {},
+      {
+       "rot": -20,
+       "bendX": 14
+      }
+     ]
+    },
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -10
+      },
+      {},
+      {
+       "x": 10
+      }
+     ]
+    },
+    {
+     "param": "AngleY",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "y": -4
+      },
+      {},
+      {
+       "y": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "order": 50,
+   "parent": "body",
+   "pivot": [
+    0,
+    -10
+   ],
+   "keys": [
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -30,
+       "sx": 0.97
+      },
+      {},
+      {
+       "x": 30,
+       "sx": 0.97
+      }
+     ]
+    },
+    {
+     "param": "AngleY",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "y": -16,
+       "sy": 0.97
+      },
+      {},
+      {
+       "y": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "face_base",
+   "order": 42,
+   "texture": "face_base.png",
+   "parent": "face",
+   "rect": [
+    0.25,
+    -16.25,
+    227.5,
+    179.5
+   ],
+   "pivot": [
+    0,
+    -16
+   ],
+   "grid": [
+    4,
+    4
+   ],
+   "keys": [
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": 12
+      },
+      {},
+      {
+       "x": -12
+      }
+     ]
+    },
+    {
+     "param": "AngleY",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "y": 6
+      },
+      {},
+      {
+       "y": -6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eye_L",
+   "order": 52,
+   "parent": "face",
+   "pivot": [
+    -44.0,
+    4.0
+   ],
+   "keys": [
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -6,
+       "sx": 1.04
+      },
+      {},
+      {
+       "x": 6,
+       "sx": 0.86
+      }
+     ]
+    },
+    {
+     "param": "EyeOpenL",
+     "values": [
+      0,
+      0.35,
+      1
+     ],
+     "frames": [
+      {
+       "sy": 0.08,
+       "opacity": 0
+      },
+      {
+       "sy": 0.6
+      },
+      {}
+     ]
+    },
+    {
+     "param": "EyeSmile",
+     "values": [
+      0,
+      0.6
+     ],
+     "frames": [
+      {},
+      {
+       "opacity": 0,
+       "sy": 0.5
+      }
+     ]
+    },
+    {
+     "param": "Surprise",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "sx": 1.1,
+       "sy": 1.14
+      }
+     ]
+    },
+    {
+     "param": "Worry",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "sy": 0.92
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eye_white_L",
+   "order": 52,
+   "texture": "eye_white_L.png",
+   "parent": "eye_L",
+   "rect": [
+    -43.75,
+    3.75,
+    62.5,
+    74.5
+   ],
+   "pivot": [
+    -44.0,
+    4.0
+   ],
+   "grid": [
+    2,
+    2
+   ],
+   "keys": []
+  },
+  {
+   "id": "iris_L",
+   "order": 53,
+   "texture": "iris_L.png",
+   "parent": "eye_L",
+   "rect": [
+    -43.75,
+    1.75,
+    44.5,
+    46.5
+   ],
+   "pivot": [
+    -44.0,
+    2.0
+   ],
+   "grid": [
+    2,
+    2
+   ],
+   "keys": [
+    {
+     "param": "EyeBallX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -9
+      },
+      {},
+      {
+       "x": 9
+      }
+     ]
+    },
+    {
+     "param": "EyeBallY",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "y": -8
+      },
+      {},
+      {
+       "y": 7
+      }
+     ]
+    },
+    {
+     "param": "Surprise",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "sx": 0.76,
+       "sy": 0.76
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eye_closed_L",
+   "order": 55,
+   "texture": "eye_closed_L.png",
+   "parent": "face",
+   "rect": [
+    -43.75,
+    2.25,
+    51.5,
+    17.5
+   ],
+   "pivot": [
+    -44.0,
+    4.0
+   ],
+   "grid": [
+    2,
+    1
+   ],
+   "opacity": 1.0,
+   "keys": [
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -6,
+       "sx": 1.04
+      },
+      {},
+      {
+       "x": 6,
+       "sx": 0.86
+      }
+     ]
+    },
+    {
+     "param": "EyeOpenL",
+     "values": [
+      0,
+      0.3,
+      1
+     ],
+     "frames": [
+      {
+       "opacity": 1
+      },
+      {
+       "opacity": 0
+      },
+      {
+       "opacity": 0
+      }
+     ]
+    },
+    {
+     "param": "EyeSmile",
+     "values": [
+      0,
+      0.5
+     ],
+     "frames": [
+      {},
+      {
+       "opacity": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eye_smile_L",
+   "order": 55,
+   "texture": "eye_smile_L.png",
+   "parent": "face",
+   "rect": [
+    -43.75,
+    8.25,
+    51.5,
+    19.5
+   ],
+   "pivot": [
+    -44.0,
+    4.0
+   ],
+   "grid": [
+    2,
+    1
+   ],
+   "keys": [
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -6,
+       "sx": 1.04
+      },
+      {},
+      {
+       "x": 6,
+       "sx": 0.86
+      }
+     ]
+    },
+    {
+     "param": "EyeSmile",
+     "values": [
+      0.2,
+      0.8
+     ],
+     "frames": [
+      {
+       "opacity": 0
+      },
+      {
+       "opacity": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brow_L",
+   "order": 56,
+   "texture": "brow_L.png",
+   "parent": "face",
+   "rect": [
+    -44.75,
+    52.5,
+    41.5,
+    17.0
+   ],
+   "pivot": [
+    -44.0,
+    54.0
+   ],
+   "grid": [
+    2,
+    1
+   ],
+   "keys": [
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -6,
+       "sx": 1.04
+      },
+      {},
+      {
+       "x": 6,
+       "sx": 0.86
+      }
+     ]
+    },
+    {
+     "param": "Worry",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "rot": -22,
+       "y": 4
+      }
+     ]
+    },
+    {
+     "param": "Surprise",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "y": 14
+      }
+     ]
+    },
+    {
+     "param": "EyeSmile",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "y": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cheek_L",
+   "order": 51,
+   "texture": "cheek_L.png",
+   "parent": "face",
+   "rect": [
+    -75.75,
+    -30.0,
+    55.5,
+    40.0
+   ],
+   "pivot": [
+    -76,
+    -30
+   ],
+   "grid": [
+    1,
+    1
+   ],
+   "keys": [
+    {
+     "param": "Cheek",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "opacity": 0.0
+      },
+      {
+       "opacity": 1.0
+      }
+     ]
+    },
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -4
+      },
+      {},
+      {
+       "x": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eye_R",
+   "order": 52,
+   "parent": "face",
+   "pivot": [
+    44.0,
+    4.0
+   ],
+   "keys": [
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -6,
+       "sx": 0.86
+      },
+      {},
+      {
+       "x": 6,
+       "sx": 1.04
+      }
+     ]
+    },
+    {
+     "param": "EyeOpenR",
+     "values": [
+      0,
+      0.35,
+      1
+     ],
+     "frames": [
+      {
+       "sy": 0.08,
+       "opacity": 0
+      },
+      {
+       "sy": 0.6
+      },
+      {}
+     ]
+    },
+    {
+     "param": "EyeSmile",
+     "values": [
+      0,
+      0.6
+     ],
+     "frames": [
+      {},
+      {
+       "opacity": 0,
+       "sy": 0.5
+      }
+     ]
+    },
+    {
+     "param": "Surprise",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "sx": 1.1,
+       "sy": 1.14
+      }
+     ]
+    },
+    {
+     "param": "Worry",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "sy": 0.92
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eye_white_R",
+   "order": 52,
+   "texture": "eye_white_R.png",
+   "parent": "eye_R",
+   "rect": [
+    44.25,
+    3.75,
+    62.5,
+    74.5
+   ],
+   "pivot": [
+    44.0,
+    4.0
+   ],
+   "grid": [
+    2,
+    2
+   ],
+   "keys": []
+  },
+  {
+   "id": "iris_R",
+   "order": 53,
+   "texture": "iris_R.png",
+   "parent": "eye_R",
+   "rect": [
+    44.25,
+    1.75,
+    44.5,
+    46.5
+   ],
+   "pivot": [
+    44.0,
+    2.0
+   ],
+   "grid": [
+    2,
+    2
+   ],
+   "keys": [
+    {
+     "param": "EyeBallX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -9
+      },
+      {},
+      {
+       "x": 9
+      }
+     ]
+    },
+    {
+     "param": "EyeBallY",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "y": -8
+      },
+      {},
+      {
+       "y": 7
+      }
+     ]
+    },
+    {
+     "param": "Surprise",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "sx": 0.76,
+       "sy": 0.76
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eye_closed_R",
+   "order": 55,
+   "texture": "eye_closed_R.png",
+   "parent": "face",
+   "rect": [
+    44.25,
+    2.25,
+    51.5,
+    17.5
+   ],
+   "pivot": [
+    44.0,
+    4.0
+   ],
+   "grid": [
+    2,
+    1
+   ],
+   "opacity": 1.0,
+   "keys": [
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -6,
+       "sx": 0.86
+      },
+      {},
+      {
+       "x": 6,
+       "sx": 1.04
+      }
+     ]
+    },
+    {
+     "param": "EyeOpenR",
+     "values": [
+      0,
+      0.3,
+      1
+     ],
+     "frames": [
+      {
+       "opacity": 1
+      },
+      {
+       "opacity": 0
+      },
+      {
+       "opacity": 0
+      }
+     ]
+    },
+    {
+     "param": "EyeSmile",
+     "values": [
+      0,
+      0.5
+     ],
+     "frames": [
+      {},
+      {
+       "opacity": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eye_smile_R",
+   "order": 55,
+   "texture": "eye_smile_R.png",
+   "parent": "face",
+   "rect": [
+    44.25,
+    8.25,
+    51.5,
+    19.5
+   ],
+   "pivot": [
+    44.0,
+    4.0
+   ],
+   "grid": [
+    2,
+    1
+   ],
+   "keys": [
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -6,
+       "sx": 0.86
+      },
+      {},
+      {
+       "x": 6,
+       "sx": 1.04
+      }
+     ]
+    },
+    {
+     "param": "EyeSmile",
+     "values": [
+      0.2,
+      0.8
+     ],
+     "frames": [
+      {
+       "opacity": 0
+      },
+      {
+       "opacity": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brow_R",
+   "order": 56,
+   "texture": "brow_R.png",
+   "parent": "face",
+   "rect": [
+    45.25,
+    52.5,
+    41.5,
+    17.0
+   ],
+   "pivot": [
+    44.0,
+    54.0
+   ],
+   "grid": [
+    2,
+    1
+   ],
+   "keys": [
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -6,
+       "sx": 0.86
+      },
+      {},
+      {
+       "x": 6,
+       "sx": 1.04
+      }
+     ]
+    },
+    {
+     "param": "Worry",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "rot": 22,
+       "y": 4
+      }
+     ]
+    },
+    {
+     "param": "Surprise",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "y": 14
+      }
+     ]
+    },
+    {
+     "param": "EyeSmile",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "y": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cheek_R",
+   "order": 51,
+   "texture": "cheek_R.png",
+   "parent": "face",
+   "rect": [
+    76.25,
+    -30.0,
+    55.5,
+    40.0
+   ],
+   "pivot": [
+    76,
+    -30
+   ],
+   "grid": [
+    1,
+    1
+   ],
+   "keys": [
+    {
+     "param": "Cheek",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "opacity": 0.0
+      },
+      {
+       "opacity": 1.0
+      }
+     ]
+    },
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -4
+      },
+      {},
+      {
+       "x": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mouth_closed",
+   "order": 57,
+   "texture": "mouth_closed.png",
+   "parent": "face",
+   "rect": [
+    0.25,
+    -44.0,
+    40.5,
+    20.0
+   ],
+   "pivot": [
+    0,
+    -38
+   ],
+   "grid": [
+    2,
+    2
+   ],
+   "keys": [
+    {
+     "param": "MouthOpen",
+     "values": [
+      0,
+      0.25
+     ],
+     "frames": [
+      {},
+      {
+       "opacity": 0
+      }
+     ]
+    },
+    {
+     "param": "MouthForm",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "sy": -0.8
+      },
+      {
+       "sy": 0.55
+      },
+      {
+       "sy": 1.15,
+       "sx": 1.1
+      }
+     ]
+    },
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -8
+      },
+      {},
+      {
+       "x": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mouth_open",
+   "order": 57,
+   "texture": "mouth_open.png",
+   "parent": "face",
+   "rect": [
+    0.0,
+    -46.0,
+    54.0,
+    45.0
+   ],
+   "pivot": [
+    0,
+    -30
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "keys": [
+    {
+     "param": "MouthOpen",
+     "values": [
+      0,
+      0.2,
+      1
+     ],
+     "frames": [
+      {
+       "opacity": 0,
+       "sy": 0.2,
+       "sx": 0.75
+      },
+      {
+       "sy": 0.45,
+       "sx": 0.9
+      },
+      {}
+     ]
+    },
+    {
+     "param": "MouthForm",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "sx": 0.85
+      },
+      {},
+      {
+       "sx": 1.1
+      }
+     ]
+    },
+    {
+     "param": "Surprise",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {},
+      {
+       "sx": 0.78,
+       "sy": 1.15
+      }
+     ]
+    },
+    {
+     "param": "AngleX",
+     "values": [
+      -1,
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "x": -8
+      },
+      {},
+      {
+       "x": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sweat",
+   "order": 60,
+   "texture": "sweat.png",
+   "parent": "face",
+   "rect": [
+    100.0,
+    63.75,
+    28.0,
+    44.5
+   ],
+   "pivot": [
+    100,
+    60
+   ],
+   "grid": [
+    1,
+    2
+   ],
+   "keys": [
+    {
+     "param": "Sweat",
+     "values": [
+      0,
+      1
+     ],
+     "frames": [
+      {
+       "opacity": 0,
+       "y": 10
+      },
+      {}
+     ]
+    }
+   ]
+  }
+ ],
+ "physics": [
+  {
+   "output": "EarL",
+   "inputs": [
+    [
+     "AngleX",
+     -0.9
+    ],
+    [
+     "BodyX",
+     -0.9
+    ],
+    [
+     "AngleZ",
+     0.7
+    ],
+    [
+     "BodyY",
+     0.5
+    ]
+   ],
+   "stiffness": 70,
+   "damping": 5.5,
+   "gain": 1.5
+  },
+  {
+   "output": "EarR",
+   "inputs": [
+    [
+     "AngleX",
+     -0.9
+    ],
+    [
+     "BodyX",
+     -0.9
+    ],
+    [
+     "AngleZ",
+     0.7
+    ],
+    [
+     "BodyY",
+     -0.5
+    ]
+   ],
+   "stiffness": 64,
+   "damping": 5.0,
+   "gain": 1.5
+  },
+  {
+   "output": "Tuft",
+   "inputs": [
+    [
+     "AngleX",
+     -1.0
+    ],
+    [
+     "BodyX",
+     -1.1
+    ],
+    [
+     "AngleZ",
+     0.8
+    ],
+    [
+     "BodyY",
+     0.4
+    ]
+   ],
+   "stiffness": 46,
+   "damping": 4.0,
+   "gain": 1.7
+  },
+  {
+   "output": "WingSwayL",
+   "inputs": [
+    [
+     "BodyY",
+     -1.2
+    ],
+    [
+     "BodyX",
+     0.7
+    ]
+   ],
+   "stiffness": 38,
+   "damping": 5.0,
+   "gain": 1.0
+  },
+  {
+   "output": "WingSwayR",
+   "inputs": [
+    [
+     "BodyY",
+     -1.2
+    ],
+    [
+     "BodyX",
+     -0.7
+    ]
+   ],
+   "stiffness": 38,
+   "damping": 5.0,
+   "gain": 1.0
+  }
+ ],
+ "motions": [
+  {
+   "name": "appear",
+   "duration": 0.9,
+   "curves": {
+    "BodyY": [
+     [
+      0,
+      -1
+     ],
+     [
+      0.15,
+      1
+     ],
+     [
+      0.35,
+      -0.6
+     ],
+     [
+      0.55,
+      0.3
+     ],
+     [
+      0.9,
+      0
+     ]
+    ],
+    "WingL": [
+     [
+      0.0,
+      -0.6
+     ],
+     [
+      0.1,
+      1.0
+     ],
+     [
+      0.2,
+      -0.6
+     ],
+     [
+      0.3,
+      1.0
+     ],
+     [
+      0.4,
+      -0.6
+     ],
+     [
+      0.5,
+      1.0
+     ],
+     [
+      0.6,
+      -0.6
+     ],
+     [
+      0.75,
+      0.0
+     ]
+    ],
+    "WingR": [
+     [
+      0.0,
+      -0.6
+     ],
+     [
+      0.1,
+      1.0
+     ],
+     [
+      0.2,
+      -0.6
+     ],
+     [
+      0.3,
+      1.0
+     ],
+     [
+      0.4,
+      -0.6
+     ],
+     [
+      0.5,
+      1.0
+     ],
+     [
+      0.6,
+      -0.6
+     ],
+     [
+      0.75,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "name": "happy",
+   "duration": 1.3,
+   "curves": {
+    "BodyY": [
+     [
+      0,
+      0
+     ],
+     [
+      0.1,
+      -0.8
+     ],
+     [
+      0.25,
+      1
+     ],
+     [
+      0.45,
+      -0.6
+     ],
+     [
+      0.6,
+      1
+     ],
+     [
+      0.8,
+      -0.4
+     ],
+     [
+      1.0,
+      0.25
+     ],
+     [
+      1.3,
+      0
+     ]
+    ],
+    "WingL": [
+     [
+      0.0,
+      -0.6
+     ],
+     [
+      0.125,
+      1.0
+     ],
+     [
+      0.25,
+      -0.6
+     ],
+     [
+      0.375,
+      1.0
+     ],
+     [
+      0.5,
+      -0.6
+     ],
+     [
+      0.625,
+      1.0
+     ],
+     [
+      0.75,
+      -0.6
+     ],
+     [
+      0.875,
+      1.0
+     ],
+     [
+      1.0,
+      -0.6
+     ],
+     [
+      1.15,
+      0.0
+     ]
+    ],
+    "WingR": [
+     [
+      0.0,
+      -0.6
+     ],
+     [
+      0.125,
+      1.0
+     ],
+     [
+      0.25,
+      -0.6
+     ],
+     [
+      0.375,
+      1.0
+     ],
+     [
+      0.5,
+      -0.6
+     ],
+     [
+      0.625,
+      1.0
+     ],
+     [
+      0.75,
+      -0.6
+     ],
+     [
+      0.875,
+      1.0
+     ],
+     [
+      1.0,
+      -0.6
+     ],
+     [
+      1.15,
+      0.0
+     ]
+    ],
+    "AngleZ": [
+     [
+      0,
+      0
+     ],
+     [
+      0.3,
+      0.6
+     ],
+     [
+      0.7,
+      -0.6
+     ],
+     [
+      1.3,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "name": "nod",
+   "duration": 0.7,
+   "curves": {
+    "AngleY": [
+     [
+      0,
+      0
+     ],
+     [
+      0.15,
+      -0.7
+     ],
+     [
+      0.35,
+      0.2
+     ],
+     [
+      0.7,
+      0
+     ]
+    ],
+    "BodyY": [
+     [
+      0,
+      0
+     ],
+     [
+      0.15,
+      -0.4
+     ],
+     [
+      0.7,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "name": "point_right",
+   "duration": 1.8,
+   "curves": {
+    "BodyX": [
+     [
+      0,
+      0
+     ],
+     [
+      0.3,
+      0.55
+     ],
+     [
+      1.4,
+      0.55
+     ],
+     [
+      1.8,
+      0
+     ]
+    ],
+    "AngleZ": [
+     [
+      0,
+      0
+     ],
+     [
+      0.3,
+      0.35
+     ],
+     [
+      1.4,
+      0.35
+     ],
+     [
+      1.8,
+      0
+     ]
+    ],
+    "WingR": [
+     [
+      0,
+      0
+     ],
+     [
+      0.25,
+      1
+     ],
+     [
+      0.45,
+      0.6
+     ],
+     [
+      0.6,
+      1
+     ],
+     [
+      0.75,
+      0.6
+     ],
+     [
+      0.9,
+      1
+     ],
+     [
+      1.4,
+      0.9
+     ],
+     [
+      1.8,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "name": "point_left",
+   "duration": 1.8,
+   "curves": {
+    "BodyX": [
+     [
+      0,
+      0
+     ],
+     [
+      0.3,
+      -0.55
+     ],
+     [
+      1.4,
+      -0.55
+     ],
+     [
+      1.8,
+      0
+     ]
+    ],
+    "AngleZ": [
+     [
+      0,
+      0
+     ],
+     [
+      0.3,
+      -0.35
+     ],
+     [
+      1.4,
+      -0.35
+     ],
+     [
+      1.8,
+      0
+     ]
+    ],
+    "WingL": [
+     [
+      0,
+      0
+     ],
+     [
+      0.25,
+      1
+     ],
+     [
+      0.45,
+      0.6
+     ],
+     [
+      0.6,
+      1
+     ],
+     [
+      0.75,
+      0.6
+     ],
+     [
+      0.9,
+      1
+     ],
+     [
+      1.4,
+      0.9
+     ],
+     [
+      1.8,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "name": "panic",
+   "duration": 0.8,
+   "loop": true,
+   "fade": 0.2,
+   "curves": {
+    "BodyX": [
+     [
+      0,
+      0
+     ],
+     [
+      0.1,
+      0.45
+     ],
+     [
+      0.2,
+      -0.45
+     ],
+     [
+      0.3,
+      0.45
+     ],
+     [
+      0.4,
+      -0.45
+     ],
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.6,
+      -0.45
+     ],
+     [
+      0.7,
+      0.45
+     ],
+     [
+      0.8,
+      0
+     ]
+    ],
+    "WingL": [
+     [
+      0.0,
+      -0.6
+     ],
+     [
+      0.081,
+      1.0
+     ],
+     [
+      0.163,
+      -0.6
+     ],
+     [
+      0.244,
+      1.0
+     ],
+     [
+      0.325,
+      -0.6
+     ],
+     [
+      0.406,
+      1.0
+     ],
+     [
+      0.488,
+      -0.6
+     ],
+     [
+      0.569,
+      1.0
+     ],
+     [
+      0.65,
+      -0.6
+     ],
+     [
+      0.8,
+      0.0
+     ]
+    ],
+    "WingR": [
+     [
+      0.0,
+      -0.6
+     ],
+     [
+      0.081,
+      1.0
+     ],
+     [
+      0.163,
+      -0.6
+     ],
+     [
+      0.244,
+      1.0
+     ],
+     [
+      0.325,
+      -0.6
+     ],
+     [
+      0.406,
+      1.0
+     ],
+     [
+      0.488,
+      -0.6
+     ],
+     [
+      0.569,
+      1.0
+     ],
+     [
+      0.65,
+      -0.6
+     ],
+     [
+      0.8,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "name": "bye",
+   "duration": 2.2,
+   "curves": {
+    "WingR": [
+     [
+      0,
+      0
+     ],
+     [
+      0.2,
+      1
+     ],
+     [
+      0.4,
+      0.3
+     ],
+     [
+      0.6,
+      1
+     ],
+     [
+      0.8,
+      0.3
+     ],
+     [
+      1.0,
+      1
+     ],
+     [
+      1.2,
+      0.3
+     ],
+     [
+      1.4,
+      1
+     ],
+     [
+      1.7,
+      0.4
+     ],
+     [
+      2.2,
+      0
+     ]
+    ],
+    "AngleZ": [
+     [
+      0,
+      0
+     ],
+     [
+      0.4,
+      0.4
+     ],
+     [
+      0.8,
+      -0.2
+     ],
+     [
+      1.2,
+      0.4
+     ],
+     [
+      1.6,
+      -0.2
+     ],
+     [
+      2.2,
+      0
+     ]
+    ],
+    "BodyY": [
+     [
+      0,
+      0
+     ],
+     [
+      0.5,
+      0.4
+     ],
+     [
+      1.0,
+      0
+     ],
+     [
+      1.5,
+      0.4
+     ],
+     [
+      2.2,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "name": "poke",
+   "duration": 0.6,
+   "curves": {
+    "BodyY": [
+     [
+      0,
+      0
+     ],
+     [
+      0.08,
+      -1
+     ],
+     [
+      0.25,
+      0.8
+     ],
+     [
+      0.6,
+      0
+     ]
+    ],
+    "WingL": [
+     [
+      0.0,
+      -0.6
+     ],
+     [
+      0.1,
+      1.0
+     ],
+     [
+      0.2,
+      -0.6
+     ],
+     [
+      0.3,
+      1.0
+     ],
+     [
+      0.4,
+      -0.6
+     ],
+     [
+      0.55,
+      0.0
+     ]
+    ],
+    "WingR": [
+     [
+      0.0,
+      -0.6
+     ],
+     [
+      0.1,
+      1.0
+     ],
+     [
+      0.2,
+      -0.6
+     ],
+     [
+      0.3,
+      1.0
+     ],
+     [
+      0.4,
+      -0.6
+     ],
+     [
+      0.55,
+      0.0
+     ]
+    ]
+   }
+  }
+ ],
+ "expressions": [
+  {
+   "name": "happy",
+   "values": {
+    "EyeSmile": 1.0,
+    "Cheek": 0.7,
+    "MouthForm": 0.6,
+    "MouthOpen": 0.35
+   }
+  },
+  {
+   "name": "proud",
+   "values": {
+    "EyeSmile": 0.55,
+    "Cheek": 0.35,
+    "MouthForm": 0.6
+   }
+  },
+  {
+   "name": "worried",
+   "values": {
+    "Worry": 1.0,
+    "Sweat": 1.0,
+    "MouthForm": -1.4
+   }
+  },
+  {
+   "name": "surprised",
+   "values": {
+    "Surprise": 1.0,
+    "MouthOpen": 0.75,
+    "MouthForm": -0.4,
+    "Sweat": 0.6
+   }
+  },
+  {
+   "name": "thinking",
+   "values": {
+    "Worry": 0.45,
+    "MouthForm": -0.7
+   }
+  }
+ ]
+}

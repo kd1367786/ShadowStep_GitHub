@@ -1,0 +1,1762 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <Filter Include="Scr\Common\Shader\CurvedUiSurface">
+      <UniqueIdentifier>{3fbb48f1-5173-492f-8d72-e0174d7155a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Shader\FullscreenShader2D">
+      <UniqueIdentifier>{27710f99-7768-4019-a458-b8bf1f12a826}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Shader\ModelCapture">
+      <UniqueIdentifier>{917a614e-239e-4c63-9f7e-a7167f6fcb1a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Shader\TutorialNavigator">
+      <UniqueIdentifier>{f9449037-28ef-442e-a3a1-415c50a58726}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Puppet2D">
+      <UniqueIdentifier>{301dd58a-bea7-40ff-9997-56f149802834}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Live2D">
+      <UniqueIdentifier>{a08c1d95-5dc0-47e7-a31c-0177536e2e12}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Shader\GameFeelOverlayShader">
+      <UniqueIdentifier>{e24f05b3-7458-4e6a-a372-fd459f0486a6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Shader\PersonaBackdropShader">
+      <UniqueIdentifier>{bd7dc4aa-9bd9-4c60-a75b-9222e1871bfe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Shader\PersonaCutInShader">
+      <UniqueIdentifier>{680e9d3c-c54c-4ab1-b4cd-2ea844117acd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Shader\PersonaGhostFxShader">
+      <UniqueIdentifier>{3c1f6a2e-8d4b-4f0a-9e57-2b6d9c4a7f10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Shader\StageCrystalShader">
+      <UniqueIdentifier>{934eee99-e73b-4105-ae60-a9c09bde17d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Shader\SunBurnOverlayShader">
+      <UniqueIdentifier>{48ed7187-b568-43ed-a725-70a13657bf7a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Shader\TimeWarpOverlayShader">
+      <UniqueIdentifier>{fb7f6b14-1f0a-4003-b17f-1755e206e135}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Shader\TreeGrowthClockShader">
+      <UniqueIdentifier>{b1121218-6783-4f02-bc7a-84ac3a247677}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Render\SharedPom">
+      <UniqueIdentifier>{f7e74eef-be49-4f2e-a86c-ec4f153104bc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Render\Terrain">
+      <UniqueIdentifier>{3ab05a98-0348-48a3-b903-52ab257ff3f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr">
+      <UniqueIdentifier>{75e3f896-7645-ae6a-1d64-61d3ab22a873}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common">
+      <UniqueIdentifier>{abc839d2-4532-fc73-42ce-1fae5d767ed1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Audio">
+      <UniqueIdentifier>{03906713-7930-f411-b751-bc44b3ae7544}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Camera">
+      <UniqueIdentifier>{7564121e-6d87-a130-a5b0-04c2223b0c2f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Camera\FpsCamera">
+      <UniqueIdentifier>{3b133d4c-d6db-00c6-dfa3-6f094c6297e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Camera\TpsCamera">
+      <UniqueIdentifier>{4ea8408f-3ccd-1496-a70d-5e829f4f1ed3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Data">
+      <UniqueIdentifier>{e3e6e1e2-0a6d-5007-fe9d-a58b87df576a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Direction">
+      <UniqueIdentifier>{70e30d89-69a2-fe9e-1624-047fb7935846}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Effect">
+      <UniqueIdentifier>{3761d115-8c20-d64b-3587-f371f67548e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\GameObject">
+      <UniqueIdentifier>{3b7f9cc4-032f-0601-b761-efa1b416da78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Input">
+      <UniqueIdentifier>{7b0b7b11-6d21-b6d0-5490-2bd82577a587}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Move">
+      <UniqueIdentifier>{f95976a9-118c-d13b-5e09-bd88bc62ad6b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Node">
+      <UniqueIdentifier>{39871f3f-8aa7-eb77-52b6-97775ebf999c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Node\SceneNodes">
+      <UniqueIdentifier>{fc7fedf0-d819-cfad-7eb3-7b81db4f5158}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Physics">
+      <UniqueIdentifier>{57a3c02a-efd6-d0c9-0b26-426f4958469a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Render">
+      <UniqueIdentifier>{4707d5f6-d8c1-3893-3a66-617e3a0627cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Render\Light">
+      <UniqueIdentifier>{451e8c29-d071-50e5-5672-7862053ce09b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Shader">
+      <UniqueIdentifier>{5dc5a5b7-4a6a-3a9a-13eb-1846d2d87c81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Ui">
+      <UniqueIdentifier>{a124b6ab-dd8b-956b-3b0b-260cd0f40a0e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Editor">
+      <UniqueIdentifier>{a5e54c67-598f-5826-a250-c4ab796c5c10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game">
+      <UniqueIdentifier>{124cb2f3-c389-5932-e450-0393dfdb227f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Gimmick">
+      <UniqueIdentifier>{67ee71a2-8222-4968-6397-89dd2a937eb3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Atmosphere">
+      <UniqueIdentifier>{53ab7b01-0841-480c-afd6-fddd7ad30863}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\LightZone">
+      <UniqueIdentifier>{2e1ee42c-8e1e-fb96-9082-fabec8d8d8a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Player">
+      <UniqueIdentifier>{ad499483-63df-e7de-783a-726023138c26}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Player\Editor">
+      <UniqueIdentifier>{1d86574c-572a-cd79-5b91-40d80ff1e651}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Player\Face">
+      <UniqueIdentifier>{7a3c2f6e-5b1d-4e8a-9c41-2f0d6b8e1a57}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Player\Lighting">
+      <UniqueIdentifier>{f6d1593c-9154-4b36-6df0-8a889d9f8ce5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Player\Movement">
+      <UniqueIdentifier>{ead46313-0bb4-6b4a-d70b-fc534da2deea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Presentation">
+      <UniqueIdentifier>{39e06117-aa3a-cc4c-30b4-faa9a8c49a80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Scene">
+      <UniqueIdentifier>{9e0be7ee-ad6b-aeed-4fb6-64660f1bd4a0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Scene\Direction">
+      <UniqueIdentifier>{2aa3328a-edd5-8a85-4606-2d7e5d49567a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Scene\Game">
+      <UniqueIdentifier>{f143c4a4-358d-5119-175b-249afe8afbd9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Scene\Setting">
+      <UniqueIdentifier>{50b2aae2-0b66-6708-0add-6c75b0282b74}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Scene\StageSelect">
+      <UniqueIdentifier>{635e8e4c-7e74-779e-fcaa-723892f1f62f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Scene\Title">
+      <UniqueIdentifier>{f5c51861-d0a9-cc05-52e1-9c814d1136eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Shader">
+      <UniqueIdentifier>{5bfa744a-ca75-4dcf-538f-90569bd42603}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Integration">
+      <UniqueIdentifier>{cf79ddde-25b9-4ff2-97f2-1c30c47caa7f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Shared">
+      <UniqueIdentifier>{a2b9f904-8b89-4d14-9054-e084ed70a652}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Integration">
+      <UniqueIdentifier>{6b25233a-0aa4-4aa7-bc7b-5d8fd490ce6d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Stage">
+      <UniqueIdentifier>{cd91997c-ea79-35da-759a-f76ddea4438a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Stage\GoalCelebration">
+      <UniqueIdentifier>{b89f65a1-ba55-91a8-827f-1b833950449c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Stage\StageNodes">
+      <UniqueIdentifier>{2d613c2c-fc44-cfa8-dc36-bcd7b569a87e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\StageSelect">
+      <UniqueIdentifier>{a221f1d5-6e0c-3dad-cac0-56db991ef05a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\StageSelect\Carousel">
+      <UniqueIdentifier>{985e2ef8-ef35-3ff2-acfc-56cb9f6f1a9e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\TimeControl">
+      <UniqueIdentifier>{b9b51768-78e7-2d3a-0ef6-116a4a6b213e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\TimeControl\Detail">
+      <UniqueIdentifier>{e668d998-0f1f-9a03-3e8a-c46b98eebace}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Title">
+      <UniqueIdentifier>{0551e4b1-87ed-a11f-7cb0-bbe0bbbddc68}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Game\Ui">
+      <UniqueIdentifier>{28b6f18b-8853-5161-e3a0-ae4537807afd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Generated">
+      <UniqueIdentifier>{138b56d6-c647-6dd8-56bb-08ed114ea58e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\HotReloadSamplePlugin">
+      <UniqueIdentifier>{52ac3d1c-228a-bbe2-0828-0867bed34266}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scr\Common\Particle">
+      <UniqueIdentifier>{16b5195b-10ef-4592-8a7c-79bcb5513e56}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Scr\Common\Particle\cmp_GpuParticleEmitter.cpp">
+      <Filter>Scr\Common\Particle</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Particle\cmp_CpuParticleEmitter.cpp">
+      <Filter>Scr\Common\Particle</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Particle\ParticleEmitterCommon.cpp">
+      <Filter>Scr\Common\Particle</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Particle\WorldParticleSystem.cpp">
+      <Filter>Scr\Common\Particle</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Particle\ParticleNodeFunctions.cpp">
+      <Filter>Scr\Common\Particle</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\cmp_GpuMoteField.cpp">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\cmp_GrassField.cpp">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Particle\ScreenParticleSystem.cpp">
+      <Filter>Scr\Common\Particle</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\SharedPom\SharedPomEditor.cpp">
+      <Filter>Scr\Common\Render\SharedPom</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\Terrain\TerrainSurface.cpp">
+      <Filter>Scr\Common\Render\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\Terrain\TerrainSerializer.cpp">
+      <Filter>Scr\Common\Render\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\Terrain\TerrainInspector.cpp">
+      <Filter>Scr\Common\Render\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\Terrain\TerrainCommon.cpp">
+      <Filter>Scr\Common\Render\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\cmp_ModelBatchPlacement.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Audio\cmp_SoundEmitter.cpp">
+      <Filter>Scr\Common\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Audio\sys_SoundEmitter.cpp">
+      <Filter>Scr\Common\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Camera\cmp_Camera.cpp">
+      <Filter>Scr\Common\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Camera\FpsCamera\cmp_FpsCamera.cpp">
+      <Filter>Scr\Common\Camera\FpsCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Camera\FpsCamera\sys_FpsCamera.cpp">
+      <Filter>Scr\Common\Camera\FpsCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Integration\GameCommonIntegration.cpp">
+      <Filter>Scr\Game\Integration</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Integration\GameCameraIntegration.cpp">
+      <Filter>Scr\Game\Integration</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Integration\GameStageIntegration.cpp">
+      <Filter>Scr\Game\Integration</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Integration\GamePresentationIntegration.cpp">
+      <Filter>Scr\Game\Integration</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Camera\sys_Camera.cpp">
+      <Filter>Scr\Common\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Camera\TpsCamera\cmp_TpsCamera.cpp">
+      <Filter>Scr\Common\Camera\TpsCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Camera\TpsCamera\sys_TpsCamera.cpp">
+      <Filter>Scr\Common\Camera\TpsCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Data\fn_CsvDatabase.cpp">
+      <Filter>Scr\Common\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Direction\cmp_IrisDirection.cpp">
+      <Filter>Scr\Common\Direction</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Direction\sys_IrisDirection.cpp">
+      <Filter>Scr\Common\Direction</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Effect\cmp_EffectEmitter.cpp">
+      <Filter>Scr\Common\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Effect\sys_EffectEmitter.cpp">
+      <Filter>Scr\Common\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\GameObject\obj_Camera.cpp">
+      <Filter>Scr\Common\GameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Input\cmp_MouseCursor.cpp">
+      <Filter>Scr\Common\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Input\sys_MouseCursor.cpp">
+      <Filter>Scr\Common\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Move\cmp_FaceCamera.cpp">
+      <Filter>Scr\Common\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Move\cmp_ModelNodeFollower.cpp">
+      <Filter>Scr\Common\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Move\fn_FaceCameraSettings.cpp">
+      <Filter>Scr\Common\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Move\sys_ModelNodeFollower.cpp">
+      <Filter>Scr\Common\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\cmp_NodeGraph.cpp">
+      <Filter>Scr\Common\Node</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\SceneNodes\CameraControlNodes.cpp">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\SceneNodes\ColliderNodes.cpp">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\SceneNodes\DeleteObjectNodes.cpp">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\SceneNodes\ECSObjectLoadNodes.cpp">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\SceneNodes\PlainFogNodes.cpp">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\SceneNodes\PointFogNodes.cpp">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\SceneNodes\RuntimeDisplayNodes.cpp">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\SceneNodes\RuntimeFlushNodes.cpp">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\SceneNodes\SceneChangeNodes.cpp">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\SceneNodes\SceneNodeShared.cpp">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\SceneNodes\SettingUiNodes.cpp">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\SceneNodes\StringRenderNodes.cpp">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\SceneNodes\UiGroupNodes.cpp">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\SceneNodes\UpdateControlNodes.cpp">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\sys_NodeGraphExecutor.cpp">
+      <Filter>Scr\Common\Node</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Node\sys_SceneNodeGraph.cpp">
+      <Filter>Scr\Common\Node</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Physics\cmp_Collider.cpp">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Physics\cmp_Collider2D.cpp">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Physics\cmp_CollisionNode.cpp">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Physics\cmp_CollisionNode2D.cpp">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Physics\cmp_ContactColorChange.cpp">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Physics\cmp_ModelBatchCollider.cpp">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Physics\sys_Collider2D.cpp">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Physics\sys_CollisionNode.cpp">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Physics\sys_CollisionNode2D.cpp">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Physics\sys_ContactColorChange.cpp">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Physics\sys_ModelBatchCollider.cpp">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Physics\sys_PhysicsCollider.cpp">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\cmp_DeformableModelBatchRenderer.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\cmp_DeformableModelRenderer.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\cmp_ModelAura.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\cmp_ModelBatchRenderer.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\cmp_ModelDissolve.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\cmp_ModelRenderer.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\cmp_PlainFogController.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\cmp_PointFogController.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\cmp_Polygon3DRenderer.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\cmp_SphereMorphEffect.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\cmp_SpriteRenderer.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\cmp_StringRender.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\Terrain\cmp_TerrainRenderer.cpp">
+      <Filter>Scr\Common\Render\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\Light\cmp_Light.cpp">
+      <Filter>Scr\Common\Render\Light</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\Light\sys_Light.cpp">
+      <Filter>Scr\Common\Render\Light</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\sys_ModelAnimator.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\sys_ModelAura.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\sys_ModelBatchRenderer.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\sys_PlainFogController.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\sys_PointFogController.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\sys_RenderSprite2D.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\sys_RenderString2D.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\sys_RenderTransform.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Render\sys_SphereMorphEffect.cpp">
+      <Filter>Scr\Common\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Shader\CurvedUiSurface\CurvedUiSurface.cpp">
+      <Filter>Scr\Common\Shader\CurvedUiSurface</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Shader\FullscreenShader2D\HotReloadFullscreenShader2D.cpp">
+      <Filter>Scr\Common\Shader\FullscreenShader2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Shader\ModelCapture\ModelCaptureRenderer.cpp">
+      <Filter>Scr\Common\Shader\ModelCapture</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Puppet2D\Puppet2D.cpp">
+      <Filter>Scr\Common\Puppet2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Puppet2D\cmp_Puppet2D.cpp">
+      <Filter>Scr\Common\Puppet2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Puppet2D\RivePuppet.cpp">
+      <Filter>Scr\Common\Puppet2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Puppet2D\sys_Puppet2D.cpp">
+      <Filter>Scr\Common\Puppet2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Puppet2D\Puppet2DRenderer.cpp">
+      <Filter>Scr\Common\Puppet2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Live2D\Live2DRuntime.cpp">
+      <Filter>Scr\Common\Live2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Live2D\Live2DModel.cpp">
+      <Filter>Scr\Common\Live2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Live2D\Live2DRenderer.cpp">
+      <Filter>Scr\Common\Live2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\cmp_CurvedUi2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\cmp_HoverScale2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\cmp_ScrollView2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\cmp_SettingCheckBox2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\cmp_SettingList2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\cmp_SettingSlider2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\cmp_SettingWidget2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\cmp_UiGroupMember.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\cmp_UiTween2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\fn_UiTween2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\sys_HoverScale2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\sys_ScrollView2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\sys_SettingCheckBox2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\sys_SettingList2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\sys_SettingSlider2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\sys_SettingWidget2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\sys_UiGroup.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Ui\sys_UiTween2D.cpp">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\ChainUnlockZoneLogic.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\KeyChainShared.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\TimePhasePlatformFacing.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\cmp_ChainLock.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\cmp_ChainUnlockZone.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\cmp_Checkpoint.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\cmp_DeviceLink.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\cmp_KeyItem.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\cmp_MovingWall.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\cmp_OffsetMover.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\cmp_SolarCell.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\cmp_TimePhasePlatform.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\cmp_TreeGrowth.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\sys_DeviceLink.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\sys_KeyChain.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\sys_MovingWall.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\sys_OffsetMover.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\sys_SolarCell.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\sys_TimePhasePlatform.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Gimmick\sys_TreeGrowth.cpp">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\LightZone\cmp_GameLightEmitter.cpp">
+      <Filter>Scr\Game\LightZone</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\LightZone\cmp_ShadowZone.cpp">
+      <Filter>Scr\Game\LightZone</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Atmosphere\cmp_DecorLight.cpp">
+      <Filter>Scr\Game\Atmosphere</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Atmosphere\cmp_PlayerLightRig.cpp">
+      <Filter>Scr\Game\Atmosphere</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Atmosphere\sys_AtmosphereLightProvider.cpp">
+      <Filter>Scr\Game\Atmosphere</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\LightZone\sys_GameLightRenderProvider.cpp">
+      <Filter>Scr\Game\LightZone</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\LightZone\sys_ShadowSurvey.cpp">
+      <Filter>Scr\Game\LightZone</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\cmp_Player.cpp">
+      <Filter>Scr\Game\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\PlayerCameraFollow.cpp">
+      <Filter>Scr\Game\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\cmp_PlayerCamera.cpp">
+      <Filter>Scr\Game\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\Editor\PlayerNodeFunctions.cpp">
+      <Filter>Scr\Game\Player\Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\Lighting\PlayerLightingZone.cpp">
+      <Filter>Scr\Game\Player\Lighting</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\Movement\PlayerCharacterController.cpp">
+      <Filter>Scr\Game\Player\Movement</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\Movement\PlayerFloatMotion.cpp">
+      <Filter>Scr\Game\Player\Movement</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\PlayerActionState.cpp">
+      <Filter>Scr\Game\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\PlayerCommon.cpp">
+      <Filter>Scr\Game\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\PlayerSignals.cpp">
+      <Filter>Scr\Game\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\sys_MovementFeel.cpp">
+      <Filter>Scr\Game\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\sys_Player.cpp">
+      <Filter>Scr\Game\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\sys_PlayerCamera.cpp">
+      <Filter>Scr\Game\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\Face\cmp_PlayerFace.cpp">
+      <Filter>Scr\Game\Player\Face</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\Face\sys_PlayerEmote.cpp">
+      <Filter>Scr\Game\Player\Face</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\Face\sys_PlayerFace.cpp">
+      <Filter>Scr\Game\Player\Face</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\sys_PlayerDissolve.cpp">
+      <Filter>Scr\Game\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Presentation\sys_GameFeel.cpp">
+      <Filter>Scr\Game\Presentation</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Presentation\sys_MoverMotiveFx.cpp">
+      <Filter>Scr\Game\Presentation</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Presentation\sys_GimmickFx.cpp">
+      <Filter>Scr\Game\Presentation</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Scene\Direction\scn_Direction.cpp">
+      <Filter>Scr\Game\Scene\Direction</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Scene\Game\scn_Game.cpp">
+      <Filter>Scr\Game\Scene\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Scene\Setting\scn_Setting.cpp">
+      <Filter>Scr\Game\Scene\Setting</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Scene\StageSelect\scn_StageSelect.cpp">
+      <Filter>Scr\Game\Scene\StageSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Scene\Title\scn_Title.cpp">
+      <Filter>Scr\Game\Scene\Title</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Shader\GameFeelOverlayShader\GameFeelOverlayShader.cpp">
+      <Filter>Scr\Game\Shader\GameFeelOverlayShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Shader\PersonaBackdropShader\PersonaBackdropShader.cpp">
+      <Filter>Scr\Game\Shader\PersonaBackdropShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Shader\PersonaCutInShader\PersonaCutInShader.cpp">
+      <Filter>Scr\Game\Shader\PersonaCutInShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Shader\PersonaGhostFxShader\PersonaGhostFxShader.cpp">
+      <Filter>Scr\Game\Shader\PersonaGhostFxShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Shader\StageCrystalShader\StageCrystalShader.cpp">
+      <Filter>Scr\Game\Shader\StageCrystalShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Shader\SunBurnOverlayShader\SunBurnOverlayShader.cpp">
+      <Filter>Scr\Game\Shader\SunBurnOverlayShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Shader\TimeWarpOverlayShader\TimeWarpOverlayShader.cpp">
+      <Filter>Scr\Game\Shader\TimeWarpOverlayShader</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\cmp_Goal.cpp">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\cmp_StageViewCamera.cpp">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationBanner.cpp">
+      <Filter>Scr\Game\Stage\GoalCelebration</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationCamera.cpp">
+      <Filter>Scr\Game\Stage\GoalCelebration</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationCoffin.cpp">
+      <Filter>Scr\Game\Stage\GoalCelebration</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationCommon.cpp">
+      <Filter>Scr\Game\Stage\GoalCelebration</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationFx3D.cpp">
+      <Filter>Scr\Game\Stage\GoalCelebration</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\StageNodes\StageClearNodes.cpp">
+      <Filter>Scr\Game\Stage\StageNodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\sys_Goal.cpp">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\sys_GoalCelebration.cpp">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\sys_GoalShine.cpp">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\sys_SpaceDrift.cpp">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\sys_StageViewCamera.cpp">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\StageSelect\Carousel\StageSelectCommon.cpp">
+      <Filter>Scr\Game\StageSelect\Carousel</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\StageSelect\Carousel\StageSelectLayout.cpp">
+      <Filter>Scr\Game\StageSelect\Carousel</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\StageSelect\Carousel\StageSelectLockDraw.cpp">
+      <Filter>Scr\Game\StageSelect\Carousel</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\StageSelect\Carousel\StageSelectLockState.cpp">
+      <Filter>Scr\Game\StageSelect\Carousel</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\StageSelect\Carousel\StageSelectProgress.cpp">
+      <Filter>Scr\Game\StageSelect\Carousel</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\StageSelect\cmp_StageSelectCarousel.cpp">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\StageSelect\cmp_StageSelectDomeTransition.cpp">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\StageSelect\StageSelectSignals.cpp">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\StageSelect\sys_StageSelectCarousel.cpp">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\StageSelect\sys_StageSelectCrystalFx.cpp">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\StageSelect\sys_StageSelectDomeTransition.cpp">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\StageSelect\sys_StageSelectLockFx.cpp">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\StageSelect\sys_StageSelectSpace.cpp">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\TimeControl\cmp_TimeController.cpp">
+      <Filter>Scr\Game\TimeControl</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\TimeControl\cmp_TimeRewindable.cpp">
+      <Filter>Scr\Game\TimeControl</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\TimeControl\Detail\TimeControlCommon.cpp">
+      <Filter>Scr\Game\TimeControl\Detail</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\TimeControl\Detail\TimeControlDial.cpp">
+      <Filter>Scr\Game\TimeControl\Detail</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\TimeControl\Detail\TimeControlNightDanger.cpp">
+      <Filter>Scr\Game\TimeControl\Detail</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\TimeControl\Detail\TimeControlNodeFunctions.cpp">
+      <Filter>Scr\Game\TimeControl\Detail</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\TimeControl\sys_TimeControl.cpp">
+      <Filter>Scr\Game\TimeControl</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Title\sys_TitleDiorama.cpp">
+      <Filter>Scr\Game\Title</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\cmp_PersonaBackdrop.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\PersonaGhostBrain.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\cmp_SettingsMenu.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\cmp_SunBurnUI.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\cmp_TitleMenu.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\GameMenuShared.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\sys_AssetWarmup.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\sys_GameHud.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\sys_PauseMenu.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\sys_PersonaBackdrop.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\sys_SettingsMenu.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\sys_StageIntro.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Stage\sys_StagePreviewCapture.cpp">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\sys_StageSelectHud.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\sys_SunBurnUI.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\sys_TitleMenu.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\sys_TutorialHud.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Ui\sys_TutorialNavigator.cpp">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\Generated\GeneratedObjectsCompileUnit.cpp">
+      <Filter>Scr\Generated</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\HotReloadSamplePlugin\dllmain.cpp">
+      <Filter>Scr\HotReloadSamplePlugin</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\HotReloadSamplePlugin\HotReloadSamplePlugin.cpp">
+      <Filter>Scr\HotReloadSamplePlugin</Filter>
+    </ClCompile>
+    <ClCompile Include="Scr\HotReloadSamplePlugin\Pch.cpp">
+      <Filter>Scr\HotReloadSamplePlugin</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Scr\Common\Particle\cmp_GpuParticleEmitter.h">
+      <Filter>Scr\Common\Particle</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Particle\cmp_CpuParticleEmitter.h">
+      <Filter>Scr\Common\Particle</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Particle\ParticleEmitterCommon.h">
+      <Filter>Scr\Common\Particle</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Particle\WorldParticleSystem.h">
+      <Filter>Scr\Common\Particle</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Particle\ParticleNodeFunctions.h">
+      <Filter>Scr\Common\Particle</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\cmp_GpuMoteField.h">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\cmp_GrassField.h">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Particle\ScreenParticleSystem.h">
+      <Filter>Scr\Common\Particle</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\SharedPom\SharedPomEditor.h">
+      <Filter>Scr\Common\Render\SharedPom</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\Terrain\TerrainSurface.h">
+      <Filter>Scr\Common\Render\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\Terrain\TerrainSerializer.h">
+      <Filter>Scr\Common\Render\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\Terrain\TerrainInspector.h">
+      <Filter>Scr\Common\Render\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\Terrain\TerrainCommon.h">
+      <Filter>Scr\Common\Render\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Audio\cmp_SoundEmitter.h">
+      <Filter>Scr\Common\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Audio\sys_SoundEmitter.h">
+      <Filter>Scr\Common\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Camera\CameraCollisionUtility.h">
+      <Filter>Scr\Common\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Camera\cmp_Camera.h">
+      <Filter>Scr\Common\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Camera\FpsCamera\cmp_FpsCamera.h">
+      <Filter>Scr\Common\Camera\FpsCamera</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Camera\FpsCamera\sys_FpsCamera.h">
+      <Filter>Scr\Common\Camera\FpsCamera</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Integration\HookList.h">
+      <Filter>Scr\Common\Integration</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Camera\CameraExtension.h">
+      <Filter>Scr\Common\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\AnimationPlaybackHooks.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\Light\LightVisibilityHooks.h">
+      <Filter>Scr\Common\Render\Light</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Audio\SoundCueHooks.h">
+      <Filter>Scr\Common\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Effect\EffectParameterHooks.h">
+      <Filter>Scr\Common\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Data\CsvDatabaseHooks.h">
+      <Filter>Scr\Common\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\NodeGraphExtensionHooks.h">
+      <Filter>Scr\Common\Node</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Shared\GameUpdateLimits.h">
+      <Filter>Scr\Game\Shared</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Shared\GameSharedState.h">
+      <Filter>Scr\Game\Shared</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Integration\GameCommonIntegration.h">
+      <Filter>Scr\Game\Integration</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Camera\sys_Camera.h">
+      <Filter>Scr\Common\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Camera\TpsCamera\cmp_TpsCamera.h">
+      <Filter>Scr\Common\Camera\TpsCamera</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Camera\TpsCamera\sys_TpsCamera.h">
+      <Filter>Scr\Common\Camera\TpsCamera</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Direction\cmp_IrisDirection.h">
+      <Filter>Scr\Common\Direction</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Direction\sys_IrisDirection.h">
+      <Filter>Scr\Common\Direction</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Effect\cmp_EffectEmitter.h">
+      <Filter>Scr\Common\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Effect\sys_EffectEmitter.h">
+      <Filter>Scr\Common\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\GameObject\obj_Camera.h">
+      <Filter>Scr\Common\GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Input\cmp_MouseCursor.h">
+      <Filter>Scr\Common\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Input\sys_MouseCursor.h">
+      <Filter>Scr\Common\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Move\cmp_FaceCamera.h">
+      <Filter>Scr\Common\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Move\cmp_ModelNodeFollower.h">
+      <Filter>Scr\Common\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Move\EntityTransformUtility.h">
+      <Filter>Scr\Common\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Move\sys_ModelNodeFollower.h">
+      <Filter>Scr\Common\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\cmp_NodeGraph.h">
+      <Filter>Scr\Common\Node</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\SceneNodes\CameraControlNodes.h">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\SceneNodes\ColliderNodes.h">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\SceneNodes\DeleteObjectNodes.h">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\SceneNodes\ECSObjectLoadNodes.h">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\SceneNodes\PlainFogNodes.h">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\SceneNodes\PointFogNodes.h">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\SceneNodes\RuntimeDisplayNodes.h">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\SceneNodes\RuntimeFlushNodes.h">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\SceneNodes\SceneChangeNodes.h">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\SceneNodes\SceneNodeShared.h">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\SceneNodes\SettingUiNodes.h">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\SceneNodes\StringRenderNodes.h">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\SceneNodes\UiGroupNodes.h">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\SceneNodes\UpdateControlNodes.h">
+      <Filter>Scr\Common\Node\SceneNodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\sys_NodeGraphExecutor.h">
+      <Filter>Scr\Common\Node</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Node\sys_SceneNodeGraph.h">
+      <Filter>Scr\Common\Node</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Physics\cmp_Collider.h">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Physics\cmp_Collider2D.h">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Physics\cmp_CollisionNode.h">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Physics\cmp_CollisionNode2D.h">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Physics\cmp_ContactColorChange.h">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Physics\cmp_ModelBatchCollider.h">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Physics\sys_Collider2D.h">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Physics\sys_CollisionNode.h">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Physics\sys_CollisionNode2D.h">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Physics\sys_ContactColorChange.h">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Physics\sys_ModelBatchCollider.h">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Physics\sys_PhysicsCollider.h">
+      <Filter>Scr\Common\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\cmp_DeformableModelBatchRenderer.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\cmp_DeformableModelRenderer.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\cmp_ModelAura.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\cmp_ModelBatchPlacement.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\cmp_ModelBatchRenderer.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\cmp_ModelDissolve.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\cmp_ModelRenderer.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\cmp_PlainFogController.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\cmp_PointFogController.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\cmp_Polygon3DRenderer.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\cmp_SphereMorphEffect.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\cmp_SpriteRenderer.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\cmp_StringRender.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\Terrain\cmp_TerrainRenderer.h">
+      <Filter>Scr\Common\Render\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\Light\cmp_Light.h">
+      <Filter>Scr\Common\Render\Light</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\Light\LightRenderProviderRegistry.h">
+      <Filter>Scr\Common\Render\Light</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\Light\sys_Light.h">
+      <Filter>Scr\Common\Render\Light</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\sys_ModelAnimator.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\sys_ModelAura.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\sys_ModelBatchRenderer.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\sys_PlainFogController.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\sys_PointFogController.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\sys_RenderSprite2D.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\sys_RenderString2D.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\sys_RenderTransform.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Render\sys_SphereMorphEffect.h">
+      <Filter>Scr\Common\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Shader\CurvedUiSurface\CurvedUiSurface.h">
+      <Filter>Scr\Common\Shader\CurvedUiSurface</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Shader\FullscreenShader2D\HotReloadFullscreenShader2D.h">
+      <Filter>Scr\Common\Shader\FullscreenShader2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Shader\ModelCapture\ModelCaptureRenderer.h">
+      <Filter>Scr\Common\Shader\ModelCapture</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Puppet2D\Puppet2D.h">
+      <Filter>Scr\Common\Puppet2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Puppet2D\cmp_Puppet2D.h">
+      <Filter>Scr\Common\Puppet2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Puppet2D\RivePuppet.h">
+      <Filter>Scr\Common\Puppet2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Puppet2D\sys_Puppet2D.h">
+      <Filter>Scr\Common\Puppet2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Puppet2D\Puppet2DRenderer.h">
+      <Filter>Scr\Common\Puppet2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Live2D\Live2DRuntime.h">
+      <Filter>Scr\Common\Live2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Live2D\Live2DModel.h">
+      <Filter>Scr\Common\Live2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Live2D\Live2DRenderer.h">
+      <Filter>Scr\Common\Live2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\cmp_CurvedUi2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\cmp_HoverScale2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\cmp_ScrollView2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\cmp_SettingCheckBox2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\cmp_SettingList2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\cmp_SettingSlider2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\cmp_SettingWidget2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\cmp_UiGroupMember.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\cmp_UiTween2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\sys_HoverScale2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\sys_ScrollView2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\sys_SettingCheckBox2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\sys_SettingList2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\sys_SettingSlider2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\sys_SettingWidget2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\sys_UiGroup.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\sys_UiTween2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\UiInputCapture2D.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Common\Ui\ImGuiScopedTab.h">
+      <Filter>Scr\Common\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Editor\ImGuiScopedTab.h">
+      <Filter>Scr\Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\ChainUnlockZoneLogic.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\KeyChainShared.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\TimePhasePlatformFacing.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\cmp_ChainLock.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\cmp_ChainUnlockZone.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\cmp_Checkpoint.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\cmp_DeviceLink.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\cmp_KeyItem.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\cmp_MovingWall.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\cmp_OffsetMover.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\cmp_SolarCell.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\cmp_TimePhasePlatform.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\cmp_TreeGrowth.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\MoverOffsetUtility.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\MoverRiderUtility.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\sys_DeviceLink.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\sys_KeyChain.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\sys_MovingWall.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\sys_OffsetMover.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\sys_SolarCell.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\sys_TimePhasePlatform.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\sys_TreeGrowth.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\LightZone\cmp_GameLightEmitter.h">
+      <Filter>Scr\Game\LightZone</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\LightZone\cmp_ShadowZone.h">
+      <Filter>Scr\Game\LightZone</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\LightZone\LightingZoneAccessMode.h">
+      <Filter>Scr\Game\LightZone</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\LightZone\ShadowJudgeUtility.h">
+      <Filter>Scr\Game\LightZone</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Atmosphere\cmp_DecorLight.h">
+      <Filter>Scr\Game\Atmosphere</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Atmosphere\cmp_PlayerLightRig.h">
+      <Filter>Scr\Game\Atmosphere</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Atmosphere\sys_AtmosphereLightProvider.h">
+      <Filter>Scr\Game\Atmosphere</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\LightZone\sys_GameLightRenderProvider.h">
+      <Filter>Scr\Game\LightZone</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\LightZone\sys_ShadowSurvey.h">
+      <Filter>Scr\Game\LightZone</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\cmp_Player.h">
+      <Filter>Scr\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\PlayerCameraFollow.h">
+      <Filter>Scr\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\cmp_PlayerCamera.h">
+      <Filter>Scr\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\Editor\PlayerNodeFunctions.h">
+      <Filter>Scr\Game\Player\Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\Lighting\PlayerLightingZone.h">
+      <Filter>Scr\Game\Player\Lighting</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\Movement\PlayerCharacterController.h">
+      <Filter>Scr\Game\Player\Movement</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\Movement\PlayerFloatMotion.h">
+      <Filter>Scr\Game\Player\Movement</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\PlayerActionState.h">
+      <Filter>Scr\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\PlayerCommon.h">
+      <Filter>Scr\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\PlayerPresentationRuntime.h">
+      <Filter>Scr\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\PlayerSignals.h">
+      <Filter>Scr\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\sys_MovementFeel.h">
+      <Filter>Scr\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\sys_Player.h">
+      <Filter>Scr\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\sys_PlayerCamera.h">
+      <Filter>Scr\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\Face\PlayerFaceAtlas.h">
+      <Filter>Scr\Game\Player\Face</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\Face\cmp_PlayerFace.h">
+      <Filter>Scr\Game\Player\Face</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\Face\sys_PlayerEmote.h">
+      <Filter>Scr\Game\Player\Face</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\Face\sys_PlayerFace.h">
+      <Filter>Scr\Game\Player\Face</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Player\sys_PlayerDissolve.h">
+      <Filter>Scr\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Presentation\GameFeelRuntime.h">
+      <Filter>Scr\Game\Presentation</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Presentation\GameSe.h">
+      <Filter>Scr\Game\Presentation</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Presentation\PresentationRuntime.h">
+      <Filter>Scr\Game\Presentation</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Presentation\sys_GameFeel.h">
+      <Filter>Scr\Game\Presentation</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Presentation\sys_MoverMotiveFx.h">
+      <Filter>Scr\Game\Presentation</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Gimmick\MoverMotiveVisual.h">
+      <Filter>Scr\Game\Gimmick</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Presentation\sys_GimmickFx.h">
+      <Filter>Scr\Game\Presentation</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Scene\Direction\scn_Direction.h">
+      <Filter>Scr\Game\Scene\Direction</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Scene\Game\scn_Game.h">
+      <Filter>Scr\Game\Scene\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Scene\Setting\scn_Setting.h">
+      <Filter>Scr\Game\Scene\Setting</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Scene\StageSelect\scn_StageSelect.h">
+      <Filter>Scr\Game\Scene\StageSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Scene\Title\scn_Title.h">
+      <Filter>Scr\Game\Scene\Title</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Shader\GameFeelOverlayShader\GameFeelOverlayShader.h">
+      <Filter>Scr\Game\Shader\GameFeelOverlayShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Shader\PersonaBackdropShader\PersonaBackdropShader.h">
+      <Filter>Scr\Game\Shader\PersonaBackdropShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Shader\PersonaCutInShader\PersonaCutInShader.h">
+      <Filter>Scr\Game\Shader\PersonaCutInShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Shader\PersonaGhostFxShader\PersonaGhostFxShader.h">
+      <Filter>Scr\Game\Shader\PersonaGhostFxShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Shader\StageCrystalShader\StageCrystalShader.h">
+      <Filter>Scr\Game\Shader\StageCrystalShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Shader\SunBurnOverlayShader\SunBurnOverlayShader.h">
+      <Filter>Scr\Game\Shader\SunBurnOverlayShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Shader\TimeWarpOverlayShader\TimeWarpOverlayShader.h">
+      <Filter>Scr\Game\Shader\TimeWarpOverlayShader</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\cmp_Goal.h">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\cmp_StageViewCamera.h">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationBanner.h">
+      <Filter>Scr\Game\Stage\GoalCelebration</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationCamera.h">
+      <Filter>Scr\Game\Stage\GoalCelebration</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationCoffin.h">
+      <Filter>Scr\Game\Stage\GoalCelebration</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationCommon.h">
+      <Filter>Scr\Game\Stage\GoalCelebration</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationFx3D.h">
+      <Filter>Scr\Game\Stage\GoalCelebration</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\GoalCelebrationFx.h">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\StageNodes\StageClearNodes.h">
+      <Filter>Scr\Game\Stage\StageNodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\StageProgressContext.h">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\sys_Goal.h">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\sys_GoalCelebration.h">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\sys_GoalShine.h">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\sys_SpaceDrift.h">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\sys_StageViewCamera.h">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\StageSelect\Carousel\StageSelectCommon.h">
+      <Filter>Scr\Game\StageSelect\Carousel</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\StageSelect\Carousel\StageSelectLayout.h">
+      <Filter>Scr\Game\StageSelect\Carousel</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\StageSelect\Carousel\StageSelectLockDraw.h">
+      <Filter>Scr\Game\StageSelect\Carousel</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\StageSelect\Carousel\StageSelectLockState.h">
+      <Filter>Scr\Game\StageSelect\Carousel</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\StageSelect\Carousel\StageSelectProgress.h">
+      <Filter>Scr\Game\StageSelect\Carousel</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\StageSelect\cmp_StageSelectCarousel.h">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\StageSelect\cmp_StageSelectDomeTransition.h">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\StageSelect\StageSelectSignals.h">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\StageSelect\sys_StageSelectCarousel.h">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\StageSelect\sys_StageSelectCrystalFx.h">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\StageSelect\sys_StageSelectDomeTransition.h">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\StageSelect\sys_StageSelectLockFx.h">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\StageSelect\sys_StageSelectSpace.h">
+      <Filter>Scr\Game\StageSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\TimeControl\cmp_TimeController.h">
+      <Filter>Scr\Game\TimeControl</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\TimeControl\cmp_TimeRewindable.h">
+      <Filter>Scr\Game\TimeControl</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\TimeControl\Detail\TimeControlCommon.h">
+      <Filter>Scr\Game\TimeControl\Detail</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\TimeControl\Detail\TimeControlDial.h">
+      <Filter>Scr\Game\TimeControl\Detail</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\TimeControl\Detail\TimeControlNightDanger.h">
+      <Filter>Scr\Game\TimeControl\Detail</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\TimeControl\Detail\TimeControlNodeFunctions.h">
+      <Filter>Scr\Game\TimeControl\Detail</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\TimeControl\sys_TimeControl.h">
+      <Filter>Scr\Game\TimeControl</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Title\sys_TitleDiorama.h">
+      <Filter>Scr\Game\Title</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\cmp_PersonaBackdrop.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\PersonaGhostBrain.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\cmp_SettingsMenu.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\cmp_SunBurnUI.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\cmp_TitleMenu.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\GameHudTimeUi.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\GameMenuShared.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\PadGlyphs.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\sys_AssetWarmup.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\sys_GameHud.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\sys_PauseMenu.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\sys_PersonaBackdrop.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\sys_SettingsMenu.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\sys_StageIntro.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\sys_StageSelectHud.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\sys_SunBurnUI.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\sys_TitleMenu.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\sys_TutorialHud.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\sys_TutorialNavigator.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Ui\TutorialNavigatorCue.h">
+      <Filter>Scr\Game\Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\HotReloadSamplePlugin\framework.h">
+      <Filter>Scr\HotReloadSamplePlugin</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\HotReloadSamplePlugin\Pch.h">
+      <Filter>Scr\HotReloadSamplePlugin</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Presentation\MoverMotiveFxShared.h">
+      <Filter>Scr\Game\Presentation</Filter>
+    </ClInclude>
+    <ClInclude Include="Scr\Game\Stage\sys_StagePreviewCapture.h">
+      <Filter>Scr\Game\Stage</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Scr\Generated\GeneratedCppIncludes.inl">
+      <Filter>Scr\Generated</Filter>
+    </None>
+    <None Include="Scr\Generated\GeneratedDeclarations.inl">
+      <Filter>Scr\Generated</Filter>
+    </None>
+    <None Include="Scr\Generated\GeneratedRegisterCalls.inl">
+      <Filter>Scr\Generated</Filter>
+    </None>
+    <None Include="Scr\Generated\HotReloadExtraCppList.txt">
+      <Filter>Scr\Generated</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Scr\Common\Shader\CurvedUiSurface\CurvedUiWarp_PS.hlsl">
+      <Filter>Scr\Common\Shader\CurvedUiSurface</Filter>
+    </None>
+    <None Include="Scr\Common\Shader\FullscreenShader2D\FullscreenTriangle_VS.hlsl">
+      <Filter>Scr\Common\Shader\FullscreenShader2D</Filter>
+    </None>
+    <None Include="Scr\Common\Shader\ModelCapture\ModelCapture.hlsl">
+      <Filter>Scr\Common\Shader\ModelCapture</Filter>
+    </None>
+    <None Include="Scr\Common\Puppet2D\Puppet2DFrame_PS.hlsl">
+      <Filter>Scr\Common\Puppet2D</Filter>
+    </None>
+    <None Include="Scr\Common\Puppet2D\Puppet2D.hlsl">
+      <Filter>Scr\Common\Puppet2D</Filter>
+    </None>
+    <None Include="Scr\Common\Live2D\Live2D.hlsl">
+      <Filter>Scr\Common\Live2D</Filter>
+    </None>
+    <None Include="Scr\Common\Shader\FullscreenShader2D\SpriteCompatible_PS.hlsl">
+      <Filter>Scr\Common\Shader\FullscreenShader2D</Filter>
+    </None>
+    <None Include="Scr\Common\Shader\FullscreenShader2D\SpriteCompatible_VS.hlsl">
+      <Filter>Scr\Common\Shader\FullscreenShader2D</Filter>
+    </None>
+    <None Include="Scr\Game\Shader\GameFeelOverlayShader\GameFeelOverlay_PS.hlsl">
+      <Filter>Scr\Game\Shader\GameFeelOverlayShader</Filter>
+    </None>
+    <None Include="Scr\Game\Shader\PersonaBackdropShader\PersonaBackdrop_PS.hlsl">
+      <Filter>Scr\Game\Shader\PersonaBackdropShader</Filter>
+    </None>
+    <None Include="Scr\Game\Shader\PersonaCutInShader\PersonaCutIn_PS.hlsl">
+      <Filter>Scr\Game\Shader\PersonaCutInShader</Filter>
+    </None>
+    <None Include="Scr\Game\Shader\TutorialNavigator\TutorialNavigator_PS.hlsl">
+      <Filter>Scr\Game\Shader\TutorialNavigator</Filter>
+    </None>
+    <None Include="Scr\Game\Shader\PersonaGhostFxShader\PersonaGhostFx_PS.hlsl">
+      <Filter>Scr\Game\Shader\PersonaGhostFxShader</Filter>
+    </None>
+    <None Include="Scr\Game\Shader\StageCrystalShader\StageCrystal_PS.hlsl">
+      <Filter>Scr\Game\Shader\StageCrystalShader</Filter>
+    </None>
+    <None Include="Scr\Game\Shader\SunBurnOverlayShader\SunBurnOverlay_PS.hlsl">
+      <Filter>Scr\Game\Shader\SunBurnOverlayShader</Filter>
+    </None>
+    <None Include="Scr\Game\Shader\TimeWarpOverlayShader\TimeWarpOverlay_PS.hlsl">
+      <Filter>Scr\Game\Shader\TimeWarpOverlayShader</Filter>
+    </None>
+    <None Include="Scr\Game\Shader\TreeGrowthClockShader\TreeGrowthClock_PS.hlsl">
+      <Filter>Scr\Game\Shader\TreeGrowthClockShader</Filter>
+    </None>
+  </ItemGroup>
+</Project>

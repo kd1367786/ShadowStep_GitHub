@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 89652,
+        "cacheWriteStamp": 134417667966067104,
+        "path": "AssetCache/TextureCache/e92d9b828ae1ec098180b9ae66e3606f_srgb.dds",
+        "sourceBytes": 9698,
+        "sourceWriteStamp": 134398800002701435,
+        "validationDependencies": [],
+        "validationToken": "917b69a4e7025879",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "e92d9b828ae1ec098180b9ae66e3606f",
+    "source": "Asset/Texture/UI/Pad/pad_lt.png",
+    "sourceBytes": 9698,
+    "sourceExists": true,
+    "sourceWriteStamp": 134398800002701435,
+    "type": "texture",
+    "version": 1
+  }
+}

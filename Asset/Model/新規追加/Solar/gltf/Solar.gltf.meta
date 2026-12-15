@@ -1,0 +1,121 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 9492,
+        "cacheWriteStamp": 134417676208784280,
+        "path": "AssetCache/AnimationImportCache/34a971ac9f29943b873716b0b1f131cb.animcache",
+        "sourceBytes": 11174,
+        "sourceWriteStamp": 134333029183831624,
+        "validationDependencies": [
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/新規追加/Solar/gltf/altar1.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 56276,
+            "exists": true,
+            "path": "Asset/Model/新規追加/Solar/gltf/Solar.bin",
+            "writeStamp": 134333029183811702
+          }
+        ],
+        "validationToken": "65c6097148aa5cae",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 138738,
+        "cacheWriteStamp": 134417676208904713,
+        "path": "AssetCache/ModelCpuCache/34a971ac9f29943b873716b0b1f131cb.modelcpu",
+        "sourceBytes": 11174,
+        "sourceWriteStamp": 134333029183831624,
+        "validationDependencies": [
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/新規追加/Solar/gltf/altar1.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 56276,
+            "exists": true,
+            "path": "Asset/Model/新規追加/Solar/gltf/Solar.bin",
+            "writeStamp": 134333029183811702
+          }
+        ],
+        "validationToken": "65c6097148aa5cae",
+        "version": 4
+      },
+      "static-collider-skinned": {
+        "cacheBytes": 57616,
+        "cacheWriteStamp": 134416869649279066,
+        "path": "AssetCache/StaticColliderCache/784fe8d64c201244.tricache",
+        "sourceBytes": 11174,
+        "sourceWriteStamp": 134333029183831624,
+        "validationDependencies": [
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/新規追加/Solar/gltf/altar1.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 56276,
+            "exists": true,
+            "path": "Asset/Model/新規追加/Solar/gltf/Solar.bin",
+            "writeStamp": 134333029183811702
+          }
+        ],
+        "validationToken": "72e4959c2e10a547",
+        "version": 1
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 0,
+        "exists": false,
+        "path": "Asset/Model/新規追加/Solar/gltf/altar1.bin",
+        "writeStamp": 0
+      },
+      {
+        "bytes": 56276,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Solar/gltf/Solar.bin",
+        "writeStamp": 134333029183811702
+      },
+      {
+        "bytes": 429909,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Solar/gltf/Altar1_mat_baseColor_1001.png",
+        "writeStamp": 134332333992487755
+      },
+      {
+        "bytes": 1095480,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Solar/gltf/Altar1_mat_normal_1001.png",
+        "writeStamp": 134332333992631524
+      },
+      {
+        "bytes": 728655,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Solar/gltf/Altar1_mat_occlusionRoughnessMetallic_1001.png",
+        "writeStamp": 134332333992708365
+      },
+      {
+        "bytes": 181043,
+        "exists": true,
+        "path": "Asset/Model/新規追加/Solar/gltf/Altar1_mat_emissive_1001.png",
+        "writeStamp": 134332333992545235
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "34a971ac9f29943b873716b0b1f131cb",
+    "source": "Asset/Model/新規追加/Solar/gltf/Solar.gltf",
+    "sourceBytes": 11174,
+    "sourceExists": true,
+    "sourceWriteStamp": 134333029183831624,
+    "type": "model",
+    "version": 1
+  }
+}

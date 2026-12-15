@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667979343592,
+        "path": "AssetCache/TextureCache/6fa41c0088129c6cabb88a7e51b73d1b_srgb.dds",
+        "sourceBytes": 5283,
+        "sourceWriteStamp": 134395245924188976,
+        "validationDependencies": [],
+        "validationToken": "115cff0356df0b02",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "6fa41c0088129c6cabb88a7e51b73d1b",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/Sprout.png",
+    "sourceBytes": 5283,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245924188976,
+    "type": "texture",
+    "version": 1
+  }
+}

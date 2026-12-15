@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 51844,
+        "cacheWriteStamp": 134399242974154551,
+        "path": "AssetCache/TextureCache/93ab72a348db3603a4538d77aa0d6363_srgb.dds",
+        "sourceBytes": 2045,
+        "sourceWriteStamp": 134399238429459805,
+        "validationDependencies": [],
+        "validationToken": "7bf88d0fcee4f110",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "93ab72a348db3603a4538d77aa0d6363",
+    "source": "Asset/Puppet2D/Navigator/mouth_open.png",
+    "sourceBytes": 2045,
+    "sourceExists": true,
+    "sourceWriteStamp": 134399238429459805,
+    "type": "texture",
+    "version": 1
+  }
+}

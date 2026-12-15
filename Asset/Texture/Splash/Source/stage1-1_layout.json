@@ -1,0 +1,420 @@
+[
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinPillar_01/遺跡_7.gltf",
+"parent": false,
+"pos": [
+0.0,
+0.0,
+-1.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+5.0,
+6.0,
+5.0
+]
+},
+{
+"path": "Asset/Model/新規追加/Stage/2/Stage候補.gltf",
+"parent": false,
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+0.8,
+0.8,
+0.8
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_01/遺跡_8.gltf",
+"parent": false,
+"pos": [
+-3.0,
+0.0,
+4.0
+],
+"rot": [
+0.0,
+1.3089969389957472,
+0.0
+],
+"scale": [
+0.8,
+0.2,
+0.4
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_01/遺跡_8.gltf",
+"parent": false,
+"pos": [
+2.9999979,
+0.0,
+12.0000057
+],
+"rot": [
+0.0,
+-1.3089969389957472,
+0.0
+],
+"scale": [
+0.8,
+0.2,
+0.4
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_01/遺跡_8.gltf",
+"parent": false,
+"pos": [
+4.9999933,
+0.0,
+3.0000057
+],
+"rot": [
+0.0,
+-3.4033920413889427,
+0.0
+],
+"scale": [
+0.4,
+0.2,
+0.4
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_01/遺跡_8.gltf",
+"parent": false,
+"pos": [
+15.0,
+0.0,
+6.0
+],
+"rot": [
+0.0,
+-6.282587528,
+0.0
+],
+"scale": [
+0.72,
+0.2,
+0.4
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_01/遺跡_8.gltf",
+"parent": false,
+"pos": [
+11.0,
+0.0,
+0.0
+],
+"rot": [
+0.0,
+-6.806784082777885,
+0.0
+],
+"scale": [
+0.72,
+0.2,
+0.4
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_01/遺跡_8.gltf",
+"parent": false,
+"pos": [
+5.0,
+0.0,
+-5.0
+],
+"rot": [
+0.0,
+-9.16297857297023,
+0.0
+],
+"scale": [
+0.72,
+0.2,
+0.4
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_01/遺跡_8.gltf",
+"parent": false,
+"pos": [
+-9.5,
+0.0,
+5.5
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+0.45,
+0.7,
+1.0
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_02/遺跡_9.gltf",
+"parent": false,
+"pos": [
+-12.4000006,
+0.0,
+5.5999999
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+0.75,
+1.0
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_01/遺跡_8.gltf",
+"parent": false,
+"pos": [
+10.0,
+0.0,
+5.5
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+0.45,
+0.7,
+1.0
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinWallSegment_02/遺跡_9.gltf",
+"parent": false,
+"pos": [
+12.9000006,
+0.0,
+5.5999999
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+0.75,
+1.0
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/PillarSegment_01/遺跡_3.gltf",
+"parent": false,
+"pos": [
+-1.9895952,
+0.45,
+13.206686
+],
+"rot": [
+1.5707963267948966,
+4.014145851,
+0.0
+],
+"scale": [
+0.8,
+0.5,
+0.8
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RomanRail_01/遺跡_4.gltf",
+"parent": false,
+"pos": [
+-13.7120876,
+0.0,
+-3.3214047
+],
+"rot": [
+0.0,
+3.518409239095369,
+0.0
+],
+"scale": [
+0.8,
+1.0,
+0.45
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinPillar_01/遺跡_7.gltf",
+"parent": false,
+"pos": [
+10.687665,
+0.0,
+-14.2784843
+],
+"rot": [
+0.0,
+1.308407784,
+0.0
+],
+"scale": [
+0.8,
+0.28,
+0.8
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/PillarSegment_01/遺跡_3.gltf",
+"parent": false,
+"pos": [
+11.4001331,
+0.45,
+-14.3159361
+],
+"rot": [
+1.5707963267948966,
+3.293808699,
+0.0
+],
+"scale": [
+0.8,
+0.5,
+0.8
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RomanRail_01/遺跡_4.gltf",
+"parent": false,
+"pos": [
+-7.5806012,
+0.0,
+-5.6819367
+],
+"rot": [
+0.0,
+3.367182016,
+0.0
+],
+"scale": [
+0.8,
+1.0,
+0.45
+]
+},
+{
+"path": "Asset/Model/新規追加/植物/木/木.gltf",
+"parent": false,
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+]
+},
+{
+"path": "Asset/Model/新規追加/植物/枯れ木/Old_Wood.gltf",
+"parent": false,
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+]
+},
+{
+"path": "Asset/Model/新規追加/植物/苗/苗.gltf",
+"parent": false,
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave2.gltf",
+"parent": false,
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+]
+},
+{
+"path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave3.gltf",
+"parent": false,
+"pos": [
+0.0,
+0.0,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+]
+}
+]

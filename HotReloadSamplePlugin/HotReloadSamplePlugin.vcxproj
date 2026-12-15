@@ -1,0 +1,722 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{a0f35678-8528-4c2f-9f18-84af3e8fdbd1}</ProjectGuid>
+    <RootNamespace>HotReloadSamplePlugin</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(SolutionDir)' == '' or '$(SolutionDir)' == '*Undefined*'">
+    <SolutionDir>$(ProjectDir)..\</SolutionDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(SolutionDir)x64\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)obj\$(Platform)\$(Configuration)\</IntDir>
+    <TargetName>HotReloadSamplePlugin</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(SolutionDir)x64\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)obj\$(Platform)\$(Configuration)\</IntDir>
+    <TargetName>HotReloadSamplePlugin</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>IMGUI_API=__declspec(dllimport);IMGUI_IMPL_API=__declspec(dllimport);WIN32;_DEBUG;HOTRELOADSAMPLEPLUGIN_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>Pch.h</PrecompiledHeaderFile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>IMGUI_API=__declspec(dllimport);IMGUI_IMPL_API=__declspec(dllimport);WIN32;NDEBUG;HOTRELOADSAMPLEPLUGIN_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>Pch.h</PrecompiledHeaderFile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>IMGUI_API=__declspec(dllimport);IMGUI_IMPL_API=__declspec(dllimport);_DEBUG;HOTRELOADSAMPLEPLUGIN_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>Pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)Scr;$(ProjectDir)Scr\HotReloadSamplePlugin;$(SolutionDir)EngineCore;$(SolutionDir);$(SolutionDir)EngineCore\Scr;$(SolutionDir)..\MyLibrary\FSR\include;$(SolutionDir)..\MyLibrary\Streamline\include;$(SolutionDir)..\MyLibrary\magic_enum;$(SolutionDir)..\MyLibrary\Effekseer\Inc;$(SolutionDir)..\MyLibrary\imgui;$(SolutionDir)..\MyLibrary\tinygltf;$(SolutionDir)..\MyLibrary\DirectXTex\DirectXTex;$(SolutionDir)..\MyLibrary\DirectXTK12\Inc;$(SolutionDir)..\MyLibrary\Bullet\bullet\src;$(SolutionDir)..\MyLibrary\CubismSdkForNative\Framework\src;$(SolutionDir)..\MyLibrary\CubismSdkForNative\Core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <LinkIncremental Condition="'$(HotReloadDisableIncrementalLink)'!=''">false</LinkIncremental>
+      <ProgramDatabaseFile Condition="'$(HotReloadPdbPath)'!=''">$(HotReloadPdbPath)</ProgramDatabaseFile>
+      <AdditionalLibraryDirectories>$(SolutionDir)x64\$(Configuration);$(SolutionDir)..\MyLibrary\Rive\lib;$(SolutionDir)..\MyLibrary\FSR\lib\$(Configuration);$(SolutionDir)..\MyLibrary\Streamline\lib\$(Platform);$(SolutionDir)..\MyLibrary\Effekseer\Lib\$(Platform)\$(Configuration);$(SolutionDir)..\MyLibrary\DirectXTex\Lib\$(Platform)\$(Configuration);$(SolutionDir)..\MyLibrary\DirectXTK12\Lib\$(Platform)\$(Configuration);$(SolutionDir)..\MyLibrary\Bullet\Bullet3Common\$(Configuration);$(SolutionDir)..\MyLibrary\Bullet\BulletCollision\$(Configuration);$(SolutionDir)..\MyLibrary\Bullet\BulletDynamics\$(Configuration);$(SolutionDir)..\MyLibrary\Bullet\BulletInverseDynamics\$(Configuration);$(SolutionDir)..\MyLibrary\Bullet\BulletSoftBody\$(Configuration);$(SolutionDir)..\MyLibrary\Bullet\LinearMath\$(Configuration);$(SolutionDir)..\MyLibrary\CubismSdkForNative\Lib\$(Platform)\$(Configuration);$(SolutionDir)..\MyLibrary\CubismSdkForNative\Core\lib\windows\x86_64\143;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>EngineCore.lib;d3d12.lib;dxgi.lib;d3dcompiler.lib;CubismFramework.lib;Live2DCubismCore_MDd.lib;rive.lib;rive_pls_renderer.lib;rive_decoders.lib;rive_harfbuzz.lib;rive_sheenbidi.lib;rive_yoga.lib;luau_vm.lib;libpng.lib;zlib.lib;libjpeg.lib;libwebp.lib;dxguid.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>IMGUI_API=__declspec(dllimport);IMGUI_IMPL_API=__declspec(dllimport);_DEBUG;DEBUG;HOTRELOADSAMPLEPLUGIN_RELEASE_EDITOR=1;PROJECT1_RELEASE_DIRECT_DEBUG_LIKE=1;HOTRELOADSAMPLEPLUGIN_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>Pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)Scr;$(ProjectDir)Scr\HotReloadSamplePlugin;$(SolutionDir)EngineCore;$(SolutionDir);$(SolutionDir)EngineCore\Scr;$(SolutionDir)..\MyLibrary\FSR\include;$(SolutionDir)..\MyLibrary\Streamline\include;$(SolutionDir)..\MyLibrary\magic_enum;$(SolutionDir)..\MyLibrary\Effekseer\Inc;$(SolutionDir)..\MyLibrary\imgui;$(SolutionDir)..\MyLibrary\tinygltf;$(SolutionDir)..\MyLibrary\DirectXTex\DirectXTex;$(SolutionDir)..\MyLibrary\DirectXTK12\Inc;$(SolutionDir)..\MyLibrary\Bullet\bullet\src;$(SolutionDir)..\MyLibrary\CubismSdkForNative\Framework\src;$(SolutionDir)..\MyLibrary\CubismSdkForNative\Core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <OmitFramePointers>false</OmitFramePointers>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <Optimization>MaxSpeed</Optimization>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <SupportJustMyCode>false</SupportJustMyCode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <LinkIncremental Condition="'$(HotReloadDisableIncrementalLink)'!=''">false</LinkIncremental>
+      <ProgramDatabaseFile Condition="'$(HotReloadPdbPath)'!=''">$(HotReloadPdbPath)</ProgramDatabaseFile>
+      <AdditionalLibraryDirectories>$(SolutionDir)x64\$(Configuration);$(SolutionDir)..\MyLibrary\Rive\lib;$(SolutionDir)..\MyLibrary\FSR\lib\Debug;$(SolutionDir)..\MyLibrary\Streamline\lib\$(Platform);$(SolutionDir)..\MyLibrary\Effekseer\Lib\$(Platform)\Debug;$(SolutionDir)..\MyLibrary\DirectXTex\Lib\$(Platform)\Debug;$(SolutionDir)..\MyLibrary\DirectXTK12\Lib\$(Platform)\Debug;$(SolutionDir)..\MyLibrary\Bullet\Bullet3Common\Debug;$(SolutionDir)..\MyLibrary\Bullet\BulletCollision\Debug;$(SolutionDir)..\MyLibrary\Bullet\BulletDynamics\Debug;$(SolutionDir)..\MyLibrary\Bullet\BulletInverseDynamics\Debug;$(SolutionDir)..\MyLibrary\Bullet\BulletSoftBody\Debug;$(SolutionDir)..\MyLibrary\Bullet\LinearMath\Debug;$(SolutionDir)..\MyLibrary\CubismSdkForNative\Lib\$(Platform)\$(Configuration);$(SolutionDir)..\MyLibrary\CubismSdkForNative\Core\lib\windows\x86_64\143;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>EngineCore.lib;d3d12.lib;dxgi.lib;d3dcompiler.lib;CubismFramework.lib;Live2DCubismCore_MDd.lib;rive.lib;rive_pls_renderer.lib;rive_decoders.lib;rive_harfbuzz.lib;rive_sheenbidi.lib;rive_yoga.lib;luau_vm.lib;libpng.lib;zlib.lib;libjpeg.lib;libwebp.lib;dxguid.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="Scr\Common\Render\SharedPom\SharedPomEditor.h" />
+    <ClInclude Include="Scr\Common\Render\Terrain\TerrainSurface.h" />
+    <ClInclude Include="Scr\Common\Render\Terrain\TerrainSerializer.h" />
+    <ClInclude Include="Scr\Common\Render\Terrain\TerrainInspector.h" />
+    <ClInclude Include="Scr\Common\Render\Terrain\TerrainCommon.h" />
+    <ClInclude Include="Scr\Common\Audio\cmp_SoundEmitter.h" />
+    <ClInclude Include="Scr\Common\Audio\sys_SoundEmitter.h" />
+    <ClInclude Include="Scr\Common\Camera\CameraCollisionUtility.h" />
+    <ClInclude Include="Scr\Common\Camera\FpsCamera\cmp_FpsCamera.h" />
+    <ClInclude Include="Scr\Common\Camera\FpsCamera\sys_FpsCamera.h" />
+    <ClInclude Include="Scr\Common\Camera\TpsCamera\cmp_TpsCamera.h" />
+    <ClInclude Include="Scr\Common\Camera\TpsCamera\sys_TpsCamera.h" />
+    <ClInclude Include="Scr\Common\Camera\cmp_Camera.h" />
+    <ClInclude Include="Scr\Common\Camera\sys_Camera.h" />
+    <ClInclude Include="Scr\Common\Integration\HookList.h" />
+    <ClInclude Include="Scr\Common\Camera\CameraExtension.h" />
+    <ClInclude Include="Scr\Common\Render\AnimationPlaybackHooks.h" />
+    <ClInclude Include="Scr\Common\Render\Light\LightVisibilityHooks.h" />
+    <ClInclude Include="Scr\Common\Audio\SoundCueHooks.h" />
+    <ClInclude Include="Scr\Common\Effect\EffectParameterHooks.h" />
+    <ClInclude Include="Scr\Common\Data\CsvDatabaseHooks.h" />
+    <ClInclude Include="Scr\Common\Node\NodeGraphExtensionHooks.h" />
+    <ClInclude Include="Scr\Game\Shared\GameUpdateLimits.h" />
+    <ClInclude Include="Scr\Game\Shared\GameSharedState.h" />
+    <ClInclude Include="Scr\Game\Integration\GameCommonIntegration.h" />
+    <ClInclude Include="Scr\Common\Direction\cmp_IrisDirection.h" />
+    <ClInclude Include="Scr\Common\Direction\sys_IrisDirection.h" />
+    <ClInclude Include="Scr\Common\Particle\WorldParticleSystem.h" />
+    <ClInclude Include="Scr\Common\Particle\ParticleNodeFunctions.h" />
+    <ClInclude Include="Scr\Game\Stage\cmp_GpuMoteField.h" />
+    <ClInclude Include="Scr\Game\Stage\cmp_GrassField.h" />
+    <ClInclude Include="Scr\Common\Particle\ScreenParticleSystem.h" />
+    <ClInclude Include="Scr\Common\Particle\ParticleEmitterCommon.h" />
+    <ClInclude Include="Scr\Common\Particle\cmp_CpuParticleEmitter.h" />
+    <ClInclude Include="Scr\Common\Particle\cmp_GpuParticleEmitter.h" />
+    <ClInclude Include="Scr\Common\Effect\cmp_EffectEmitter.h" />
+    <ClInclude Include="Scr\Common\Effect\sys_EffectEmitter.h" />
+    <ClInclude Include="Scr\Common\GameObject\obj_Camera.h" />
+    <ClInclude Include="Scr\Common\Input\cmp_MouseCursor.h" />
+    <ClInclude Include="Scr\Common\Input\sys_MouseCursor.h" />
+    <ClInclude Include="Scr\Common\Move\cmp_FaceCamera.h" />
+    <ClInclude Include="Scr\Common\Move\cmp_ModelNodeFollower.h" />
+    <ClInclude Include="Scr\Common\Move\sys_ModelNodeFollower.h" />
+    <ClInclude Include="Scr\Common\Node\SceneNodes\CameraControlNodes.h" />
+    <ClInclude Include="Scr\Common\Node\SceneNodes\ColliderNodes.h" />
+    <ClInclude Include="Scr\Common\Node\SceneNodes\DeleteObjectNodes.h" />
+    <ClInclude Include="Scr\Common\Node\SceneNodes\ECSObjectLoadNodes.h" />
+    <ClInclude Include="Scr\Common\Node\SceneNodes\PlainFogNodes.h" />
+    <ClInclude Include="Scr\Common\Node\SceneNodes\PointFogNodes.h" />
+    <ClInclude Include="Scr\Common\Node\SceneNodes\RuntimeDisplayNodes.h" />
+    <ClInclude Include="Scr\Common\Node\SceneNodes\RuntimeFlushNodes.h" />
+    <ClInclude Include="Scr\Common\Node\SceneNodes\SceneChangeNodes.h" />
+    <ClInclude Include="Scr\Common\Node\SceneNodes\SceneNodeShared.h" />
+    <ClInclude Include="Scr\Common\Node\SceneNodes\SettingUiNodes.h" />
+    <ClInclude Include="Scr\Common\Node\SceneNodes\StringRenderNodes.h" />
+    <ClInclude Include="Scr\Common\Node\SceneNodes\UiGroupNodes.h" />
+    <ClInclude Include="Scr\Common\Node\SceneNodes\UpdateControlNodes.h" />
+    <ClInclude Include="Scr\Common\Node\cmp_NodeGraph.h" />
+    <ClInclude Include="Scr\Common\Node\sys_NodeGraphExecutor.h" />
+    <ClInclude Include="Scr\Common\Node\sys_SceneNodeGraph.h" />
+    <ClInclude Include="Scr\Common\Physics\cmp_Collider.h" />
+    <ClInclude Include="Scr\Common\Physics\cmp_Collider2D.h" />
+    <ClInclude Include="Scr\Common\Physics\cmp_CollisionNode.h" />
+    <ClInclude Include="Scr\Common\Physics\cmp_CollisionNode2D.h" />
+    <ClInclude Include="Scr\Common\Physics\cmp_ContactColorChange.h" />
+    <ClInclude Include="Scr\Common\Physics\cmp_ModelBatchCollider.h" />
+    <ClInclude Include="Scr\Common\Physics\sys_Collider2D.h" />
+    <ClInclude Include="Scr\Common\Physics\sys_CollisionNode.h" />
+    <ClInclude Include="Scr\Common\Physics\sys_CollisionNode2D.h" />
+    <ClInclude Include="Scr\Common\Physics\sys_ContactColorChange.h" />
+    <ClInclude Include="Scr\Common\Physics\sys_ModelBatchCollider.h" />
+    <ClInclude Include="Scr\Common\Physics\sys_PhysicsCollider.h" />
+    <ClInclude Include="Scr\Common\Render\Light\LightRenderProviderRegistry.h" />
+    <ClInclude Include="Scr\Common\Render\Light\cmp_Light.h" />
+    <ClInclude Include="Scr\Common\Render\Light\sys_Light.h" />
+    <ClInclude Include="Scr\Common\Render\cmp_DeformableModelBatchRenderer.h" />
+    <ClInclude Include="Scr\Common\Render\cmp_DeformableModelRenderer.h" />
+    <ClInclude Include="Scr\Common\Render\cmp_ModelAura.h" />
+    <ClInclude Include="Scr\Common\Render\cmp_ModelBatchPlacement.h" />
+    <ClInclude Include="Scr\Common\Render\cmp_ModelBatchRenderer.h" />
+    <ClInclude Include="Scr\Common\Render\cmp_ModelDissolve.h" />
+    <ClInclude Include="Scr\Common\Render\cmp_ModelRenderer.h" />
+    <ClInclude Include="Scr\Common\Render\cmp_PlainFogController.h" />
+    <ClInclude Include="Scr\Common\Render\cmp_PointFogController.h" />
+    <ClInclude Include="Scr\Common\Render\cmp_Polygon3DRenderer.h" />
+    <ClInclude Include="Scr\Common\Render\cmp_SphereMorphEffect.h" />
+    <ClInclude Include="Scr\Common\Render\cmp_SpriteRenderer.h" />
+    <ClInclude Include="Scr\Common\Render\cmp_StringRender.h" />
+    <ClInclude Include="Scr\Common\Render\Terrain\cmp_TerrainRenderer.h" />
+    <ClInclude Include="Scr\Common\Render\sys_ModelAnimator.h" />
+    <ClInclude Include="Scr\Common\Render\sys_ModelAura.h" />
+    <ClInclude Include="Scr\Common\Render\sys_ModelBatchRenderer.h" />
+    <ClInclude Include="Scr\Common\Render\sys_PlainFogController.h" />
+    <ClInclude Include="Scr\Common\Render\sys_PointFogController.h" />
+    <ClInclude Include="Scr\Common\Render\sys_RenderSprite2D.h" />
+    <ClInclude Include="Scr\Common\Render\sys_RenderString2D.h" />
+    <ClInclude Include="Scr\Common\Render\sys_RenderTransform.h" />
+    <ClInclude Include="Scr\Common\Render\sys_SphereMorphEffect.h" />
+    <ClInclude Include="Scr\Common\Shader\CurvedUiSurface\CurvedUiSurface.h" />
+    <ClInclude Include="Scr\Common\Shader\FullscreenShader2D\HotReloadFullscreenShader2D.h" />
+    <ClInclude Include="Scr\Common\Shader\ModelCapture\ModelCaptureRenderer.h" />
+    <ClInclude Include="Scr\Common\Puppet2D\Puppet2D.h" />
+    <ClInclude Include="Scr\Common\Puppet2D\Puppet2DRenderer.h" />
+    <ClInclude Include="Scr\Common\Puppet2D\cmp_Puppet2D.h" />
+    <ClInclude Include="Scr\Common\Puppet2D\sys_Puppet2D.h" />
+    <ClInclude Include="Scr\Common\Puppet2D\RivePuppet.h" />
+    <ClInclude Include="Scr\Common\Live2D\Live2DRuntime.h" />
+    <ClInclude Include="Scr\Common\Live2D\Live2DModel.h" />
+    <ClInclude Include="Scr\Common\Live2D\Live2DRenderer.h" />
+    <ClInclude Include="Scr\Common\Ui\UiInputCapture2D.h" />
+    <ClInclude Include="Scr\Common\Ui\cmp_CurvedUi2D.h" />
+    <ClInclude Include="Scr\Common\Ui\cmp_HoverScale2D.h" />
+    <ClInclude Include="Scr\Common\Ui\cmp_ScrollView2D.h" />
+    <ClInclude Include="Scr\Common\Ui\cmp_SettingCheckBox2D.h" />
+    <ClInclude Include="Scr\Common\Ui\cmp_SettingList2D.h" />
+    <ClInclude Include="Scr\Common\Ui\cmp_SettingSlider2D.h" />
+    <ClInclude Include="Scr\Common\Ui\cmp_SettingWidget2D.h" />
+    <ClInclude Include="Scr\Common\Ui\cmp_UiGroupMember.h" />
+    <ClInclude Include="Scr\Common\Ui\cmp_UiTween2D.h" />
+    <ClInclude Include="Scr\Common\Ui\sys_HoverScale2D.h" />
+    <ClInclude Include="Scr\Common\Ui\sys_ScrollView2D.h" />
+    <ClInclude Include="Scr\Common\Ui\sys_SettingCheckBox2D.h" />
+    <ClInclude Include="Scr\Common\Ui\sys_SettingList2D.h" />
+    <ClInclude Include="Scr\Common\Ui\sys_SettingSlider2D.h" />
+    <ClInclude Include="Scr\Common\Ui\sys_SettingWidget2D.h" />
+    <ClInclude Include="Scr\Common\Ui\sys_UiGroup.h" />
+    <ClInclude Include="Scr\Common\Ui\sys_UiTween2D.h" />
+    <ClInclude Include="Scr\Common\Ui\ImGuiScopedTab.h" />
+    <ClInclude Include="Scr\Editor\ImGuiScopedTab.h" />
+    <ClInclude Include="Scr\Game\Gimmick\MoverOffsetUtility.h" />
+    <ClInclude Include="Scr\Game\Gimmick\MoverRiderUtility.h" />
+    <ClInclude Include="Scr\Game\Gimmick\ChainUnlockZoneLogic.h" />
+    <ClInclude Include="Scr\Game\Gimmick\KeyChainShared.h" />
+    <ClInclude Include="Scr\Game\Gimmick\TimePhasePlatformFacing.h" />
+    <ClInclude Include="Scr\Game\Gimmick\cmp_ChainLock.h" />
+    <ClInclude Include="Scr\Game\Gimmick\cmp_ChainUnlockZone.h" />
+    <ClInclude Include="Scr\Game\Gimmick\cmp_Checkpoint.h" />
+    <ClInclude Include="Scr\Game\Gimmick\cmp_DeviceLink.h" />
+    <ClInclude Include="Scr\Game\Gimmick\cmp_KeyItem.h" />
+    <ClInclude Include="Scr\Game\Gimmick\cmp_MovingWall.h" />
+    <ClInclude Include="Scr\Game\Gimmick\cmp_OffsetMover.h" />
+    <ClInclude Include="Scr\Game\Gimmick\cmp_SolarCell.h" />
+    <ClInclude Include="Scr\Game\Gimmick\cmp_TimePhasePlatform.h" />
+    <ClInclude Include="Scr\Game\Gimmick\cmp_TreeGrowth.h" />
+    <ClInclude Include="Scr\Game\Gimmick\sys_DeviceLink.h" />
+    <ClInclude Include="Scr\Game\Gimmick\sys_KeyChain.h" />
+    <ClInclude Include="Scr\Game\Gimmick\sys_MovingWall.h" />
+    <ClInclude Include="Scr\Game\Gimmick\sys_OffsetMover.h" />
+    <ClInclude Include="Scr\Game\Gimmick\sys_SolarCell.h" />
+    <ClInclude Include="Scr\Game\Gimmick\sys_TimePhasePlatform.h" />
+    <ClInclude Include="Scr\Game\Gimmick\sys_TreeGrowth.h" />
+    <ClInclude Include="Scr\Game\LightZone\LightingZoneAccessMode.h" />
+    <ClInclude Include="Scr\Game\Atmosphere\cmp_DecorLight.h" />
+    <ClInclude Include="Scr\Game\Atmosphere\cmp_PlayerLightRig.h" />
+    <ClInclude Include="Scr\Game\Atmosphere\sys_AtmosphereLightProvider.h" />
+    <ClInclude Include="Scr\Game\LightZone\ShadowJudgeUtility.h" />
+    <ClInclude Include="Scr\Game\LightZone\cmp_GameLightEmitter.h" />
+    <ClInclude Include="Scr\Game\LightZone\cmp_ShadowZone.h" />
+    <ClInclude Include="Scr\Game\LightZone\sys_GameLightRenderProvider.h" />
+    <ClInclude Include="Scr\Game\LightZone\sys_ShadowSurvey.h" />
+    <ClInclude Include="Scr\Game\Player\PlayerPresentationRuntime.h" />
+    <ClInclude Include="Scr\Game\Player\cmp_Player.h" />
+    <ClInclude Include="Scr\Game\Player\PlayerCameraFollow.h" />
+    <ClInclude Include="Scr\Game\Player\cmp_PlayerCamera.h" />
+    <ClInclude Include="Scr\Game\Player\sys_MovementFeel.h" />
+    <ClInclude Include="Scr\Game\Player\sys_Player.h" />
+    <ClInclude Include="Scr\Game\Player\sys_PlayerCamera.h" />
+    <ClInclude Include="Scr\Game\Player\sys_PlayerDissolve.h" />
+    <ClInclude Include="Scr\Game\Player\Face\cmp_PlayerFace.h" />
+    <ClInclude Include="Scr\Game\Player\Face\PlayerFaceAtlas.h" />
+    <ClInclude Include="Scr\Game\Player\Face\sys_PlayerFace.h" />
+    <ClInclude Include="Scr\Game\Player\Face\sys_PlayerEmote.h" />
+    <ClInclude Include="Scr\Game\Presentation\GameFeelRuntime.h" />
+    <ClInclude Include="Scr\Game\Presentation\GameSe.h" />
+    <ClInclude Include="Scr\Game\Presentation\PresentationRuntime.h" />
+    <ClInclude Include="Scr\Game\Presentation\sys_GameFeel.h" />
+    <ClInclude Include="Scr\Game\Presentation\sys_GimmickFx.h" />
+    <ClInclude Include="Scr\Game\Presentation\sys_MoverMotiveFx.h" />
+    <ClInclude Include="Scr\Game\Presentation\MoverMotiveFxShared.h" />
+    <ClInclude Include="Scr\Game\Gimmick\MoverMotiveVisual.h" />
+    <ClInclude Include="Scr\Game\Scene\Direction\scn_Direction.h" />
+    <ClInclude Include="Scr\Game\Scene\Game\scn_Game.h" />
+    <ClInclude Include="Scr\Game\Scene\Setting\scn_Setting.h" />
+    <ClInclude Include="Scr\Game\Scene\StageSelect\scn_StageSelect.h" />
+    <ClInclude Include="Scr\Game\Scene\Title\scn_Title.h" />
+    <ClInclude Include="Scr\Game\Shader\GameFeelOverlayShader\GameFeelOverlayShader.h" />
+    <ClInclude Include="Scr\Game\Shader\PersonaBackdropShader\PersonaBackdropShader.h" />
+    <ClInclude Include="Scr\Game\Shader\PersonaCutInShader\PersonaCutInShader.h" />
+    <ClInclude Include="Scr\Game\Shader\PersonaGhostFxShader\PersonaGhostFxShader.h" />
+    <ClInclude Include="Scr\Game\Shader\StageCrystalShader\StageCrystalShader.h" />
+    <ClInclude Include="Scr\Game\Shader\SunBurnOverlayShader\SunBurnOverlayShader.h" />
+    <ClInclude Include="Scr\Game\Shader\TimeWarpOverlayShader\TimeWarpOverlayShader.h" />
+    <ClInclude Include="Scr\Game\StageSelect\cmp_StageSelectCarousel.h" />
+    <ClInclude Include="Scr\Game\StageSelect\cmp_StageSelectDomeTransition.h" />
+    <ClInclude Include="Scr\Game\StageSelect\sys_StageSelectDomeTransition.h" />
+    <ClInclude Include="Scr\Game\StageSelect\sys_StageSelectSpace.h" />
+    <ClInclude Include="Scr\Game\Stage\GoalCelebrationFx.h" />
+    <ClInclude Include="Scr\Game\Stage\StageNodes\StageClearNodes.h" />
+    <ClInclude Include="Scr\Game\Stage\StageProgressContext.h" />
+    <ClInclude Include="Scr\Game\Stage\cmp_Goal.h" />
+    <ClInclude Include="Scr\Game\Stage\cmp_StageViewCamera.h" />
+    <ClInclude Include="Scr\Game\Stage\sys_Goal.h" />
+    <ClInclude Include="Scr\Game\Stage\sys_GoalCelebration.h" />
+    <ClInclude Include="Scr\Game\Stage\sys_SpaceDrift.h" />
+    <ClInclude Include="Scr\Game\Stage\sys_StageViewCamera.h" />
+    <ClInclude Include="Scr\Game\TimeControl\cmp_TimeController.h" />
+    <ClInclude Include="Scr\Game\TimeControl\cmp_TimeRewindable.h" />
+    <ClInclude Include="Scr\Game\TimeControl\sys_TimeControl.h" />
+    <ClInclude Include="Scr\Game\Title\sys_TitleDiorama.h" />
+    <ClInclude Include="Scr\Game\Ui\GameHudTimeUi.h" />
+    <ClInclude Include="Scr\Game\Ui\cmp_PersonaBackdrop.h" />
+    <ClInclude Include="Scr\Game\Ui\PersonaGhostBrain.h" />
+    <ClInclude Include="Scr\Game\Ui\cmp_SettingsMenu.h" />
+    <ClInclude Include="Scr\Game\Ui\cmp_SunBurnUI.h" />
+    <ClInclude Include="Scr\Game\Ui\cmp_TitleMenu.h" />
+    <ClInclude Include="Scr\Game\Ui\sys_PersonaBackdrop.h" />
+    <ClInclude Include="Scr\Game\Ui\sys_SettingsMenu.h" />
+    <ClInclude Include="Scr\Game\Ui\sys_SunBurnUI.h" />
+    <ClInclude Include="Scr\HotReloadSamplePlugin\framework.h" />
+    <ClInclude Include="Scr\HotReloadSamplePlugin\Pch.h" />
+    <ClInclude Include="Scr\Game\Player\PlayerCommon.h" />
+    <ClInclude Include="Scr\Game\Player\PlayerSignals.h" />
+    <ClInclude Include="Scr\Game\Player\Editor\PlayerNodeFunctions.h" />
+    <ClInclude Include="Scr\Game\Player\Lighting\PlayerLightingZone.h" />
+    <ClInclude Include="Scr\Game\Player\Movement\PlayerCharacterController.h" />
+    <ClInclude Include="Scr\Game\Player\Movement\PlayerFloatMotion.h" />
+    <ClInclude Include="Scr\Game\Ui\GameMenuShared.h" />
+    <ClInclude Include="Scr\Game\Ui\PadGlyphs.h" />
+    <ClInclude Include="Scr\Game\Ui\sys_AssetWarmup.h" />
+    <ClInclude Include="Scr\Game\Ui\sys_GameHud.h" />
+    <ClInclude Include="Scr\Game\Ui\sys_PauseMenu.h" />
+    <ClInclude Include="Scr\Game\Ui\sys_StageIntro.h" />
+    <ClInclude Include="Scr\Game\Stage\sys_StagePreviewCapture.h" />
+    <ClInclude Include="Scr\Game\Ui\sys_StageSelectHud.h" />
+    <ClInclude Include="Scr\Game\Ui\sys_TitleMenu.h" />
+    <ClInclude Include="Scr\Game\Ui\sys_TutorialHud.h" />
+    <ClInclude Include="Scr\Game\Ui\sys_TutorialNavigator.h" />
+    <ClInclude Include="Scr\Game\Ui\TutorialNavigatorCue.h" />
+    <ClInclude Include="Scr\Game\Stage\sys_GoalShine.h" />
+    <ClInclude Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationBanner.h" />
+    <ClInclude Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationCamera.h" />
+    <ClInclude Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationCoffin.h" />
+    <ClInclude Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationCommon.h" />
+    <ClInclude Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationFx3D.h" />
+    <ClInclude Include="Scr\Game\StageSelect\StageSelectSignals.h" />
+    <ClInclude Include="Scr\Game\StageSelect\sys_StageSelectCrystalFx.h" />
+    <ClInclude Include="Scr\Game\StageSelect\sys_StageSelectLockFx.h" />
+    <ClInclude Include="Scr\Game\StageSelect\Carousel\StageSelectCommon.h" />
+    <ClInclude Include="Scr\Game\StageSelect\Carousel\StageSelectLayout.h" />
+    <ClInclude Include="Scr\Game\StageSelect\Carousel\StageSelectLockDraw.h" />
+    <ClInclude Include="Scr\Game\StageSelect\Carousel\StageSelectLockState.h" />
+    <ClInclude Include="Scr\Game\StageSelect\Carousel\StageSelectProgress.h" />
+    <ClInclude Include="Scr\Game\StageSelect\sys_StageSelectCarousel.h" />
+    <ClInclude Include="Scr\Game\TimeControl\Detail\TimeControlCommon.h" />
+    <ClInclude Include="Scr\Game\TimeControl\Detail\TimeControlDial.h" />
+    <ClInclude Include="Scr\Game\TimeControl\Detail\TimeControlNightDanger.h" />
+    <ClInclude Include="Scr\Game\TimeControl\Detail\TimeControlNodeFunctions.h" />
+    <ClInclude Include="Scr\Common\Move\EntityTransformUtility.h" />
+    <ClInclude Include="Scr\Game\Player\PlayerActionState.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Scr\Common\Render\SharedPom\SharedPomEditor.cpp" />
+    <ClCompile Include="Scr\Common\Render\Terrain\TerrainSurface.cpp" />
+    <ClCompile Include="Scr\Common\Render\Terrain\TerrainSerializer.cpp" />
+    <ClCompile Include="Scr\Common\Render\Terrain\TerrainInspector.cpp" />
+    <ClCompile Include="Scr\Common\Render\Terrain\TerrainCommon.cpp" />
+    <ClCompile Include="Scr\Common\Render\cmp_ModelBatchPlacement.cpp" />
+    <ClCompile Include="Scr\Common\Audio\cmp_SoundEmitter.cpp" />
+    <ClCompile Include="Scr\Common\Audio\sys_SoundEmitter.cpp" />
+    <ClCompile Include="Scr\Common\Camera\FpsCamera\cmp_FpsCamera.cpp" />
+    <ClCompile Include="Scr\Common\Camera\FpsCamera\sys_FpsCamera.cpp" />
+    <ClCompile Include="Scr\Common\Camera\TpsCamera\cmp_TpsCamera.cpp" />
+    <ClCompile Include="Scr\Common\Camera\TpsCamera\sys_TpsCamera.cpp" />
+    <ClCompile Include="Scr\Common\Camera\cmp_Camera.cpp" />
+    <ClCompile Include="Scr\Common\Camera\sys_Camera.cpp" />
+    <ClCompile Include="Scr\Game\Integration\GameCommonIntegration.cpp" />
+    <ClCompile Include="Scr\Game\Integration\GameCameraIntegration.cpp" />
+    <ClCompile Include="Scr\Game\Integration\GameStageIntegration.cpp" />
+    <ClCompile Include="Scr\Game\Integration\GamePresentationIntegration.cpp" />
+    <ClCompile Include="Scr\Common\Data\fn_CsvDatabase.cpp" />
+    <ClCompile Include="Scr\Common\Direction\cmp_IrisDirection.cpp" />
+    <ClCompile Include="Scr\Common\Direction\sys_IrisDirection.cpp" />
+    <ClCompile Include="Scr\Common\Particle\WorldParticleSystem.cpp" />
+    <ClCompile Include="Scr\Common\Particle\ParticleNodeFunctions.cpp" />
+    <ClCompile Include="Scr\Game\Stage\cmp_GpuMoteField.cpp" />
+    <ClCompile Include="Scr\Game\Stage\cmp_GrassField.cpp" />
+    <ClCompile Include="Scr\Common\Particle\ScreenParticleSystem.cpp" />
+    <ClCompile Include="Scr\Common\Particle\ParticleEmitterCommon.cpp" />
+    <ClCompile Include="Scr\Common\Particle\cmp_CpuParticleEmitter.cpp" />
+    <ClCompile Include="Scr\Common\Particle\cmp_GpuParticleEmitter.cpp" />
+    <ClCompile Include="Scr\Common\Effect\cmp_EffectEmitter.cpp" />
+    <ClCompile Include="Scr\Common\Effect\sys_EffectEmitter.cpp" />
+    <ClCompile Include="Scr\Common\GameObject\obj_Camera.cpp" />
+    <ClCompile Include="Scr\Common\Input\cmp_MouseCursor.cpp" />
+    <ClCompile Include="Scr\Common\Input\sys_MouseCursor.cpp" />
+    <ClCompile Include="Scr\Common\Move\cmp_FaceCamera.cpp" />
+    <ClCompile Include="Scr\Common\Move\cmp_ModelNodeFollower.cpp" />
+    <ClCompile Include="Scr\Common\Move\fn_FaceCameraSettings.cpp" />
+    <ClCompile Include="Scr\Common\Move\sys_ModelNodeFollower.cpp" />
+    <ClCompile Include="Scr\Common\Node\SceneNodes\CameraControlNodes.cpp" />
+    <ClCompile Include="Scr\Common\Node\SceneNodes\ColliderNodes.cpp" />
+    <ClCompile Include="Scr\Common\Node\SceneNodes\DeleteObjectNodes.cpp" />
+    <ClCompile Include="Scr\Common\Node\SceneNodes\ECSObjectLoadNodes.cpp" />
+    <ClCompile Include="Scr\Common\Node\SceneNodes\PlainFogNodes.cpp" />
+    <ClCompile Include="Scr\Common\Node\SceneNodes\PointFogNodes.cpp" />
+    <ClCompile Include="Scr\Common\Node\SceneNodes\RuntimeDisplayNodes.cpp" />
+    <ClCompile Include="Scr\Common\Node\SceneNodes\RuntimeFlushNodes.cpp" />
+    <ClCompile Include="Scr\Common\Node\SceneNodes\SceneChangeNodes.cpp" />
+    <ClCompile Include="Scr\Common\Node\SceneNodes\SceneNodeShared.cpp" />
+    <ClCompile Include="Scr\Common\Node\SceneNodes\SettingUiNodes.cpp" />
+    <ClCompile Include="Scr\Common\Node\SceneNodes\StringRenderNodes.cpp" />
+    <ClCompile Include="Scr\Common\Node\SceneNodes\UiGroupNodes.cpp" />
+    <ClCompile Include="Scr\Common\Node\SceneNodes\UpdateControlNodes.cpp" />
+    <ClCompile Include="Scr\Common\Node\cmp_NodeGraph.cpp" />
+    <ClCompile Include="Scr\Common\Node\sys_NodeGraphExecutor.cpp" />
+    <ClCompile Include="Scr\Common\Node\sys_SceneNodeGraph.cpp" />
+    <ClCompile Include="Scr\Common\Physics\cmp_Collider.cpp" />
+    <ClCompile Include="Scr\Common\Physics\cmp_Collider2D.cpp" />
+    <ClCompile Include="Scr\Common\Physics\cmp_CollisionNode.cpp" />
+    <ClCompile Include="Scr\Common\Physics\cmp_CollisionNode2D.cpp" />
+    <ClCompile Include="Scr\Common\Physics\cmp_ContactColorChange.cpp" />
+    <ClCompile Include="Scr\Common\Physics\cmp_ModelBatchCollider.cpp" />
+    <ClCompile Include="Scr\Common\Physics\sys_Collider2D.cpp" />
+    <ClCompile Include="Scr\Common\Physics\sys_CollisionNode.cpp" />
+    <ClCompile Include="Scr\Common\Physics\sys_CollisionNode2D.cpp" />
+    <ClCompile Include="Scr\Common\Physics\sys_ContactColorChange.cpp" />
+    <ClCompile Include="Scr\Common\Physics\sys_ModelBatchCollider.cpp" />
+    <ClCompile Include="Scr\Common\Physics\sys_PhysicsCollider.cpp" />
+    <ClCompile Include="Scr\Common\Render\Light\cmp_Light.cpp" />
+    <ClCompile Include="Scr\Common\Render\Light\sys_Light.cpp" />
+    <ClCompile Include="Scr\Common\Render\cmp_DeformableModelBatchRenderer.cpp" />
+    <ClCompile Include="Scr\Common\Render\cmp_DeformableModelRenderer.cpp" />
+    <ClCompile Include="Scr\Common\Render\cmp_ModelAura.cpp" />
+    <ClCompile Include="Scr\Common\Render\cmp_ModelBatchRenderer.cpp" />
+    <ClCompile Include="Scr\Common\Render\cmp_ModelDissolve.cpp" />
+    <ClCompile Include="Scr\Common\Render\cmp_ModelRenderer.cpp" />
+    <ClCompile Include="Scr\Common\Render\cmp_PlainFogController.cpp" />
+    <ClCompile Include="Scr\Common\Render\cmp_PointFogController.cpp" />
+    <ClCompile Include="Scr\Common\Render\cmp_Polygon3DRenderer.cpp" />
+    <ClCompile Include="Scr\Common\Render\cmp_SphereMorphEffect.cpp" />
+    <ClCompile Include="Scr\Common\Render\cmp_SpriteRenderer.cpp" />
+    <ClCompile Include="Scr\Common\Render\cmp_StringRender.cpp" />
+    <ClCompile Include="Scr\Common\Render\Terrain\cmp_TerrainRenderer.cpp" />
+    <ClCompile Include="Scr\Common\Render\sys_ModelAnimator.cpp" />
+    <ClCompile Include="Scr\Common\Render\sys_ModelAura.cpp" />
+    <ClCompile Include="Scr\Common\Render\sys_ModelBatchRenderer.cpp" />
+    <ClCompile Include="Scr\Common\Render\sys_PlainFogController.cpp" />
+    <ClCompile Include="Scr\Common\Render\sys_PointFogController.cpp" />
+    <ClCompile Include="Scr\Common\Render\sys_RenderSprite2D.cpp" />
+    <ClCompile Include="Scr\Common\Render\sys_RenderString2D.cpp" />
+    <ClCompile Include="Scr\Common\Render\sys_RenderTransform.cpp" />
+    <ClCompile Include="Scr\Common\Render\sys_SphereMorphEffect.cpp" />
+    <ClCompile Include="Scr\Common\Shader\CurvedUiSurface\CurvedUiSurface.cpp" />
+    <ClCompile Include="Scr\Common\Shader\FullscreenShader2D\HotReloadFullscreenShader2D.cpp" />
+    <ClCompile Include="Scr\Common\Shader\ModelCapture\ModelCaptureRenderer.cpp" />
+    <ClCompile Include="Scr\Common\Puppet2D\Puppet2D.cpp" />
+    <ClCompile Include="Scr\Common\Puppet2D\Puppet2DRenderer.cpp" />
+    <ClCompile Include="Scr\Common\Puppet2D\cmp_Puppet2D.cpp" />
+    <ClCompile Include="Scr\Common\Puppet2D\sys_Puppet2D.cpp" />
+    <ClCompile Include="Scr\Common\Puppet2D\RivePuppet.cpp">
+      <!-- rive-runtime を使う唯一のファイル。Pch.h とエンジンのヘッダーを使わず、rive をビルドした時と同じ設定にする -->
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <AdditionalIncludeDirectories>$(SolutionDir)..\MyLibrary\Rive\directx;$(SolutionDir)..\MyLibrary\Rive\include;$(SolutionDir)..\MyLibrary\Rive\renderer_include;$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WITH_RIVE_TEXT;RIVE_CANVAS;WITH_RIVE_LAYOUT;DEBUG;RIVE_WINDOWS;RIVE_DESKTOP_GL;ORE_BACKEND_GL;ORE_BACKEND_D3D11;ORE_BACKEND_D3D12;RIVE_ORE;NOMINMAX;_USE_MATH_DEFINES;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="Scr\Common\Live2D\Live2DRuntime.cpp" />
+    <ClCompile Include="Scr\Common\Live2D\Live2DModel.cpp" />
+    <ClCompile Include="Scr\Common\Live2D\Live2DRenderer.cpp" />
+    <ClCompile Include="Scr\Common\Ui\cmp_CurvedUi2D.cpp" />
+    <ClCompile Include="Scr\Common\Ui\cmp_HoverScale2D.cpp" />
+    <ClCompile Include="Scr\Common\Ui\cmp_ScrollView2D.cpp" />
+    <ClCompile Include="Scr\Common\Ui\cmp_SettingCheckBox2D.cpp" />
+    <ClCompile Include="Scr\Common\Ui\cmp_SettingList2D.cpp" />
+    <ClCompile Include="Scr\Common\Ui\cmp_SettingSlider2D.cpp" />
+    <ClCompile Include="Scr\Common\Ui\cmp_SettingWidget2D.cpp" />
+    <ClCompile Include="Scr\Common\Ui\cmp_UiGroupMember.cpp" />
+    <ClCompile Include="Scr\Common\Ui\cmp_UiTween2D.cpp" />
+    <ClCompile Include="Scr\Common\Ui\fn_UiTween2D.cpp" />
+    <ClCompile Include="Scr\Common\Ui\sys_HoverScale2D.cpp" />
+    <ClCompile Include="Scr\Common\Ui\sys_ScrollView2D.cpp" />
+    <ClCompile Include="Scr\Common\Ui\sys_SettingCheckBox2D.cpp" />
+    <ClCompile Include="Scr\Common\Ui\sys_SettingList2D.cpp" />
+    <ClCompile Include="Scr\Common\Ui\sys_SettingSlider2D.cpp" />
+    <ClCompile Include="Scr\Common\Ui\sys_SettingWidget2D.cpp" />
+    <ClCompile Include="Scr\Common\Ui\sys_UiGroup.cpp" />
+    <ClCompile Include="Scr\Common\Ui\sys_UiTween2D.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\ChainUnlockZoneLogic.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\KeyChainShared.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\TimePhasePlatformFacing.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\cmp_ChainLock.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\cmp_ChainUnlockZone.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\cmp_Checkpoint.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\cmp_DeviceLink.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\cmp_KeyItem.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\cmp_MovingWall.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\cmp_OffsetMover.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\cmp_SolarCell.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\cmp_TimePhasePlatform.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\cmp_TreeGrowth.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\sys_DeviceLink.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\sys_KeyChain.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\sys_MovingWall.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\sys_OffsetMover.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\sys_SolarCell.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\sys_TimePhasePlatform.cpp" />
+    <ClCompile Include="Scr\Game\Gimmick\sys_TreeGrowth.cpp" />
+    <ClCompile Include="Scr\Game\Atmosphere\cmp_DecorLight.cpp" />
+    <ClCompile Include="Scr\Game\Atmosphere\cmp_PlayerLightRig.cpp" />
+    <ClCompile Include="Scr\Game\Atmosphere\sys_AtmosphereLightProvider.cpp" />
+    <ClCompile Include="Scr\Game\LightZone\cmp_GameLightEmitter.cpp" />
+    <ClCompile Include="Scr\Game\LightZone\cmp_ShadowZone.cpp" />
+    <ClCompile Include="Scr\Game\LightZone\sys_GameLightRenderProvider.cpp" />
+    <ClCompile Include="Scr\Game\LightZone\sys_ShadowSurvey.cpp" />
+    <ClCompile Include="Scr\Game\Player\cmp_Player.cpp" />
+    <ClCompile Include="Scr\Game\Player\PlayerCameraFollow.cpp" />
+    <ClCompile Include="Scr\Game\Player\cmp_PlayerCamera.cpp" />
+    <ClCompile Include="Scr\Game\Player\sys_MovementFeel.cpp" />
+    <ClCompile Include="Scr\Game\Player\sys_Player.cpp" />
+    <ClCompile Include="Scr\Game\Player\sys_PlayerCamera.cpp" />
+    <ClCompile Include="Scr\Game\Player\sys_PlayerDissolve.cpp" />
+    <ClCompile Include="Scr\Game\Player\Face\cmp_PlayerFace.cpp" />
+    <ClCompile Include="Scr\Game\Player\Face\sys_PlayerFace.cpp" />
+    <ClCompile Include="Scr\Game\Player\Face\sys_PlayerEmote.cpp" />
+    <ClCompile Include="Scr\Game\Presentation\sys_GameFeel.cpp" />
+    <ClCompile Include="Scr\Game\Presentation\sys_GimmickFx.cpp" />
+    <ClCompile Include="Scr\Game\Presentation\sys_MoverMotiveFx.cpp" />
+    <ClCompile Include="Scr\Game\Scene\Direction\scn_Direction.cpp" />
+    <ClCompile Include="Scr\Game\Scene\Game\scn_Game.cpp" />
+    <ClCompile Include="Scr\Game\Scene\Setting\scn_Setting.cpp" />
+    <ClCompile Include="Scr\Game\Scene\StageSelect\scn_StageSelect.cpp" />
+    <ClCompile Include="Scr\Game\Scene\Title\scn_Title.cpp" />
+    <ClCompile Include="Scr\Game\Shader\GameFeelOverlayShader\GameFeelOverlayShader.cpp" />
+    <ClCompile Include="Scr\Game\Shader\PersonaBackdropShader\PersonaBackdropShader.cpp" />
+    <ClCompile Include="Scr\Game\Shader\PersonaCutInShader\PersonaCutInShader.cpp" />
+    <ClCompile Include="Scr\Game\Shader\PersonaGhostFxShader\PersonaGhostFxShader.cpp" />
+    <ClCompile Include="Scr\Game\Shader\StageCrystalShader\StageCrystalShader.cpp" />
+    <ClCompile Include="Scr\Game\Shader\SunBurnOverlayShader\SunBurnOverlayShader.cpp" />
+    <ClCompile Include="Scr\Game\Shader\TimeWarpOverlayShader\TimeWarpOverlayShader.cpp" />
+    <ClCompile Include="Scr\Game\StageSelect\cmp_StageSelectCarousel.cpp" />
+    <ClCompile Include="Scr\Game\StageSelect\cmp_StageSelectDomeTransition.cpp" />
+    <ClCompile Include="Scr\Game\StageSelect\sys_StageSelectDomeTransition.cpp" />
+    <ClCompile Include="Scr\Game\StageSelect\sys_StageSelectSpace.cpp" />
+    <ClCompile Include="Scr\Game\Stage\StageNodes\StageClearNodes.cpp" />
+    <ClCompile Include="Scr\Game\Stage\cmp_Goal.cpp" />
+    <ClCompile Include="Scr\Game\Stage\cmp_StageViewCamera.cpp" />
+    <ClCompile Include="Scr\Game\Stage\sys_Goal.cpp" />
+    <ClCompile Include="Scr\Game\Stage\sys_GoalCelebration.cpp" />
+    <ClCompile Include="Scr\Game\Stage\sys_SpaceDrift.cpp" />
+    <ClCompile Include="Scr\Game\Stage\sys_StageViewCamera.cpp" />
+    <ClCompile Include="Scr\Game\TimeControl\cmp_TimeController.cpp" />
+    <ClCompile Include="Scr\Game\TimeControl\cmp_TimeRewindable.cpp" />
+    <ClCompile Include="Scr\Game\TimeControl\sys_TimeControl.cpp" />
+    <ClCompile Include="Scr\Game\Title\sys_TitleDiorama.cpp" />
+    <ClCompile Include="Scr\Game\Ui\cmp_PersonaBackdrop.cpp" />
+    <ClCompile Include="Scr\Game\Ui\PersonaGhostBrain.cpp" />
+    <ClCompile Include="Scr\Game\Ui\cmp_SettingsMenu.cpp" />
+    <ClCompile Include="Scr\Game\Ui\cmp_SunBurnUI.cpp" />
+    <ClCompile Include="Scr\Game\Ui\cmp_TitleMenu.cpp" />
+    <ClCompile Include="Scr\Game\Ui\sys_PersonaBackdrop.cpp" />
+    <ClCompile Include="Scr\Game\Ui\sys_SettingsMenu.cpp" />
+    <ClCompile Include="Scr\Game\Ui\sys_SunBurnUI.cpp" />
+    <ClCompile Include="Scr\Generated\GeneratedObjectsCompileUnit.cpp" />
+    <ClCompile Include="Scr\HotReloadSamplePlugin\HotReloadSamplePlugin.cpp" />
+    <ClCompile Include="Scr\HotReloadSamplePlugin\dllmain.cpp" />
+    <ClCompile Include="Scr\HotReloadSamplePlugin\Pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Scr\Game\Player\PlayerCommon.cpp" />
+    <ClCompile Include="Scr\Game\Player\PlayerSignals.cpp" />
+    <ClCompile Include="Scr\Game\Player\Editor\PlayerNodeFunctions.cpp" />
+    <ClCompile Include="Scr\Game\Player\Lighting\PlayerLightingZone.cpp" />
+    <ClCompile Include="Scr\Game\Player\Movement\PlayerCharacterController.cpp" />
+    <ClCompile Include="Scr\Game\Player\Movement\PlayerFloatMotion.cpp" />
+    <ClCompile Include="Scr\Game\Ui\GameMenuShared.cpp" />
+    <ClCompile Include="Scr\Game\Ui\sys_AssetWarmup.cpp" />
+    <ClCompile Include="Scr\Game\Ui\sys_GameHud.cpp" />
+    <ClCompile Include="Scr\Game\Ui\sys_PauseMenu.cpp" />
+    <ClCompile Include="Scr\Game\Ui\sys_StageIntro.cpp" />
+    <ClCompile Include="Scr\Game\Stage\sys_StagePreviewCapture.cpp" />
+    <ClCompile Include="Scr\Game\Ui\sys_StageSelectHud.cpp" />
+    <ClCompile Include="Scr\Game\Ui\sys_TitleMenu.cpp" />
+    <ClCompile Include="Scr\Game\Ui\sys_TutorialHud.cpp" />
+    <ClCompile Include="Scr\Game\Ui\sys_TutorialNavigator.cpp" />
+    <ClCompile Include="Scr\Game\Stage\sys_GoalShine.cpp" />
+    <ClCompile Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationBanner.cpp" />
+    <ClCompile Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationCamera.cpp" />
+    <ClCompile Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationCoffin.cpp" />
+    <ClCompile Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationCommon.cpp" />
+    <ClCompile Include="Scr\Game\Stage\GoalCelebration\GoalCelebrationFx3D.cpp" />
+    <ClCompile Include="Scr\Game\StageSelect\StageSelectSignals.cpp" />
+    <ClCompile Include="Scr\Game\StageSelect\sys_StageSelectCrystalFx.cpp" />
+    <ClCompile Include="Scr\Game\StageSelect\sys_StageSelectLockFx.cpp" />
+    <ClCompile Include="Scr\Game\StageSelect\Carousel\StageSelectCommon.cpp" />
+    <ClCompile Include="Scr\Game\StageSelect\Carousel\StageSelectLayout.cpp" />
+    <ClCompile Include="Scr\Game\StageSelect\Carousel\StageSelectLockDraw.cpp" />
+    <ClCompile Include="Scr\Game\StageSelect\Carousel\StageSelectLockState.cpp" />
+    <ClCompile Include="Scr\Game\StageSelect\Carousel\StageSelectProgress.cpp" />
+    <ClCompile Include="Scr\Game\StageSelect\sys_StageSelectCarousel.cpp" />
+    <ClCompile Include="Scr\Game\TimeControl\Detail\TimeControlCommon.cpp" />
+    <ClCompile Include="Scr\Game\TimeControl\Detail\TimeControlDial.cpp" />
+    <ClCompile Include="Scr\Game\TimeControl\Detail\TimeControlNightDanger.cpp" />
+    <ClCompile Include="Scr\Game\TimeControl\Detail\TimeControlNodeFunctions.cpp" />
+    <ClCompile Include="Scr\Game\Player\PlayerActionState.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Scr\Generated\GeneratedCppIncludes.inl" />
+    <None Include="Scr\Generated\GeneratedDeclarations.inl" />
+    <None Include="Scr\Generated\GeneratedRegisterCalls.inl" />
+    <None Include="Scr\Generated\HotReloadExtraCppList.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\EngineCore\EngineCore.vcxproj">
+      <Project>{E20F0FDD-073C-4F8E-8378-B80E4479631F}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <LinkLibraryDependencies>true</LinkLibraryDependencies>
+      <UseLibraryDependencyInputs>false</UseLibraryDependencyInputs>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Scr\Common\Shader\CurvedUiSurface\CurvedUiWarp_PS.hlsl" />
+    <None Include="Scr\Common\Shader\FullscreenShader2D\FullscreenTriangle_VS.hlsl" />
+    <None Include="Scr\Common\Shader\ModelCapture\ModelCapture.hlsl" />
+    <None Include="Scr\Common\Puppet2D\Puppet2D.hlsl" />
+    <None Include="Scr\Common\Puppet2D\Puppet2DFrame_PS.hlsl" />
+    <None Include="Scr\Common\Live2D\Live2D.hlsl" />
+    <None Include="Scr\Common\Shader\FullscreenShader2D\SpriteCompatible_PS.hlsl" />
+    <None Include="Scr\Common\Shader\FullscreenShader2D\SpriteCompatible_VS.hlsl" />
+    <None Include="Scr\Game\Shader\GameFeelOverlayShader\GameFeelOverlay_PS.hlsl" />
+    <None Include="Scr\Game\Shader\PersonaBackdropShader\PersonaBackdrop_PS.hlsl" />
+    <None Include="Scr\Game\Shader\PersonaCutInShader\PersonaCutIn_PS.hlsl" />
+    <None Include="Scr\Game\Shader\TutorialNavigator\TutorialNavigator_PS.hlsl" />
+    <None Include="Scr\Game\Shader\PersonaGhostFxShader\PersonaGhostFx_PS.hlsl" />
+    <None Include="Scr\Game\Shader\StageCrystalShader\StageCrystal_PS.hlsl" />
+    <None Include="Scr\Game\Shader\SunBurnOverlayShader\SunBurnOverlay_PS.hlsl" />
+    <None Include="Scr\Game\Shader\TimeWarpOverlayShader\TimeWarpOverlay_PS.hlsl" />
+    <None Include="Scr\Game\Shader\TreeGrowthClockShader\TreeGrowthClock_PS.hlsl" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

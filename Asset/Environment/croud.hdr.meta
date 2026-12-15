@@ -1,0 +1,14 @@
+{
+  "assetMeta": {
+    "caches": {},
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "bffa54c666b6e43a517e2c4c4d4fc953",
+    "source": "Asset/Environment/croud.hdr",
+    "sourceBytes": 16444987,
+    "sourceExists": true,
+    "sourceWriteStamp": 134226738217784722,
+    "type": "texture",
+    "version": 1
+  }
+}

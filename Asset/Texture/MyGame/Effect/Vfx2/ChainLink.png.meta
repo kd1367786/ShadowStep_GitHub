@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667977624279,
+        "path": "AssetCache/TextureCache/757de18deab2acba24f6d716fa52fc42_srgb.dds",
+        "sourceBytes": 7419,
+        "sourceWriteStamp": 134395245917773835,
+        "validationDependencies": [],
+        "validationToken": "3d23aa27c24e1e42",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "757de18deab2acba24f6d716fa52fc42",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/ChainLink.png",
+    "sourceBytes": 7419,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245917773835,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667979213311,
+        "path": "AssetCache/TextureCache/9e4de30cdf10bfdc6a646670fa816ce3_srgb.dds",
+        "sourceBytes": 6342,
+        "sourceWriteStamp": 134395245921315336,
+        "validationDependencies": [],
+        "validationToken": "7e50e224b41f9c10",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "9e4de30cdf10bfdc6a646670fa816ce3",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/Moon.png",
+    "sourceBytes": 6342,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245921315336,
+    "type": "texture",
+    "version": 1
+  }
+}

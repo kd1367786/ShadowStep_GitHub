@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 11058768,
+        "cacheWriteStamp": 134417668017648597,
+        "path": "AssetCache/TextureCache/0d0daaf90e4ecce4e05a08c80c725502_srgb.dds",
+        "sourceBytes": 300870,
+        "sourceWriteStamp": 134369783005126320,
+        "validationDependencies": [],
+        "validationToken": "af9d479a7c936286",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "0d0daaf90e4ecce4e05a08c80c725502",
+    "source": "Asset/Texture/UI/Settings/bg_sky.png",
+    "sourceBytes": 300870,
+    "sourceExists": true,
+    "sourceWriteStamp": 134369783005126320,
+    "type": "texture",
+    "version": 1
+  }
+}

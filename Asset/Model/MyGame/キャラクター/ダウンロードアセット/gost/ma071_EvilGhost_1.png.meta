@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 5592552,
+        "cacheWriteStamp": 134417667838217620,
+        "path": "AssetCache/TextureCache/fac4f10b4dc65486c3b66ea89e9511f9_srgb.dds",
+        "sourceBytes": 9551,
+        "sourceWriteStamp": 134262253193776132,
+        "validationDependencies": [],
+        "validationToken": "9da4863bd384fd66",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "fac4f10b4dc65486c3b66ea89e9511f9",
+    "source": "Asset/Model/MyGame/キャラクター/ダウンロードアセット/gost/ma071_EvilGhost_1.png",
+    "sourceBytes": 9551,
+    "sourceExists": true,
+    "sourceWriteStamp": 134262253193776132,
+    "type": "texture",
+    "version": 1
+  }
+}

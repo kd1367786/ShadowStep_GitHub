@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87568,
+        "cacheWriteStamp": 134417676697325837,
+        "path": "AssetCache/TextureCache/470d65badd68147d43bf0cb2214c9a18_srgb.dds",
+        "sourceBytes": 1186,
+        "sourceWriteStamp": 134321679348925653,
+        "validationDependencies": [],
+        "validationToken": "108fcc4b94a9d4ed",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "470d65badd68147d43bf0cb2214c9a18",
+    "source": "Asset/Texture/MyGame/TimeControl/time_gauge_fill_depleted.png",
+    "sourceBytes": 1186,
+    "sourceExists": true,
+    "sourceWriteStamp": 134321679348925653,
+    "type": "texture",
+    "version": 1
+  }
+}

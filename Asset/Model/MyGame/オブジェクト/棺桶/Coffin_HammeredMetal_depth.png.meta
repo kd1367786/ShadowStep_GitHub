@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 349652,
+        "cacheWriteStamp": 134417667909944147,
+        "path": "AssetCache/TextureCache/ef7f4d6c633cf378e9912f56e2335f9f_linear.dds",
+        "sourceBytes": 55976,
+        "sourceWriteStamp": 134416422295247081,
+        "validationDependencies": [],
+        "validationToken": "f32f3b2d97d73665",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 349672,
+        "cacheWriteStamp": 134417667787383433,
+        "path": "AssetCache/TextureCache/ef7f4d6c633cf378e9912f56e2335f9f_srgb.dds",
+        "sourceBytes": 55976,
+        "sourceWriteStamp": 134416422295247081,
+        "validationDependencies": [],
+        "validationToken": "f32f3b2d97d73665",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "ef7f4d6c633cf378e9912f56e2335f9f",
+    "source": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_HammeredMetal_depth.png",
+    "sourceBytes": 55976,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422295247081,
+    "type": "texture",
+    "version": 1
+  }
+}

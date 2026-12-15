@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 527052,
+        "cacheWriteStamp": 134355170595696233,
+        "path": "AssetCache/TextureCache/2a3e197bc9b99fcc8f2ff62687752ace_srgb.dds",
+        "sourceBytes": 16701,
+        "sourceWriteStamp": 134320222142028342,
+        "validationDependencies": [],
+        "validationToken": "1a922d14c0289002",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "2a3e197bc9b99fcc8f2ff62687752ace",
+    "source": "Asset/Texture/MyGame/UI/ControlGuide/stage_select_move.png",
+    "sourceBytes": 16701,
+    "sourceExists": true,
+    "sourceWriteStamp": 134320222142028342,
+    "type": "texture",
+    "version": 1
+  }
+}

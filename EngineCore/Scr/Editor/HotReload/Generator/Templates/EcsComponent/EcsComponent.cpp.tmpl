@@ -1,0 +1,85 @@
+#include "Pch.h"
+#include "{{NAME}}.h"
+#include "Framework/ECS/ECSComponentFactory.h"
+
+// Inspector表示とJSON入出力の実装は、同じComponentの.cppに集約する。
+void ECS::{{NAME}}::ExposeToEditor()
+{
+	// ### 以降の旧IDを維持し、表示名だけ日本語にする。
+	ImGui::Checkbox("有効###Enabled", &m_enabled);
+	ImGui::DragFloat("値###Value", &m_value, 0.05f);
+}
+
+void ECS::{{NAME}}::SaveData(Json& json) const
+{
+	// 保存データのキーは既存の生成テンプレートと互換にする。
+	json["value"] = m_value;
+	json["enabled"] = m_enabled;
+}
+
+void ECS::{{NAME}}::LoadData(const Json& json)
+{
+	m_value = json.value("value", m_value);
+	m_enabled = json.value("enabled", m_enabled);
+}
+
+namespace {{NS}}
+{
+	static constexpr const char* kDisplayName = ECS_COMPONENT_TYPE_KEY({{NAME}});
+	static constexpr const char* kTypeKey = kDisplayName;
+	static constexpr int kOrder = 1000;
+	static constexpr ECS::Editor::ComponentCategory kCategory =
+		ECS::Editor::ComponentCategory::Other;
+
+	static bool Has(ECS::World& world, ECS::Entity entity)
+	{
+		return world.Has<{{NAME}}>(entity);
+	}
+
+	static void Add(ECS::World& world, ECS::Entity entity)
+	{
+		if (!world.Has<{{NAME}}>(entity))
+		{
+			world.Emplace<{{NAME}}>(entity);
+		}
+	}
+
+	static void Remove(ECS::World& world, ECS::Entity entity)
+	{
+		world.Remove<{{NAME}}>(entity);
+	}
+
+	static void Draw(ECS::World& world, ECS::Entity entity)
+	{
+		if (auto* component = world.Get<{{NAME}}>(entity))
+		{
+			component->ExposeToEditor();
+		}
+	}
+}
+
+void Register_{{NAME}}(HotReload::HostContext& host, HotReload::SceneContext& scene)
+{
+	const uint64_t ownerId = host.AllocateOwnerId ? static_cast<uint64_t>(host.AllocateOwnerId()) : 0ull;
+	const bool editorRegistered = HOTRELOAD_REGISTER_ECS_EDITOR_COMPONENT_CATEGORY_AUTO(
+		host,
+		{{NAME}},
+		{{NS}}::kCategory,
+		{{NS}}::kOrder,
+		&{{NS}}::Has,
+		&{{NS}}::Add,
+		&{{NS}}::Remove,
+		&{{NS}}::Draw);
+
+	HOTRELOAD_REGISTER_ECS_COMPONENT_FACTORY_AUTO({{NAME}}, {{NS}}::kOrder, ownerId);
+
+	if (host.Log)
+	{
+		const std::string message = editorRegistered
+			? HotReload::MakePrefixedLabel("Registered generated ECS component: ", {{NS}}::kTypeKey)
+			: HotReload::MakePrefixedLabel("RegisterEcsEditorComponent unavailable or failed: ", {{NS}}::kTypeKey);
+		host.Log(message.c_str());
+	}
+
+	(void)scene;
+}

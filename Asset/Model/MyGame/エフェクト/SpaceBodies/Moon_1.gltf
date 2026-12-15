@@ -1,0 +1,141 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_space_bodies.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "Moon_1",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Moon_1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "Moon_1",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  }
+ ],
+ "textures": [
+  {
+   "source": 0,
+   "sampler": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 33071
+  }
+ ],
+ "images": [
+  {
+   "uri": "Moon_1.png"
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "Moon_1.bin",
+   "byteLength": 576608
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 124068,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 124068,
+   "byteLength": 124068,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 248136,
+   "byteLength": 82712,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 330848,
+   "byteLength": 245760,
+   "target": 34963
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 10339,
+   "type": "VEC3",
+   "min": [
+    -1.0005004405975342,
+    -1.0087716579437256,
+    -1.0002907514572144
+   ],
+   "max": [
+    0.9943278431892395,
+    1.0070582628250122,
+    0.9821149706840515
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 10339,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 10339,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 61440,
+   "type": "SCALAR"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "version": 1,
+ "comment": "ステージセレクトの宇宙の色と動き。sys_StageSelectSpace が、選んでいるステージの値へゆっくり寄せる。色はリニア。mote: 0=蛍（ふわふわ漂う） 1=泡（揺れながら昇る） 2=火の粉（まっすぐ昇る）。shootingStars: 1秒あたりの流れ星。layout: 遠くの島の並びの種（ステージごとに島が組み変わる）。",
+ "worlds": [
+  {
+   "name": "夜の遺跡",
+   "stages": [
+    { "name": "静かな夜", "nebulaA": [0.26, 0.10, 0.48], "nebulaB": [0.08, 0.16, 0.48], "deep": [0.008, 0.006, 0.022], "light": [0.72, 0.78, 1.00], "accent": [0.78, 0.62, 1.00], "nebulaStrength": 1.05, "starDensity": 1.25, "mote": 0, "moteRate": 1.0, "shootingStars": 0.15, "layout": 1 },
+    { "name": "月の出", "nebulaA": [0.34, 0.18, 0.55], "nebulaB": [0.06, 0.30, 0.50], "deep": [0.007, 0.009, 0.026], "light": [0.86, 0.88, 1.00], "accent": [0.70, 0.85, 1.00], "nebulaStrength": 1.15, "starDensity": 1.45, "mote": 0, "moteRate": 1.1, "shootingStars": 0.20, "layout": 2 },
+    { "name": "妖しい森", "nebulaA": [0.45, 0.10, 0.40], "nebulaB": [0.05, 0.12, 0.40], "deep": [0.012, 0.004, 0.018], "light": [0.95, 0.74, 0.92], "accent": [1.00, 0.55, 0.90], "nebulaStrength": 1.30, "starDensity": 1.10, "mote": 0, "moteRate": 1.4, "shootingStars": 0.10, "layout": 3 },
+    { "name": "星降る夜", "nebulaA": [0.20, 0.16, 0.60], "nebulaB": [0.05, 0.40, 0.55], "deep": [0.005, 0.008, 0.028], "light": [0.80, 0.90, 1.00], "accent": [0.65, 0.90, 1.00], "nebulaStrength": 1.10, "starDensity": 2.10, "mote": 0, "moteRate": 0.8, "shootingStars": 0.90, "layout": 4 },
+    { "name": "紫の嵐", "nebulaA": [0.55, 0.12, 0.65], "nebulaB": [0.50, 0.10, 0.25], "deep": [0.014, 0.004, 0.024], "light": [1.00, 0.72, 1.00], "accent": [1.00, 0.60, 1.00], "nebulaStrength": 1.65, "starDensity": 1.30, "mote": 2, "moteRate": 1.6, "shootingStars": 0.35, "layout": 5 }
+   ]
+  },
+  {
+   "name": "海の村",
+   "stages": [
+    { "name": "夜明けの海", "nebulaA": [0.06, 0.40, 0.45], "nebulaB": [0.45, 0.20, 0.30], "deep": [0.004, 0.012, 0.020], "light": [1.00, 0.86, 0.84], "accent": [0.55, 1.00, 0.95], "nebulaStrength": 1.10, "starDensity": 1.10, "mote": 1, "moteRate": 1.0, "shootingStars": 0.12, "layout": 11 },
+    { "name": "朝もや", "nebulaA": [0.10, 0.45, 0.50], "nebulaB": [0.45, 0.35, 0.12], "deep": [0.006, 0.014, 0.020], "light": [1.00, 0.95, 0.82], "accent": [0.80, 1.00, 0.95], "nebulaStrength": 0.95, "starDensity": 0.90, "mote": 1, "moteRate": 1.2, "shootingStars": 0.08, "layout": 12 },
+    { "name": "潮風", "nebulaA": [0.05, 0.45, 0.32], "nebulaB": [0.06, 0.20, 0.55], "deep": [0.003, 0.014, 0.016], "light": [0.84, 1.00, 0.95], "accent": [0.50, 1.00, 0.80], "nebulaStrength": 1.20, "starDensity": 1.20, "mote": 1, "moteRate": 1.5, "shootingStars": 0.15, "layout": 13 },
+    { "name": "夕凪", "nebulaA": [0.08, 0.38, 0.55], "nebulaB": [0.55, 0.25, 0.08], "deep": [0.006, 0.010, 0.022], "light": [1.00, 0.82, 0.62], "accent": [1.00, 0.80, 0.50], "nebulaStrength": 1.25, "starDensity": 1.20, "mote": 1, "moteRate": 1.1, "shootingStars": 0.25, "layout": 14 },
+    { "name": "深海の光", "nebulaA": [0.04, 0.12, 0.55], "nebulaB": [0.08, 0.55, 0.38], "deep": [0.002, 0.006, 0.026], "light": [0.62, 0.92, 1.00], "accent": [0.40, 1.00, 0.85], "nebulaStrength": 1.50, "starDensity": 1.60, "mote": 1, "moteRate": 1.8, "shootingStars": 0.30, "layout": 15 }
+   ]
+  },
+  {
+   "name": "時の塔",
+   "stages": [
+    { "name": "黄昏", "nebulaA": [0.55, 0.25, 0.06], "nebulaB": [0.45, 0.10, 0.22], "deep": [0.020, 0.008, 0.010], "light": [1.00, 0.80, 0.58], "accent": [1.00, 0.72, 0.35], "nebulaStrength": 1.15, "starDensity": 1.00, "mote": 2, "moteRate": 1.0, "shootingStars": 0.15, "layout": 21 },
+    { "name": "夕焼け", "nebulaA": [0.65, 0.22, 0.04], "nebulaB": [0.30, 0.08, 0.45], "deep": [0.022, 0.006, 0.016], "light": [1.00, 0.70, 0.48], "accent": [1.00, 0.55, 0.25], "nebulaStrength": 1.35, "starDensity": 1.05, "mote": 2, "moteRate": 1.3, "shootingStars": 0.20, "layout": 22 },
+    { "name": "砂時計", "nebulaA": [0.55, 0.40, 0.10], "nebulaB": [0.06, 0.30, 0.38], "deep": [0.016, 0.012, 0.010], "light": [1.00, 0.92, 0.70], "accent": [1.00, 0.88, 0.45], "nebulaStrength": 1.10, "starDensity": 1.35, "mote": 0, "moteRate": 1.4, "shootingStars": 0.25, "layout": 23 },
+    { "name": "時のずれ", "nebulaA": [0.60, 0.08, 0.10], "nebulaB": [0.50, 0.35, 0.06], "deep": [0.024, 0.004, 0.006], "light": [1.00, 0.66, 0.60], "accent": [1.00, 0.42, 0.30], "nebulaStrength": 1.50, "starDensity": 1.20, "mote": 2, "moteRate": 1.7, "shootingStars": 0.40, "layout": 24 },
+    { "name": "時の塔", "nebulaA": [0.60, 0.50, 0.25], "nebulaB": [0.35, 0.12, 0.60], "deep": [0.014, 0.010, 0.022], "light": [1.00, 0.95, 0.85], "accent": [1.00, 0.92, 0.70], "nebulaStrength": 1.80, "starDensity": 2.00, "mote": 0, "moteRate": 1.6, "shootingStars": 0.60, "layout": 25 }
+   ]
+  }
+ ]
+}

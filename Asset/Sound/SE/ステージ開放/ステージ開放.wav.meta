@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 176478,
+        "cacheWriteStamp": 134370735437213377,
+        "path": "AssetCache/SoundCache/f249a8936691c2c8ea81dead3e2db1c7_runtime.wav",
+        "sourceBytes": 176478,
+        "sourceWriteStamp": 134370735437213377,
+        "validationDependencies": [],
+        "validationToken": "e366a071c89e4cdf",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "f249a8936691c2c8ea81dead3e2db1c7",
+    "source": "Asset/Sound/SE/ステージ開放/ステージ開放.wav",
+    "sourceBytes": 176478,
+    "sourceExists": true,
+    "sourceWriteStamp": 134370735437213377,
+    "type": "sound",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667977202971,
+        "path": "AssetCache/TextureCache/29bcfa06c1b6aa778bacec95f72dc82f_srgb.dds",
+        "sourceBytes": 5884,
+        "sourceWriteStamp": 134395245920011192,
+        "validationDependencies": [],
+        "validationToken": "913af9edeed99e2c",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "29bcfa06c1b6aa778bacec95f72dc82f",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/KeyIcon.png",
+    "sourceBytes": 5884,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245920011192,
+    "type": "texture",
+    "version": 1
+  }
+}

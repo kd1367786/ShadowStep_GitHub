@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 5592552,
+        "cacheWriteStamp": 134417676241571347,
+        "path": "AssetCache/TextureCache/fa51ce436ce8fcaea03654107b25fc2b_srgb.dds",
+        "sourceBytes": 384316,
+        "sourceWriteStamp": 134416422320657415,
+        "validationDependencies": [],
+        "validationToken": "e341c520e069e3ab",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "fa51ce436ce8fcaea03654107b25fc2b",
+    "source": "Asset/Model/MyGame/エフェクト/SpaceRocks/Foliage.png",
+    "sourceBytes": 384316,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422320657415,
+    "type": "texture",
+    "version": 1
+  }
+}

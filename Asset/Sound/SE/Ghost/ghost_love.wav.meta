@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 194084,
+        "cacheWriteStamp": 134398993047408992,
+        "path": "AssetCache/SoundCache/e8c30ebfe1921711cf2c4a891590d3ad_runtime.wav",
+        "sourceBytes": 194084,
+        "sourceWriteStamp": 134398993047408992,
+        "validationDependencies": [],
+        "validationToken": "fc4bdaace6d37e59",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "e8c30ebfe1921711cf2c4a891590d3ad",
+    "source": "Asset/Sound/SE/Ghost/ghost_love.wav",
+    "sourceBytes": 194084,
+    "sourceExists": true,
+    "sourceWriteStamp": 134398993047408992,
+    "type": "sound",
+    "version": 1
+  }
+}

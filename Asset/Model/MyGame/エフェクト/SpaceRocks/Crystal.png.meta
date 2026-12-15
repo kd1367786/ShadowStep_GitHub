@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417667828872195,
+        "path": "AssetCache/TextureCache/e52c655f4341118a19667d63af0342d0_srgb.dds",
+        "sourceBytes": 168106,
+        "sourceWriteStamp": 134416422319302632,
+        "validationDependencies": [],
+        "validationToken": "a0c68634568a6e6e",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "e52c655f4341118a19667d63af0342d0",
+    "source": "Asset/Model/MyGame/エフェクト/SpaceRocks/Crystal.png",
+    "sourceBytes": 168106,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422319302632,
+    "type": "texture",
+    "version": 1
+  }
+}

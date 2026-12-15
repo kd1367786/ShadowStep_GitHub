@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 349672,
+        "cacheWriteStamp": 134417667978247265,
+        "path": "AssetCache/TextureCache/b582155ca7f9e46c7d89d676f965de85_srgb.dds",
+        "sourceBytes": 41352,
+        "sourceWriteStamp": 134395245920834725,
+        "validationDependencies": [],
+        "validationToken": "260a143055576fe8",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "b582155ca7f9e46c7d89d676f965de85",
+    "source": "Asset/Texture/MyGame/Effect/Vfx2/MagicCircle.png",
+    "sourceBytes": 41352,
+    "sourceExists": true,
+    "sourceWriteStamp": 134395245920834725,
+    "type": "texture",
+    "version": 1
+  }
+}

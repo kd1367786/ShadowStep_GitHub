@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "source-copy": {
+        "cacheBytes": 317564,
+        "cacheWriteStamp": 134370112467246069,
+        "path": "AssetCache/SoundCache/6c8eb2233a30e54b3f6b04f05b0ae09a_runtime.wav",
+        "sourceBytes": 317564,
+        "sourceWriteStamp": 134370112467246069,
+        "validationDependencies": [],
+        "validationToken": "be3f23825d882aa8",
+        "version": 1
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "6c8eb2233a30e54b3f6b04f05b0ae09a",
+    "source": "Asset/Sound/SE/Player/gameover.wav",
+    "sourceBytes": 317564,
+    "sourceExists": true,
+    "sourceWriteStamp": 134370112467246069,
+    "type": "sound",
+    "version": 1
+  }
+}

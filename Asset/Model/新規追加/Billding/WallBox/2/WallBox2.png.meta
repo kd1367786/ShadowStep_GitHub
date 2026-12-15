@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417676209904782,
+        "path": "AssetCache/TextureCache/e638d2b5cc1b53709c210ef5dc2de5da_srgb.dds",
+        "sourceBytes": 587131,
+        "sourceWriteStamp": 134416422330175118,
+        "validationDependencies": [],
+        "validationToken": "81b5e8ee452ed2c9",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "e638d2b5cc1b53709c210ef5dc2de5da",
+    "source": "Asset/Model/新規追加/Billding/WallBox/2/WallBox2.png",
+    "sourceBytes": 587131,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422330175118,
+    "type": "texture",
+    "version": 1
+  }
+}

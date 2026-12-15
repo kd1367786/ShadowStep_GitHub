@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667962357504,
+        "path": "AssetCache/TextureCache/c705ca074a8ab936495b8dcbbf812520_srgb.dds",
+        "sourceBytes": 3808,
+        "sourceWriteStamp": 134363854608326400,
+        "validationDependencies": [],
+        "validationToken": "fab097de2e1e1296",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c705ca074a8ab936495b8dcbbf812520",
+    "source": "Asset/Texture/UI/Hud/icon_sun.png",
+    "sourceBytes": 3808,
+    "sourceExists": true,
+    "sourceWriteStamp": 134363854608326400,
+    "type": "texture",
+    "version": 1
+  }
+}

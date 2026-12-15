@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 22369748,
+        "cacheWriteStamp": 134399566546406537,
+        "path": "AssetCache/TextureCache/e859dbfb3b7354efb9a7a6992b5c909f_linear.dds",
+        "sourceBytes": 3130953,
+        "sourceWriteStamp": 134399561322011642,
+        "validationDependencies": [],
+        "validationToken": "64bc5061d42f3d94",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "e859dbfb3b7354efb9a7a6992b5c909f",
+    "source": "Asset/Live2D/Mao/Mao.2048/texture_00.png",
+    "sourceBytes": 3130953,
+    "sourceExists": true,
+    "sourceWriteStamp": 134399561322011642,
+    "type": "texture",
+    "version": 1
+  }
+}

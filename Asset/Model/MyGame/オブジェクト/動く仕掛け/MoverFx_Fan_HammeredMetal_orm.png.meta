@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 349652,
+        "cacheWriteStamp": 134417676226028832,
+        "path": "AssetCache/TextureCache/56786abd17baab84896e1dc9b8ce132c_linear.dds",
+        "sourceBytes": 98377,
+        "sourceWriteStamp": 134416422285448195,
+        "validationDependencies": [],
+        "validationToken": "469ea1a14ae231a0",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "56786abd17baab84896e1dc9b8ce132c",
+    "source": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan_HammeredMetal_orm.png",
+    "sourceBytes": 98377,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422285448195,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 349652,
+        "cacheWriteStamp": 134371087619350621,
+        "path": "AssetCache/TextureCache/f16e9c42f7c8d8d2ce212c505cacf426_linear.dds",
+        "sourceBytes": 29994,
+        "sourceWriteStamp": 134289321882907722,
+        "validationDependencies": [],
+        "validationToken": "74bf404cf7fb2d93",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "f16e9c42f7c8d8d2ce212c505cacf426",
+    "source": "Asset/Texture/MyGame/UI/Transformation/Form_Bird.png",
+    "sourceBytes": 29994,
+    "sourceExists": true,
+    "sourceWriteStamp": 134289321882907722,
+    "type": "texture",
+    "version": 1
+  }
+}

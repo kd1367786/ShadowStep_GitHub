@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134415368200017027,
+        "path": "AssetCache/TextureCache/2cad812feeca8a6d2ea8ec4c221dc519_srgb.dds",
+        "sourceBytes": 87504,
+        "sourceWriteStamp": 134272728486046137,
+        "validationDependencies": [],
+        "validationToken": "d6e2447856987f66",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "2cad812feeca8a6d2ea8ec4c221dc519",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/TempleRuin_01/3td_Concrete_mossy_01.jpg",
+    "sourceBytes": 87504,
+    "sourceExists": true,
+    "sourceWriteStamp": 134272728486046137,
+    "type": "texture",
+    "version": 1
+  }
+}

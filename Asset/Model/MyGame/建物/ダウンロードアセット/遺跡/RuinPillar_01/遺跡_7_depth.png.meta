@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417667911487962,
+        "path": "AssetCache/TextureCache/74d85482be4630638f631d679a759f48_linear.dds",
+        "sourceBytes": 324155,
+        "sourceWriteStamp": 134416422311075146,
+        "validationDependencies": [],
+        "validationToken": "1d0a13556c464c23",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417667805268854,
+        "path": "AssetCache/TextureCache/74d85482be4630638f631d679a759f48_srgb.dds",
+        "sourceBytes": 324155,
+        "sourceWriteStamp": 134416422311075146,
+        "validationDependencies": [],
+        "validationToken": "1d0a13556c464c23",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "74d85482be4630638f631d679a759f48",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/遺跡/RuinPillar_01/遺跡_7_depth.png",
+    "sourceBytes": 324155,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422311075146,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 26624,
+        "cacheWriteStamp": 134399242974269648,
+        "path": "AssetCache/TextureCache/c2155bfec0f4e193addc3fa068501749_srgb.dds",
+        "sourceBytes": 1425,
+        "sourceWriteStamp": 134399238447806753,
+        "validationDependencies": [],
+        "validationToken": "57080db840d66765",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c2155bfec0f4e193addc3fa068501749",
+    "source": "Asset/Puppet2D/Navigator/sweat.png",
+    "sourceBytes": 1425,
+    "sourceExists": true,
+    "sourceWriteStamp": 134399238447806753,
+    "type": "texture",
+    "version": 1
+  }
+}

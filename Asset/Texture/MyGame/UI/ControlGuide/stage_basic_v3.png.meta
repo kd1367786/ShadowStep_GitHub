@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 326828,
+        "cacheWriteStamp": 134338236467796913,
+        "path": "AssetCache/TextureCache/cbd18608ba7df66a5ce642469fba2a8f_srgb.dds",
+        "sourceBytes": 34712,
+        "sourceWriteStamp": 134320222141827665,
+        "validationDependencies": [],
+        "validationToken": "b72507b77df99fb9",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "cbd18608ba7df66a5ce642469fba2a8f",
+    "source": "Asset/Texture/MyGame/UI/ControlGuide/stage_basic_v3.png",
+    "sourceBytes": 34712,
+    "sourceExists": true,
+    "sourceWriteStamp": 134320222141827665,
+    "type": "texture",
+    "version": 1
+  }
+}

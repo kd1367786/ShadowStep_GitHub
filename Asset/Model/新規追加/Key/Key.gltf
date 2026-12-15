@@ -1,0 +1,188 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.1.18",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "Key4"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "Golden",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.4671960473060608,
+     0.33651819825172424,
+     0.058923352509737015,
+     1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.690034806728363,
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 3,
+     "heightScale": 0.01,
+     "maxOffset": 0.025,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Cube.009",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "count": 1228,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -0.21525825560092926,
+    -0.048705872148275375,
+    -0.5388233661651611
+   ],
+   "max": [
+    0.21297729015350342,
+    0.04587327688932419,
+    0.4728049039840698
+   ]
+  },
+  {
+   "bufferView": 1,
+   "count": 1228,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "count": 1228,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "count": 2064,
+   "componentType": 5125,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 14736,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 14736,
+   "byteLength": 14736,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 29472,
+   "byteLength": 9824,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 39296,
+   "byteLength": 8256,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "Key.bin",
+   "byteLength": 47552
+  }
+ ],
+ "images": [
+  {
+   "uri": "Key.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Key_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Key_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Key_depth.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ]
+}

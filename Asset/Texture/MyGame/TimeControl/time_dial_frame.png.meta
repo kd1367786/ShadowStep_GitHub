@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 5592552,
+        "cacheWriteStamp": 134417676696151555,
+        "path": "AssetCache/TextureCache/c302a59c5af44f701cae2c25c24cfd41_srgb.dds",
+        "sourceBytes": 273283,
+        "sourceWriteStamp": 134281364276341826,
+        "validationDependencies": [],
+        "validationToken": "40065d21b56b47b1",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "c302a59c5af44f701cae2c25c24cfd41",
+    "source": "Asset/Texture/MyGame/TimeControl/time_dial_frame.png",
+    "sourceBytes": 273283,
+    "sourceExists": true,
+    "sourceWriteStamp": 134281364276341826,
+    "type": "texture",
+    "version": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 43856,
+        "cacheWriteStamp": 134417667964269331,
+        "path": "AssetCache/TextureCache/e79c61e67060313363c84d1be5b9a67c_srgb.dds",
+        "sourceBytes": 203,
+        "sourceWriteStamp": 134369424796683662,
+        "validationDependencies": [],
+        "validationToken": "bdbfa6db360f7f2e",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "e79c61e67060313363c84d1be5b9a67c",
+    "source": "Asset/Texture/UI/Hud/v2/bar_fill.png",
+    "sourceBytes": 203,
+    "sourceExists": true,
+    "sourceWriteStamp": 134369424796683662,
+    "type": "texture",
+    "version": 1
+  }
+}

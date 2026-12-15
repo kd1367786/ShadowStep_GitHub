@@ -1,0 +1,937 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.1.18",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "CoffinB",
+   "translation": [
+    0.05365610122680664,
+    0.9944953918457031,
+    -0.018845420330762863
+   ]
+  },
+  {
+   "mesh": 1,
+   "name": "CoffinT",
+   "rotation": [
+    0.00020445836707949638,
+    0,
+    0,
+    1
+   ],
+   "translation": [
+    0.04846589267253876,
+    1.7609723806381226,
+    0.39882802963256836
+   ]
+  },
+  {
+   "name": "Trim_Body",
+   "mesh": 2
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "マテリアル",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.003199073253199458,
+     0,
+     0.007733402773737907,
+     1
+    ],
+    "metallicFactor": 0.30000001192092896,
+    "roughnessFactor": 0.20000000298023224,
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 3,
+     "heightScale": 0.01,
+     "maxOffset": 0.025,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  },
+  {
+   "doubleSided": true,
+   "name": "マテリアル.002",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1,
+     0,
+     0,
+     1
+    ],
+    "metallicFactor": 0,
+    "baseColorTexture": {
+     "index": 4
+    },
+    "metallicRoughnessTexture": {
+     "index": 5
+    }
+   },
+   "occlusionTexture": {
+    "index": 5,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 6,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 7,
+     "heightScale": 0.028,
+     "maxOffset": 0.07,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  },
+  {
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     0.766,
+     0.336,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 0.25,
+    "baseColorTexture": {
+     "index": 8
+    },
+    "metallicRoughnessTexture": {
+     "index": 9
+    }
+   },
+   "name": "GoalTrim_Gold",
+   "occlusionTexture": {
+    "index": 9,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 10,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 11,
+     "heightScale": 0.01,
+     "maxOffset": 0.025,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  },
+  {
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.55,
+     0.3,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.5
+   },
+   "emissiveFactor": [
+    0.75,
+    0.38,
+    1.0
+   ],
+   "name": "GoalTrim_Glow"
+  },
+  {
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.62,
+     0.32,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.1,
+    "baseColorTexture": {
+     "index": 12
+    },
+    "metallicRoughnessTexture": {
+     "index": 13
+    }
+   },
+   "emissiveFactor": [
+    0.85,
+    0.45,
+    1.0
+   ],
+   "name": "GoalTrim_Gem",
+   "emissiveTexture": {
+    "index": 12
+   },
+   "occlusionTexture": {
+    "index": 13,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 14,
+    "scale": 1.0
+   }
+  },
+  {
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.2,
+     0.08,
+     0.4,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.8,
+    "baseColorTexture": {
+     "index": 4
+    },
+    "metallicRoughnessTexture": {
+     "index": 5
+    }
+   },
+   "emissiveFactor": [
+    0.32,
+    0.14,
+    0.6
+   ],
+   "name": "GoalTrim_Inner",
+   "emissiveTexture": {
+    "index": 4
+   },
+   "occlusionTexture": {
+    "index": 5,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 6,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 7,
+     "heightScale": 0.028,
+     "maxOffset": 0.07,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Plane.003",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "Plane.002",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 11,
+     "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 12,
+      "NORMAL": 13,
+      "TEXCOORD_0": 14
+     },
+     "indices": 15,
+     "material": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 16,
+      "NORMAL": 17,
+      "TEXCOORD_0": 18
+     },
+     "indices": 19,
+     "material": 2
+    }
+   ]
+  },
+  {
+   "name": "Trim_Body",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 20,
+      "NORMAL": 21
+     },
+     "indices": 22,
+     "material": 3
+    },
+    {
+     "attributes": {
+      "POSITION": 23,
+      "NORMAL": 24,
+      "TEXCOORD_0": 25
+     },
+     "indices": 26,
+     "material": 2
+    },
+    {
+     "attributes": {
+      "POSITION": 27,
+      "NORMAL": 28,
+      "TEXCOORD_0": 29
+     },
+     "indices": 30,
+     "material": 5
+    }
+   ]
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "count": 72,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -1.5608381032943726,
+    -1.068101167678833,
+    -4.636704444885254
+   ],
+   "max": [
+    1.5608381032943726,
+    0.7084016799926758,
+    3.5663955211639404
+   ]
+  },
+  {
+   "bufferView": 1,
+   "count": 72,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "count": 72,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "count": 132,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "count": 173,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -1.544299602508545,
+    -0.07495224475860596,
+    -5.047422409057617
+   ],
+   "max": [
+    1.5361855030059814,
+    0.06258499622344971,
+    3.1338388919830322
+   ]
+  },
+  {
+   "bufferView": 5,
+   "count": 173,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "count": 173,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "count": 330,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "count": 12,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -0.507092297077179,
+    -0.03320586681365967,
+    -0.27254945039749146
+   ],
+   "max": [
+    0.5139749050140381,
+    -0.027666807174682617,
+    1.130458116531372
+   ]
+  },
+  {
+   "bufferView": 9,
+   "count": 12,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "count": 12,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "count": 30,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 12,
+   "count": 36,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -0.13046589493751526,
+    0.04152761772274971,
+    0.5355886816978455
+   ],
+   "max": [
+    0.12953411042690277,
+    0.33902761340141296,
+    0.7607553005218506
+   ]
+  },
+  {
+   "bufferView": 13,
+   "count": 36,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 14,
+   "count": 36,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 15,
+   "count": 36,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 16,
+   "count": 3486,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -1.6337796449661255,
+    -0.07097238302230835,
+    -5.138157367706299
+   ],
+   "max": [
+    1.6368478536605835,
+    0.10402762144804001,
+    3.225501298904419
+   ]
+  },
+  {
+   "bufferView": 17,
+   "count": 3486,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 18,
+   "count": 3486,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 19,
+   "count": 4752,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 20,
+   "count": 96,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -1.5374369057565682,
+    1.655,
+    -4.6819999999999995
+   ],
+   "max": [
+    1.6374369057565683,
+    1.705,
+    3.573
+   ]
+  },
+  {
+   "bufferView": 21,
+   "count": 96,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 22,
+   "count": 144,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 23,
+   "count": 432,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -1.5471268892288208,
+    -0.07000000029802322,
+    -4.705999851226807
+   ],
+   "max": [
+    1.6471269130706787,
+    1.6299999952316284,
+    3.5969998836517334
+   ]
+  },
+  {
+   "bufferView": 24,
+   "count": 432,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 25,
+   "count": 432,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 26,
+   "count": 648,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 27,
+   "count": 18,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -1.272462010383606,
+    0.699999988079071,
+    -4.453000068664551
+   ],
+   "max": [
+    1.3724620342254639,
+    0.699999988079071,
+    3.3399999141693115
+   ]
+  },
+  {
+   "bufferView": 28,
+   "count": 18,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 29,
+   "count": 18,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 30,
+   "count": 18,
+   "componentType": 5125,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 864,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 864,
+   "byteLength": 864,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1728,
+   "byteLength": 576,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 2304,
+   "byteLength": 528,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 2832,
+   "byteLength": 2076,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 4908,
+   "byteLength": 2076,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 6984,
+   "byteLength": 1384,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 8368,
+   "byteLength": 1320,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 9688,
+   "byteLength": 144,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 9832,
+   "byteLength": 144,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 9976,
+   "byteLength": 96,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 10072,
+   "byteLength": 120,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 10192,
+   "byteLength": 432,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 10624,
+   "byteLength": 432,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 11056,
+   "byteLength": 288,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 11344,
+   "byteLength": 144,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 11488,
+   "byteLength": 41832,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 53320,
+   "byteLength": 41832,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 95152,
+   "byteLength": 27888,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 123040,
+   "byteLength": 19008,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 142048,
+   "byteLength": 1152,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 143200,
+   "byteLength": 1152,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 144352,
+   "byteLength": 576,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 144928,
+   "byteLength": 5184,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 150112,
+   "byteLength": 5184,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 155296,
+   "byteLength": 3456,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 158752,
+   "byteLength": 2592,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 161344,
+   "byteLength": 216,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 161560,
+   "byteLength": 216,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 161776,
+   "byteLength": 144,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 161920,
+   "byteLength": 72,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "Coffin.bin",
+   "byteLength": 161992
+  }
+ ],
+ "images": [
+  {
+   "uri": "Coffin_LacquerWood.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Coffin_LacquerWood_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Coffin_LacquerWood_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Coffin_LacquerWood_depth.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Coffin_Quilt.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Coffin_Quilt_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Coffin_Quilt_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Coffin_Quilt_depth.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Coffin_HammeredMetal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Coffin_HammeredMetal_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Coffin_HammeredMetal_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Coffin_HammeredMetal_depth.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Coffin_Crystal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Coffin_Crystal_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Coffin_Crystal_normal.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  },
+  {
+   "sampler": 0,
+   "source": 4
+  },
+  {
+   "sampler": 0,
+   "source": 5
+  },
+  {
+   "sampler": 0,
+   "source": 6
+  },
+  {
+   "sampler": 0,
+   "source": 7
+  },
+  {
+   "sampler": 0,
+   "source": 8
+  },
+  {
+   "sampler": 0,
+   "source": 9
+  },
+  {
+   "sampler": 0,
+   "source": 10
+  },
+  {
+   "sampler": 0,
+   "source": 11
+  },
+  {
+   "sampler": 0,
+   "source": 12
+  },
+  {
+   "sampler": 0,
+   "source": 13
+  },
+  {
+   "sampler": 0,
+   "source": 14
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ]
+}

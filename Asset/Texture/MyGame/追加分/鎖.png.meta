@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 8386860,
+        "cacheWriteStamp": 134417676246143336,
+        "path": "AssetCache/TextureCache/0729e8609438a6df355f7a3d5b6689e2_srgb.dds",
+        "sourceBytes": 391938,
+        "sourceWriteStamp": 134328015165157532,
+        "validationDependencies": [],
+        "validationToken": "240fb2d4049b0f9c",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "0729e8609438a6df355f7a3d5b6689e2",
+    "source": "Asset/Texture/MyGame/追加分/鎖.png",
+    "sourceBytes": 391938,
+    "sourceExists": true,
+    "sourceWriteStamp": 134328015165157532,
+    "type": "texture",
+    "version": 1
+  }
+}

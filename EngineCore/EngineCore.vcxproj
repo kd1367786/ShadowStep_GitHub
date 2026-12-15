@@ -1,0 +1,958 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <Import Project="..\packages\Microsoft.Direct3D.D3D12.1.619.3\build\native\Microsoft.Direct3D.D3D12.props" Condition="Exists('..\packages\Microsoft.Direct3D.D3D12.1.619.3\build\native\Microsoft.Direct3D.D3D12.props')" />
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Scr\Framework\Shader\ShaderHotReload\ShaderHotReload.cpp" />
+    <ClCompile Include="Scr\Framework\Core\EngineEvents.cpp" />
+    <ClCompile Include="Scr\Framework\Runtime\EditorRuntimeState.cpp" />
+    <ClCompile Include="Scr\Framework\Runtime\RuntimeBlackboard.cpp" />
+    <ClCompile Include="Scr\Framework\Security\SecureCrypto.cpp" />
+    <ClCompile Include="Scr\Framework\Security\SecureStorage.cpp" />
+    <ClCompile Include="Scr\Framework\Security\ContentIntegrity.cpp" />
+    <ClCompile Include="Scr\Framework\Runtime\EditorBridge.cpp" />
+    <ClCompile Include="Scr\Editor\EditorBridgeRegistration.cpp" />
+    <ClCompile Include="Scr\Editor\RenderSettings\RenderSettingsWindow.cpp" />
+    <ClCompile Include="Scr\Framework\Environment\EnvironmentController.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Renderer\FrameRenderer.cpp" />
+    <ClCompile Include="Scr\Framework\Asset\AssetMeta.cpp" />
+    <ClCompile Include="Scr\Framework\Data\CsvDatabase.cpp" />
+    <ClCompile Include="Scr\Framework\Data\CsvTable.cpp" />
+    <ClCompile Include="Scr\Editor\AssetBrowser\AssetBrowserEditor.cpp" />
+    <ClCompile Include="Scr\Editor\CsvEditor\CsvEditor.cpp" />
+    <ClCompile Include="Scr\Editor\EditorManager.cpp" />
+    <ClCompile Include="Scr\Editor\UndoRedo\EditorUndoRedo.cpp" />
+    <ClCompile Include="Scr\Editor\FreeCamera\FreeCamera.cpp" />
+    <ClCompile Include="Scr\Framework\Input\Key.cpp" />
+    <ClCompile Include="Scr\Framework\Input\Mouse.cpp" />
+    <ClCompile Include="Scr\Framework\Input\SoftwareCursor.cpp" />
+    <ClCompile Include="Scr\Framework\Core\FrameLimiter.cpp" />
+    <ClCompile Include="Scr\Framework\Core\JobSystem.cpp" />
+    <ClCompile Include="Scr\Framework\Runtime\GamePauseState.cpp" />
+    <ClCompile Include="Scr\Framework\Runtime\RuntimeDisplaySettings.cpp" />
+    <ClCompile Include="Scr\Framework\Runtime\UserSettings.cpp" />
+    <ClCompile Include="Scr\Framework\Runtime\RuntimePlainFogSettings.cpp" />
+    <ClCompile Include="Scr\Framework\Runtime\RuntimeSeeThrough.cpp" />
+    <ClCompile Include="Scr\Framework\Environment\SolarPosition.cpp" />
+    <ClCompile Include="Scr\Framework\Environment\WeatherProfile.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\DeferredLightingShader\DeferredLightingFullscreenPass.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\SSRShader\ScreenSpaceReflectionFullscreenPass.cpp" />
+    <ClCompile Include="Scr\Framework\Debug\Win32DebugExceptionFilter.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Upscaling\TemporalJitter.cpp" />
+    <ClCompile Include="Scr\Framework\HotReload\HotReloadPluginLocator.cpp" />
+    <ClCompile Include="Scr\Framework\Platform\Win32AppWindow.cpp" />
+    <ClCompile Include="Scr\Framework\Platform\Win32FileDialog.cpp" />
+    <ClCompile Include="Scr\Framework\Platform\Win32PathUtils.cpp" />
+    <ClCompile Include="Scr\Editor\HotReload\HotReloadEditorCommon.cpp" />
+    <ClCompile Include="Scr\Editor\HotReload\HotReloadEditorSettings.cpp" />
+    <ClCompile Include="Scr\Editor\HotReload\HotReloadOperationQueue.cpp" />
+    <ClCompile Include="Scr\Editor\HotReload\ShellOpen.cpp" />
+    <ClCompile Include="Scr\Editor\HotReload\Build\PluginBuildRunner.cpp" />
+    <ClCompile Include="Scr\Editor\HotReload\Generator\GeneratorPaths.cpp" />
+    <ClCompile Include="Scr\Editor\HotReload\Generator\ManagedSources.cpp" />
+    <ClCompile Include="Scr\Editor\HotReload\Generator\SourceGenerator.cpp" />
+    <ClCompile Include="Scr\Editor\HotReload\Generator\SourceTemplates.cpp" />
+    <ClCompile Include="Scr\Editor\HotReload\VisualStudio\VsDteAutomation.cpp" />
+    <ClCompile Include="Scr\Editor\HotReload\VisualStudio\VsProjectFile.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Lighting\HdriLoader.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Lighting\IblBaker.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\RayTracing\DxrSceneRegistration.cpp" />
+    <ClCompile Include="Scr\Framework\Core\FiniteMath.cpp" />
+    <ClCompile Include="Scr\Framework\Core\Logger.cpp" />
+    <ClCompile Include="Scr\Framework\Scene\Loading\SceneAssetWarmup.cpp" />
+    <ClCompile Include="Scr\Framework\Scene\Loading\SceneTransitionIris.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Scr\Framework\Shader\ShaderHotReload\ShaderHotReload.h" />
+    <ClInclude Include="Scr\Framework\Core\EngineEvents.h" />
+    <ClInclude Include="Scr\Framework\Runtime\EditorRuntimeState.h" />
+    <ClInclude Include="Scr\Framework\Core\ProjectSettingsBridge.h" />
+    <ClInclude Include="Scr\Framework\Runtime\RuntimeBlackboard.h" />
+    <ClInclude Include="Scr\Framework\Security\SecureCrypto.h" />
+    <ClInclude Include="Scr\Framework\Security\SecureStorage.h" />
+    <ClInclude Include="Scr\Framework\Security\ProtectedValue.h" />
+    <ClInclude Include="Scr\Framework\Security\ContentIntegrity.h" />
+    <ClInclude Include="Scr\Framework\Security\ContentSigningPublicKey.inl" />
+    <ClInclude Include="Scr\Framework\Runtime\EditorBridge.h" />
+    <ClInclude Include="Scr\Editor\EditorBridgeRegistration.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Resources\TextureHitTest.h" />
+    <ClInclude Include="Scr\Framework\Core\CpuTimer.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Renderer\RenderConfig.h" />
+    <ClInclude Include="Scr\Editor\RenderSettings\RenderSettingsWindow.h" />
+    <ClInclude Include="Scr\Framework\Environment\EnvironmentController.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Renderer\FrameRenderer.h" />
+    <ClInclude Include="..\..\MyLibrary\imgui\imconfig.h" />
+    <ClInclude Include="..\..\MyLibrary\imgui\imgui.h" />
+    <ClInclude Include="..\..\MyLibrary\imgui\ImGuizmo.h" />
+    <ClInclude Include="..\..\MyLibrary\imgui\imgui_impl_dx12.h" />
+    <ClInclude Include="..\..\MyLibrary\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="..\..\MyLibrary\imgui\imgui_internal.h" />
+    <ClInclude Include="..\..\MyLibrary\imgui\imgui_stdlib.h" />
+    <ClInclude Include="..\..\MyLibrary\imgui\imstb_rectpack.h" />
+    <ClInclude Include="..\..\MyLibrary\imgui\imstb_textedit.h" />
+    <ClInclude Include="..\..\MyLibrary\imgui\imstb_truetype.h" />
+    <ClInclude Include="..\..\MyLibrary\imgui\ja_glyph_ranges.h" />
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum.hpp" />
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_all.hpp" />
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_containers.hpp" />
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_flags.hpp" />
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_format.hpp" />
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_fuse.hpp" />
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_iostream.hpp" />
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_switch.hpp" />
+    <ClInclude Include="..\..\MyLibrary\magic_enum\magic_enum_utility.hpp" />
+    <ClInclude Include="..\..\MyLibrary\tinygltf\json.hpp" />
+    <ClInclude Include="..\..\MyLibrary\tinygltf\stb_image.h" />
+    <ClInclude Include="..\..\MyLibrary\tinygltf\stb_image_write.h" />
+    <ClInclude Include="..\..\MyLibrary\tinygltf\tiny_gltf.h" />
+    <ClInclude Include="Scr\Framework\Audio\MyAudio.h" />
+    <ClInclude Include="Scr\Framework\Asset\AssetMeta.h" />
+    <ClInclude Include="Scr\Framework\Camera\Camera.h" />
+    <ClInclude Include="Scr\Framework\Core\AssetsDX12.h" />
+    <ClInclude Include="Scr\Framework\Core\EngineCoreAPI.h" />
+    <ClInclude Include="Scr\Framework\Runtime\GamePauseState.h" />
+    <ClInclude Include="Scr\Framework\Core\JobSystem.h" />
+    <ClInclude Include="Scr\Framework\Runtime\RuntimeDisplaySettings.h" />
+    <ClInclude Include="Scr\Framework\Runtime\UserSettings.h" />
+    <ClInclude Include="Scr\Framework\Runtime\RuntimePlainFogSettings.h" />
+    <ClInclude Include="Scr\Framework\Runtime\RuntimeSeeThrough.h" />
+    <ClInclude Include="Scr\Framework\Core\FactoryRegistrationKey.h" />
+    <ClInclude Include="Scr\Framework\Core\DataStorageDX12.h" />
+    <ClInclude Include="Scr\Framework\Core\Random.h" />
+    <ClInclude Include="Scr\Framework\Core\Transform.h" />
+    <ClInclude Include="Scr\Framework\Data\CsvDatabase.h" />
+    <ClInclude Include="Scr\Framework\Data\CsvTable.h" />
+    <ClInclude Include="Scr\Framework\Debug\DebugLineRenderer.h" />
+    <ClInclude Include="Scr\Editor\AssetBrowser\AssetBrowserEditor.h" />
+    <ClInclude Include="Scr\Editor\BaseEditor\BaseEditor.h" />
+    <ClInclude Include="Scr\Editor\CsvEditor\CsvEditor.h" />
+    <ClInclude Include="Scr\Editor\Editor.h" />
+    <ClInclude Include="Scr\Editor\EditorManager.h" />
+    <ClInclude Include="Scr\Editor\UndoRedo\EditorUndoRedo.h" />
+    <ClInclude Include="Scr\Editor\FreeCamera\FreeCamera.h" />
+    <ClInclude Include="Scr\Editor\GameScreen\GameScreen.h" />
+    <ClInclude Include="Scr\Editor\HotReload\HotReload.h" />
+    <ClInclude Include="Scr\Editor\WeatherHdri\WeatherHdriEditor.h" />
+    <ClInclude Include="Scr\Editor\ImGuiManager.h" />
+    <ClInclude Include="Scr\Editor\RuntimeFontManager.h" />
+    <ClInclude Include="Scr\Framework\Runtime\RuntimeFontManager.h" />
+    <ClInclude Include="Scr\Editor\Inspector\Inspector.h" />
+    <ClInclude Include="Scr\Editor\Log\Log.h" />
+    <ClInclude Include="Scr\Editor\NodeGraph\NodeGraphEditor.h" />
+    <ClInclude Include="Scr\Framework\NodeGraph\NodeGraphFunctionRegistry.h" />
+    <ClInclude Include="Scr\Framework\NodeGraph\NodeGraphSignalRegistry.h" />
+    <ClInclude Include="Scr\Framework\NodeGraph\NodeGraphTargetRegistry.h" />
+    <ClInclude Include="Scr\Framework\NodeGraph\NodeGraphNodeTypes.h" />
+    <ClInclude Include="Scr\Framework\NodeGraph\NodeGraphTypes.h" />
+    <ClInclude Include="Scr\Editor\ObjectTree\ECSObjectTree\ECSObjectTree.h" />
+    <ClInclude Include="Scr\Editor\ObjectTree\GameobjectTree\GameObjectTree.h" />
+    <ClInclude Include="Scr\Editor\SceneSwitch\SceneSwitch.h" />
+    <ClInclude Include="Scr\Editor\TransformGizmo\TransformGizmoEditor.h" />
+    <ClInclude Include="Scr\Editor\Selection\EditorSelection.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Geometry\ModelRaycast.h" />
+    <ClInclude Include="Scr\Editor\Selection\EditorTextureHitTest.h" />
+    <ClInclude Include="Scr\Framework\Debug\FPSCounter.h" />
+    <ClInclude Include="Scr\Framework\Debug\CpuScopeProfiler.h" />
+    <ClInclude Include="Scr\Framework\Debug\GpuProfiler.h" />
+    <ClInclude Include="Scr\Framework\ECS\Components\Move\TransformComponent.h" />
+    <ClInclude Include="Scr\Framework\ECS\ECSAutoRegistry.h" />
+    <ClInclude Include="Scr\Framework\ECS\ECSComponentEditorRegistry.h" />
+    <ClInclude Include="Scr\Framework\ECS\ECSComponentFactory.h" />
+    <ClInclude Include="Scr\Framework\ECS\ECSConvenience.h" />
+    <ClInclude Include="Scr\Framework\ECS\ECSObject.h" />
+    <ClInclude Include="Scr\Framework\ECS\ECSWorld.h" />
+    <ClInclude Include="Scr\Framework\ECS\Systems\Move\ParallelTransformHierarchy.h" />
+    <ClInclude Include="Scr\Framework\ECS\Systems\Move\TransformHierarchySystem.h" />
+    <ClInclude Include="Scr\Framework\Effekseer\EffekseerManagerDX12.h" />
+    <ClInclude Include="Scr\Framework\Effekseer\Effekseer_12.h" />
+    <ClInclude Include="Scr\Framework\Shader\EffectCompositeShader\EffectCompositeShader.h" />
+    <ClInclude Include="Scr\Framework\Framework.h" />
+    <ClInclude Include="Scr\Framework\Input\Key.h" />
+    <ClInclude Include="Scr\Framework\Input\Mouse.h" />
+    <ClInclude Include="Scr\Framework\Input\SoftwareCursor.h" />
+    <ClInclude Include="Scr\Framework\SaveLoad\SaveLoad.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Device\DescriptorAllocator.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Device\D3D12MeshShaderSupport.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Device\Dx12Device.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Device\Sprite2DPassTarget.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Geometry\Material.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Geometry\Mesh.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Geometry\Model.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Geometry\Polygon.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Geometry\TrailPolygon.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Pipeline\PipelineState.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Pipeline\ResourceStateUtil.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Resources\ConstantBuffer.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Resources\RenderTarget.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Resources\ShadowMap.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Resources\Texture.h" />
+    <ClInclude Include="Scr\Framework\Graphics\RayTracing\DxrReflection.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Upscaling\Fsr3FrameGenerator.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Upscaling\Fsr3Upscaler.h" />
+    <ClInclude Include="Scr\Framework\HotReload\HotReloadDllManager.h" />
+    <ClInclude Include="Scr\Framework\HotReload\HotReloadPluginAPI.h" />
+    <ClInclude Include="Scr\Framework\HotReload\HotReloadRegistrationHelpers.h" />
+    <ClInclude Include="Scr\Framework\Object\GameObject.h" />
+    <ClInclude Include="Scr\Framework\Object\GameObjectFactory.h" />
+    <ClInclude Include="Scr\Framework\Physics\BulletDebugDrawer.h" />
+    <ClInclude Include="Scr\Framework\Physics\CollisionMath.h" />
+    <ClInclude Include="Scr\Framework\Physics\ModelColliderBuilder.h" />
+    <ClInclude Include="Scr\Framework\Physics\PhysicsConfig.h" />
+    <ClInclude Include="Scr\Framework\Physics\PhysicsEasy.h" />
+    <ClInclude Include="Scr\Framework\Physics\PhysicsTypes.h" />
+    <ClInclude Include="Scr\Framework\Physics\PhysicsWorld.h" />
+    <ClInclude Include="Scr\Framework\Scene\BaseScene.h" />
+    <ClInclude Include="Scr\Framework\Scene\SceneFactory.h" />
+    <ClInclude Include="Scr\Framework\Scene\SceneId.h" />
+    <ClInclude Include="Scr\Framework\Scene\SceneManager.h" />
+    <ClInclude Include="Scr\Framework\Scene\SceneTransitionRuntimeState.h" />
+    <ClInclude Include="Scr\Framework\Shader\GTAOShader\GtaoShader.h" />
+    <ClInclude Include="Scr\Framework\Shader\GroundIndicatorShader\GroundIndicatorShader.h" />
+    <ClInclude Include="Scr\Framework\Runtime\RuntimeGroundIndicators.h" />
+    <ClInclude Include="Scr\Framework\Runtime\RuntimeShadowQuery.h" />
+    <ClInclude Include="Scr\Framework\Shader\ShadowQueryShader\ShadowQueryPass.h" />
+    <ClInclude Include="Scr\Framework\Shader\HZBOcclusionShader\HZBOcclusionBuffer.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Particles\ScreenParticleRenderer.h" />
+    <ClInclude Include="Scr\Framework\Shader\SSGIShader\SsgiShader.h" />
+    <ClInclude Include="Scr\Framework\Shader\PlainFogShader\PlainFogShader.h" />
+    <ClInclude Include="Scr\Framework\Shader\VolumetricFogShader\VolumetricFogShader.h" />
+    <ClInclude Include="Scr\Framework\Shader\TemporalAccumulationShader\TemporalAccumulationShader.h" />
+    <ClInclude Include="Scr\Framework\Shader\PostProcessShader\PostProcessShader.h" />
+    <ClInclude Include="Scr\Framework\Shader\ShaderBytecodeCache.h" />
+    <ClInclude Include="Scr\Framework\Shader\ShaderManager.h" />
+    <ClInclude Include="Scr\Framework\Shader\ShaderPhase.h" />
+    <ClInclude Include="Scr\Framework\Shader\SpriteShader\SpriteShader.h" />
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\Aura\AuraShader.h" />
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\Cartoon\CartoonShader.h" />
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\Lit\LitShader.h" />
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\Shadow\ShadowShader.h" />
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\MeshShaderPipelineUtils.h" />
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\StandardShader.h" />
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\Unlit\UnLitShader.h" />
+    <ClInclude Include="Scr\Framework\Shader\StandardShader\Velocity\VelocityShader.h" />
+    <ClInclude Include="Scr\Framework\Shader\UpscalingShader\MotionVectorsPass.h" />
+    <ClInclude Include="Scr\EngineCore\Pch.h" />
+    <ClInclude Include="Scr\Framework\Core\AppMath.h" />
+    <ClInclude Include="Scr\Framework\Core\Easing.h" />
+    <ClInclude Include="Scr\Framework\Core\FrameLimiter.h" />
+    <ClInclude Include="Scr\Framework\Environment\SolarPosition.h" />
+    <ClInclude Include="Scr\Framework\Environment\WeatherProfile.h" />
+    <ClInclude Include="Scr\Framework\Shader\DeferredLightingShader\DeferredLightingFullscreenPass.h" />
+    <ClInclude Include="Scr\Framework\Shader\SSRShader\ScreenSpaceReflectionFullscreenPass.h" />
+    <ClInclude Include="Scr\Framework\Core\StringUtil.h" />
+    <ClInclude Include="Scr\Framework\Debug\Win32DebugExceptionFilter.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Upscaling\TemporalJitter.h" />
+    <ClInclude Include="Scr\Framework\HotReload\HotReloadPluginLocator.h" />
+    <ClInclude Include="Scr\Framework\Platform\Win32AppWindow.h" />
+    <ClInclude Include="Scr\Framework\Platform\Win32FileDialog.h" />
+    <ClInclude Include="Scr\Framework\Platform\Win32PathUtils.h" />
+    <ClInclude Include="Scr\Editor\HotReload\HotReloadEditorCommon.h" />
+    <ClInclude Include="Scr\Editor\HotReload\HotReloadEditorSettings.h" />
+    <ClInclude Include="Scr\Editor\HotReload\HotReloadOperationQueue.h" />
+    <ClInclude Include="Scr\Editor\HotReload\ShellOpen.h" />
+    <ClInclude Include="Scr\Editor\HotReload\Build\PluginBuildRunner.h" />
+    <ClInclude Include="Scr\Editor\HotReload\Generator\GeneratorPaths.h" />
+    <ClInclude Include="Scr\Editor\HotReload\Generator\ManagedSources.h" />
+    <ClInclude Include="Scr\Editor\HotReload\Generator\SourceGenerator.h" />
+    <ClInclude Include="Scr\Editor\HotReload\Generator\SourceTemplates.h" />
+    <ClInclude Include="Scr\Editor\HotReload\VisualStudio\VsDteAutomation.h" />
+    <ClInclude Include="Scr\Editor\HotReload\VisualStudio\VsProjectFile.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Lighting\HdriLoader.h" />
+    <ClInclude Include="Scr\Framework\Graphics\Lighting\IblBaker.h" />
+    <ClInclude Include="Scr\Framework\Graphics\RayTracing\DxrSceneRegistration.h" />
+    <ClInclude Include="Scr\Framework\Core\FiniteMath.h" />
+    <ClInclude Include="Scr\Framework\Core\Logger.h" />
+    <ClInclude Include="Scr\Framework\Core\ExceptionDiagnostics.h" />
+    <ClInclude Include="Scr\Framework\Scene\Loading\SceneAssetWarmup.h" />
+    <ClInclude Include="Scr\Framework\Scene\Loading\SceneTransitionIris.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui.cpp" />
+    <ClCompile Include="..\..\MyLibrary\imgui\ImGuizmo.cpp" />
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui_demo.cpp" />
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui_draw.cpp" />
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui_impl_dx12.cpp" />
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui_impl_win32.cpp" />
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui_stdlib.cpp" />
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui_tables.cpp" />
+    <ClCompile Include="..\..\MyLibrary\imgui\imgui_widgets.cpp" />
+    <ClCompile Include="..\..\MyLibrary\tinygltf\TinyGltfmpl.cpp" />
+    <ClCompile Include="Scr\Framework\Audio\MyAudio.cpp" />
+    <ClCompile Include="Scr\Framework\Camera\Camera.cpp" />
+    <ClCompile Include="Scr\Framework\Debug\DebugLineRenderer.cpp" />
+    <ClCompile Include="Scr\Editor\GameScreen\GameScreen.cpp" />
+    <ClCompile Include="Scr\Editor\TransformGizmo\TransformGizmoEditor.cpp" />
+    <ClCompile Include="Scr\Editor\HotReload\HotReload.cpp" />
+    <ClCompile Include="Scr\Editor\WeatherHdri\WeatherHdriEditor.cpp" />
+    <ClCompile Include="Scr\Editor\ImGuiManager.cpp" />
+    <ClCompile Include="Scr\Framework\Runtime\RuntimeFontManager.cpp" />
+    <ClCompile Include="Scr\Editor\Inspector\Inspector.cpp" />
+    <ClCompile Include="Scr\Editor\Log\Log.cpp" />
+    <ClCompile Include="Scr\Editor\NodeGraph\NodeGraphEditor.cpp" />
+    <ClCompile Include="Scr\Framework\NodeGraph\NodeGraphFunctionRegistry.cpp" />
+    <ClCompile Include="Scr\Framework\NodeGraph\NodeGraphSignalRegistry.cpp" />
+    <ClCompile Include="Scr\Framework\NodeGraph\NodeGraphTargetRegistry.cpp" />
+    <ClCompile Include="Scr\Framework\NodeGraph\NodeGraphNodeTypes.cpp" />
+    <ClCompile Include="Scr\Framework\NodeGraph\NodeGraphTypes.cpp" />
+    <ClCompile Include="Scr\Editor\ObjectTree\ECSObjectTree\ECSObjectTree.cpp" />
+    <ClCompile Include="Scr\Editor\ObjectTree\GameobjectTree\GameObjectTree.cpp" />
+    <ClCompile Include="Scr\Editor\SceneSwitch\SceneSwitch.cpp" />
+    <ClCompile Include="Scr\Editor\Selection\EditorSelection.cpp" />
+    <ClCompile Include="Scr\Framework\Debug\FPSCounter.cpp" />
+    <ClCompile Include="Scr\Framework\Debug\CpuScopeProfiler.cpp" />
+    <ClCompile Include="Scr\Framework\Debug\GpuProfiler.cpp" />
+    <ClCompile Include="Scr\Framework\ECS\AutoInstallers\DefaultECSInstallers.cpp" />
+    <ClCompile Include="Scr\Framework\Effekseer\EffekseerManagerDX12.cpp" />
+    <ClCompile Include="Scr\Framework\Effekseer\Effekseer_12.cpp" />
+    <ClCompile Include="Scr\Framework\SaveLoad\SaveLoad.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Device\DescriptorAllocator.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Device\Dx12Device.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Device\Sprite2DPassTarget.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Geometry\Mesh.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Geometry\Model.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Geometry\Polygon.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Geometry\TrailPolygon.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Pipeline\PipelineState.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Resources\RenderTarget.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Resources\ShadowMap.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Resources\Texture.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\RayTracing\DxrReflection.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Upscaling\Fsr3FrameGenerator.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Upscaling\Fsr3Upscaler.cpp" />
+    <ClCompile Include="Scr\Framework\HotReload\HotReloadDllManager.cpp" />
+    <ClCompile Include="Scr\Framework\Object\GameObject.cpp" />
+    <ClCompile Include="Scr\Framework\Object\GameObjectFactory.cpp" />
+    <ClCompile Include="Scr\Framework\Physics\BulletDebugDrawer.cpp" />
+    <ClCompile Include="Scr\Framework\Physics\ModelColliderBuilder.cpp" />
+    <ClCompile Include="Scr\Framework\Physics\PhysicsWorld.cpp" />
+    <ClCompile Include="Scr\Framework\Scene\BaseScene.cpp" />
+    <ClCompile Include="Scr\Framework\Scene\SceneFactory.cpp" />
+    <ClCompile Include="Scr\Framework\Scene\SceneManager.cpp" />
+    <ClCompile Include="Scr\Framework\Scene\SceneTransitionRuntimeState.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\EffectCompositeShader\EffectCompositeShader.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\GTAOShader\GtaoShader.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\GroundIndicatorShader\GroundIndicatorShader.cpp" />
+    <ClCompile Include="Scr\Framework\Runtime\RuntimeGroundIndicators.cpp" />
+    <ClCompile Include="Scr\Framework\Runtime\RuntimeShadowQuery.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\ShadowQueryShader\ShadowQueryPass.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\HZBOcclusionShader\HZBOcclusionBuffer.cpp" />
+    <ClCompile Include="Scr\Framework\Graphics\Particles\ScreenParticleRenderer.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\SSGIShader\SsgiShader.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\VolumetricFogShader\VolumetricFogShader.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\PlainFogShader\PlainFogShader.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\TemporalAccumulationShader\TemporalAccumulationShader.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\PostProcessShader\PostProcessShader.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\ShaderManager.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\SpriteShader\SpriteShader.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\Aura\AuraShader.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\Cartoon\CartoonShader.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\Lit\LitShader.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\Shadow\ShadowShader.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\StandardShader.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\StandardShader_SkyBodies.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\Unlit\UnLitShader.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\StandardShader\Velocity\VelocityShader.cpp" />
+    <ClCompile Include="Scr\Framework\Shader\UpscalingShader\MotionVectorsPass.cpp" />
+    <ClCompile Include="Scr\EngineCore\dllmain.cpp" />
+    <ClCompile Include="Scr\EngineCore\Pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile>Pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>$(IntDir)$(TargetName).pch</PrecompiledHeaderOutputFile>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Scr\Framework\Shader\EffectCompositeShader\EffectComposite_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\GTAOShader\GTAO_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\GTAOShader\GTAO_Raw_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\GTAOShader\GTAO_Composite_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\GroundIndicatorShader\GroundIndicator_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\ShadowQueryShader\ShadowQuery_CS.hlsl" />
+    <None Include="Scr\Framework\Shader\DeferredLightingShader\DeferredShadowSampling.hlsli" />
+    <None Include="Scr\Framework\Shader\HZBOcclusionShader\HZB_Build_CS.hlsl" />
+    <None Include="Scr\Framework\Shader\ParticleShader\ScreenParticle.hlsl" />
+    <None Include="Scr\Framework\Shader\ParticleShader\WorldParticle.hlsl" />
+    <None Include="Scr\Framework\Shader\ParticleShader\ParticleCommon.hlsli" />
+    <None Include="Scr\Framework\Shader\SSGIShader\SSGI_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\SSGIShader\SSGI_Raw_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\SSGIShader\SSGI_Composite_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\SSRShader\SSR_Composite_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\DXRReflectionShader\DxrReflection.hlsl" />
+    <None Include="Scr\Framework\Shader\DXRReflectionShader\DxrReflectionInline_CS.hlsl" />
+    <None Include="Scr\Framework\Shader\DXRReflectionShader\DXRReflectionComposite_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\VolumetricFogShader\VolumetricFog_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\VolumetricFogShader\SunGlare_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\MeshShader\MeshletCulling_AS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_GBuffer_EarlyDepth_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_EarlyDepth_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_DeferredGBuffer_EarlyDepth_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\LitVaryings.hlsli" />
+    <None Include="Scr\Framework\Shader\PlainFogShader\PlainFog_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\TemporalAccumulationShader\TemporalAccumulation_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\TemporalAccumulationShader\TemporalDepthCopy_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\inc_ShaderHeader.hlsli" />
+    <None Include="Scr\Framework\Shader\StandardShader\MeshShader\MeshShaderTypes.hlsli" />
+    <None Include="Scr\Framework\Shader\StandardShader\MeshShader\MeshShaderCulling.hlsli" />
+    <None Include="Scr\Framework\Shader\StandardShader\MeshShader\MeshShaderVertexFetch.hlsli" />
+    <None Include="Scr\Framework\Shader\StandardShader\MeshShader\MeshletCommon.hlsli" />
+    <None Include="Scr\Framework\Shader\DeferredLightingShader\DeferredLighting_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Aura\Aura_VS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Aura\Aura_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Cartoon\Cartoon_Outline_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Cartoon\Cartoon_Outline_VS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Cartoon\Cartoon_MS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_DeferredGBuffer_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_GBuffer_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_MS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Shadow\Shadow_MS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Shadow\Shadow_DepthOnly_MS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Unlit\UnLit_MS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Velocity\Velocity_MS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Skybox\Skybox_PS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Skybox\Skybox_VS.hlsl" />
+    <None Include="Scr\Framework\Shader\StandardShader\Skybox\SkyBody.hlsl" />
+    <None Include="Scr\Framework\Shader\DebugLineShader\DebugLine_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\DebugLineShader\DebugLine_VS.shaderInc" />
+    <None Include="Scr\Framework\Shader\PostProcessShader\BloomAdd_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\PostProcessShader\BloomBlur_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\PostProcessShader\BloomCombine_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\PostProcessShader\BloomDownsample_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\PostProcessShader\BloomExtract_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\PostProcessShader\Copy_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\PostProcessShader\HDR10_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\PostProcessShader\PostProcess_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\PostProcessShader\PostProcess_VS.shaderInc" />
+    <None Include="Scr\Framework\Shader\SpriteShader\Sprite_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\SpriteShader\Sprite_VS.shaderInc" />
+    <None Include="Scr\Framework\Shader\StandardShader\Cartoon\Cartoon_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\StandardShader\Cartoon\Cartoon_VS.shaderInc" />
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\StandardShader\Lit\Lit_VS.shaderInc" />
+    <None Include="Scr\Framework\Shader\StandardShader\Shadow\Shadow_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\StandardShader\Shadow\Shadow_VS.shaderInc" />
+    <None Include="Scr\Framework\Shader\StandardShader\Unlit\UnLit_BrightMask_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\StandardShader\Unlit\UnLit_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\StandardShader\Unlit\UnLit_VS.shaderInc" />
+    <None Include="Scr\Framework\Shader\StandardShader\Velocity\Velocity_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\StandardShader\Velocity\Velocity_VS.shaderInc" />
+    <None Include="Scr\Framework\Shader\UpscalingShader\MotionVectors_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\UpscalingShader\MotionVectors_VS.shaderInc" />
+    <None Include="Scr\Framework\Shader\UpscalingShader\SpatialUpscale_PS.shaderInc" />
+    <None Include="Scr\Framework\Shader\UpscalingShader\SpatialUpscale_VS.shaderInc" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Scr\Framework\Shader\DebugLineShader\DebugLine_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\DebugLineShader\DebugLine_VS.hlsl">
+      <ShaderType>Vertex</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\BloomAdd_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\BloomDownsample_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\Copy_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\HDR10_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\BloomBlur_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\BloomCombine_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\BloomExtract_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\PostProcess_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\PostProcessShader\PostProcess_VS.hlsl">
+      <ShaderType>Vertex</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\SpriteShader\Sprite_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\SpriteShader\Sprite_VS.hlsl">
+      <ShaderType>Vertex</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Cartoon\Cartoon_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Cartoon\Cartoon_VS.hlsl">
+      <ShaderType>Vertex</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Lit\Lit_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Lit\Lit_VS.hlsl">
+      <ShaderType>Vertex</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Shadow\Shadow_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Shadow\Shadow_VS.hlsl">
+      <ShaderType>Vertex</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Unlit\UnLit_BrightMask_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Unlit\UnLit_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Unlit\UnLit_VS.hlsl">
+      <ShaderType>Vertex</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Velocity\Velocity_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\StandardShader\Velocity\Velocity_VS.hlsl">
+      <ShaderType>Vertex</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\UpscalingShader\MotionVectors_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\UpscalingShader\MotionVectors_VS.hlsl">
+      <ShaderType>Vertex</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\UpscalingShader\SpatialUpscale_PS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Scr\Framework\Shader\UpscalingShader\SpatialUpscale_VS.hlsl">
+      <ShaderType>Vertex</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Scr\Framework\Core\AssetsDX12.cpp" />
+    <ClCompile Include="Scr\Framework\ECS\ECSComponentFactory.cpp" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+    <EnableNativePackageReferenceSupport>true</EnableNativePackageReferenceSupport>
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{e20f0fdd-073c-4f8e-8378-b80e4479631f}</ProjectGuid>
+    <RootNamespace>EngineCore</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(MSBuildThisFileDirectory)D3D12AgilitySdk.props" />
+  <PropertyGroup Label="D3D12AgilitySdk">
+    <RestoreProjectStyle>PackageReference</RestoreProjectStyle>
+    <D3D12AgilitySdkPackageVersion>1.619.3</D3D12AgilitySdkPackageVersion>
+    <D3D12AgilitySdkRuntimeVersion>619</D3D12AgilitySdkRuntimeVersion>
+    <D3D12AgilitySdkRoot Condition="'$(PkgMicrosoft_Direct3D_D3D12)' != '' and Exists('$(PkgMicrosoft_Direct3D_D3D12)\build\native\include\d3d12.h')">$(PkgMicrosoft_Direct3D_D3D12)</D3D12AgilitySdkRoot>
+    <D3D12AgilitySdkRoot Condition="'$(D3D12AgilitySdkRoot)' == '' and Exists('$(SolutionDir)packages\Microsoft.Direct3D.D3D12.$(D3D12AgilitySdkPackageVersion)\build\native\include\d3d12.h')">$(SolutionDir)packages\Microsoft.Direct3D.D3D12.$(D3D12AgilitySdkPackageVersion)</D3D12AgilitySdkRoot>
+    <D3D12AgilitySdkRoot Condition="'$(D3D12AgilitySdkRoot)' == '' and Exists('$(ProjectDir)..\packages\Microsoft.Direct3D.D3D12.$(D3D12AgilitySdkPackageVersion)\build\native\include\d3d12.h')">$(ProjectDir)..\packages\Microsoft.Direct3D.D3D12.$(D3D12AgilitySdkPackageVersion)</D3D12AgilitySdkRoot>
+    <D3D12AgilitySdkRoot Condition="'$(D3D12AgilitySdkRoot)' == '' and '$(NuGetPackageRoot)' != '' and Exists('$(NuGetPackageRoot)microsoft.direct3d.d3d12\$(D3D12AgilitySdkPackageVersion)\build\native\include\d3d12.h')">$(NuGetPackageRoot)microsoft.direct3d.d3d12\$(D3D12AgilitySdkPackageVersion)</D3D12AgilitySdkRoot>
+    <D3D12AgilitySdkRoot Condition="'$(D3D12AgilitySdkRoot)' == '' and Exists('$(UserProfile)\.nuget\packages\microsoft.direct3d.d3d12\$(D3D12AgilitySdkPackageVersion)\build\native\include\d3d12.h')">$(UserProfile)\.nuget\packages\microsoft.direct3d.d3d12\$(D3D12AgilitySdkPackageVersion)</D3D12AgilitySdkRoot>
+    <D3D12AgilitySdkRoot Condition="'$(D3D12AgilitySdkRoot)' == '' and Exists('$(SolutionDir)1.619.3\build\native\include\d3d12.h')">$(SolutionDir)1.619.3</D3D12AgilitySdkRoot>
+    <D3D12AgilitySdkRoot Condition="'$(D3D12AgilitySdkRoot)' == '' and Exists('$(SolutionDir)..\1.619.3\build\native\include\d3d12.h')">$(SolutionDir)..\1.619.3</D3D12AgilitySdkRoot>
+    <D3D12AgilitySdkIncludeDir Condition="'$(D3D12AgilitySdkRoot)' != ''">$(D3D12AgilitySdkRoot)\build\native\include</D3D12AgilitySdkIncludeDir>
+    <D3D12AgilitySdkBinDir Condition="'$(D3D12AgilitySdkRoot)' != ''">$(D3D12AgilitySdkRoot)\build\native\bin\$(Platform)</D3D12AgilitySdkBinDir>
+    <D3D12AgilitySdkHeadersAvailable Condition="'$(D3D12AgilitySdkIncludeDir)' != '' and Exists('$(D3D12AgilitySdkIncludeDir)\d3d12.h')">true</D3D12AgilitySdkHeadersAvailable>
+    <D3D12AgilitySdkHeadersAvailable Condition="'$(D3D12AgilitySdkHeadersAvailable)' == ''">false</D3D12AgilitySdkHeadersAvailable>
+    <EngineCoreMeshShaderDefinitions Condition="'$(D3D12AgilitySdkHeadersAvailable)' == 'true'">ENGINECORE_HAS_MESH_SHADER_API=1;ENGINECORE_D3D12_AGILITY_SDK_VERSION=$(D3D12AgilitySdkRuntimeVersion);</EngineCoreMeshShaderDefinitions>
+    <EngineCoreMeshShaderDefinitions Condition="'$(D3D12AgilitySdkHeadersAvailable)' != 'true'">ENGINECORE_HAS_MESH_SHADER_API=0;ENGINECORE_D3D12_AGILITY_SDK_VERSION=0;</EngineCoreMeshShaderDefinitions>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(SolutionDir)' == '' or '$(SolutionDir)' == '*Undefined*'">
+    <SolutionDir>$(ProjectDir)..\</SolutionDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(SolutionDir)x64\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)obj\$(Platform)\$(Configuration)\</IntDir>
+    <TargetName>EngineCore</TargetName>
+    <ImportLibrary>$(SolutionDir)x64\$(Configuration)\EngineCore.lib</ImportLibrary>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(SolutionDir)x64\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)obj\$(Platform)\$(Configuration)\</IntDir>
+    <TargetName>EngineCore</TargetName>
+    <ImportLibrary>$(SolutionDir)x64\$(Configuration)\EngineCore.lib</ImportLibrary>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>IMGUI_API=__declspec(dllexport);IMGUI_IMPL_API=__declspec(dllexport);WIN32;_DEBUG;ENGINECORE_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>Pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>$(IntDir)$(TargetName).pch</PrecompiledHeaderOutputFile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalDependencies>ffx_backend_dx12_x64.lib;ffx_fsr3upscaler_x64.lib;ffx_fsr3_x64.lib;ffx_opticalflow_x64.lib;ffx_frameinterpolation_x64.lib;ffx_spd_x64.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>IMGUI_API=__declspec(dllexport);IMGUI_IMPL_API=__declspec(dllexport);WIN32;NDEBUG;ENGINECORE_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>Pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>$(IntDir)$(TargetName).pch</PrecompiledHeaderOutputFile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>IMGUI_API=__declspec(dllexport);IMGUI_IMPL_API=__declspec(dllexport);_DEBUG;ENGINECORE_EXPORTS;$(EngineCoreMeshShaderDefinitions)_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>Pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>$(IntDir)$(TargetName).pch</PrecompiledHeaderOutputFile>
+      <AdditionalIncludeDirectories>$(D3D12AgilitySdkIncludeDir);$(SolutionDir)..\MyLibrary\DirectXShaderCompiler\include;..\;$(SolutionDir)..\MyLibrary\FSR\include;$(SolutionDir)..\MyLibrary\Streamline\include;$(SolutionDir)..\MyLibrary\magic_enum;$(SolutionDir)..\MyLibrary\Effekseer\Inc;$(SolutionDir)..\MyLibrary\imgui;$(SolutionDir)..\MyLibrary\tinygltf;$(SolutionDir)..\MyLibrary\DirectXTex\DirectXTex;$(SolutionDir)..\MyLibrary\DirectXTK12\Inc;$(SolutionDir)..\MyLibrary\Bullet\bullet\src;$(ProjectDir)Scr;$(ProjectDir)Scr\EngineCore;$(SolutionDir).;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ForcedIncludeFiles>Pch.h;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalLibraryDirectories>$(SolutionDir)..\MyLibrary\FSR\lib\$(Configuration);$(SolutionDir)..\MyLibrary\Streamline\lib\$(Platform);$(SolutionDir)..\MyLibrary\Effekseer\Lib\$(Platform)\$(Configuration);$(SolutionDir)..\MyLibrary\DirectXTex\Lib\$(Platform)\$(Configuration);$(SolutionDir)..\MyLibrary\DirectXTK12\Lib\$(Platform)\$(Configuration);$(SolutionDir)..\MyLibrary\Bullet\Bullet3Common\$(Configuration);$(SolutionDir)..\MyLibrary\Bullet\BulletCollision\$(Configuration);$(SolutionDir)..\MyLibrary\Bullet\BulletDynamics\$(Configuration);$(SolutionDir)..\MyLibrary\Bullet\BulletInverseDynamics\$(Configuration);$(SolutionDir)..\MyLibrary\Bullet\BulletSoftBody\$(Configuration);$(SolutionDir)..\MyLibrary\Bullet\LinearMath\$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>ffx_backend_dx12_x64d.lib;ffx_fsr3upscaler_x64d.lib;ffx_fsr3_x64d.lib;ffx_opticalflow_x64d.lib;ffx_frameinterpolation_x64d.lib;ffx_spd_x64d.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <FxCompile>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>IMGUI_API=__declspec(dllexport);IMGUI_IMPL_API=__declspec(dllexport);_DEBUG;DEBUG;ENGINECORE_RELEASE_EDITOR=1;PROJECT1_RELEASE_DIRECT_DEBUG_LIKE=1;ENGINECORE_EXPORTS;$(EngineCoreMeshShaderDefinitions)_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>Pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>$(IntDir)$(TargetName).pch</PrecompiledHeaderOutputFile>
+      <AdditionalIncludeDirectories>$(D3D12AgilitySdkIncludeDir);$(SolutionDir)..\MyLibrary\DirectXShaderCompiler\include;..\;$(SolutionDir)..\MyLibrary\FSR\include;$(SolutionDir)..\MyLibrary\Streamline\include;$(SolutionDir)..\MyLibrary\magic_enum;$(SolutionDir)..\MyLibrary\Effekseer\Inc;$(SolutionDir)..\MyLibrary\imgui;$(SolutionDir)..\MyLibrary\tinygltf;$(SolutionDir)..\MyLibrary\DirectXTex\DirectXTex;$(SolutionDir)..\MyLibrary\DirectXTK12\Inc;$(SolutionDir)..\MyLibrary\Bullet\bullet\src;$(ProjectDir)Scr;$(ProjectDir)Scr\EngineCore;$(SolutionDir).;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ForcedIncludeFiles>Pch.h;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <OmitFramePointers>false</OmitFramePointers>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <Optimization>MaxSpeed</Optimization>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <SupportJustMyCode>false</SupportJustMyCode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalLibraryDirectories>$(SolutionDir)..\MyLibrary\FSR\lib\Debug;$(SolutionDir)..\MyLibrary\Streamline\lib\$(Platform);$(SolutionDir)..\MyLibrary\Effekseer\Lib\$(Platform)\Debug;$(SolutionDir)..\MyLibrary\DirectXTex\Lib\$(Platform)\Debug;$(SolutionDir)..\MyLibrary\DirectXTK12\Lib\$(Platform)\Debug;$(SolutionDir)..\MyLibrary\Bullet\Bullet3Common\Debug;$(SolutionDir)..\MyLibrary\Bullet\BulletCollision\Debug;$(SolutionDir)..\MyLibrary\Bullet\BulletDynamics\Debug;$(SolutionDir)..\MyLibrary\Bullet\BulletInverseDynamics\Debug;$(SolutionDir)..\MyLibrary\Bullet\BulletSoftBody\Debug;$(SolutionDir)..\MyLibrary\Bullet\LinearMath\Debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>ffx_backend_dx12_x64d.lib;ffx_fsr3upscaler_x64d.lib;ffx_fsr3_x64d.lib;ffx_opticalflow_x64d.lib;ffx_frameinterpolation_x64d.lib;ffx_spd_x64d.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <FxCompile>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>
+      </ObjectFileOutput>
+      <HeaderFileOutput>%(RelativeDir)\%(Filename).shaderInc</HeaderFileOutput>
+      <VariableName>compiledBuffer</VariableName>
+      <EnableDebuggingInformation>true</EnableDebuggingInformation>
+    </FxCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <None Include="Scr\Editor\HotReload\Generator\Templates\EcsComponent\EcsComponent.cpp.tmpl" />
+    <None Include="Scr\Editor\HotReload\Generator\Templates\EcsComponent\EcsComponent.h.tmpl" />
+    <None Include="Scr\Editor\HotReload\Generator\Templates\EcsInstaller\EcsInstaller.cpp.tmpl" />
+    <None Include="Scr\Editor\HotReload\Generator\Templates\EcsInstaller\EcsInstaller.h.tmpl" />
+    <None Include="Scr\Editor\HotReload\Generator\Templates\EcsSystem\EcsSystem.cpp.tmpl" />
+    <None Include="Scr\Editor\HotReload\Generator\Templates\EcsSystem\EcsSystem.h.tmpl" />
+    <None Include="Scr\Editor\HotReload\Generator\Templates\PluginCommandOnly\PluginCommandOnly.cpp.tmpl" />
+    <None Include="Scr\Editor\HotReload\Generator\Templates\PluginCommandOnly\PluginCommandOnly.h.tmpl" />
+    <None Include="Scr\Editor\HotReload\Generator\Templates\PluginGameObject\PluginGameObject.cpp.tmpl" />
+    <None Include="Scr\Editor\HotReload\Generator\Templates\PluginGameObject\PluginGameObject.h.tmpl" />
+    <None Include="Scr\Editor\HotReload\Generator\Templates\PluginScene\PluginScene.cpp.tmpl" />
+    <None Include="Scr\Editor\HotReload\Generator\Templates\PluginScene\PluginScene.h.tmpl" />
+    <None Include="Scr\Editor\HotReload\Generator\Templates\README.md" />
+    <None Include="Scr\Editor\HotReload\Generator\Templates\SceneJson\SceneJson.json.tmpl" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="..\packages\Microsoft.Direct3D.D3D12.1.619.3\build\native\Microsoft.Direct3D.D3D12.targets" Condition="Exists('..\packages\Microsoft.Direct3D.D3D12.1.619.3\build\native\Microsoft.Direct3D.D3D12.targets')" />
+  </ImportGroup>
+  <ItemGroup>
+    <ClInclude Include="Scr\Framework\HotReload\HotReloadPluginGameObject.h" />
+    <ClInclude Include="Scr\Framework\Core\Utf8StringUtil.h" />
+    <ClInclude Include="Scr\Framework\Shader\SpriteShader\Sprite2DCanvas.h" />
+    <None Include="Scr\Editor\HotReload\Generator\Templates\Examples\HotReloadPlugin_GameObjectSample.cpp" />
+  </ItemGroup>
+  <Target Name="ReportD3D12AgilitySdkPackageStatus" BeforeTargets="ClCompile" Condition="'$(Platform)' == 'x64'">
+    <Message Text="[MeshShader] Microsoft.Direct3D.D3D12 $(D3D12AgilitySdkPackageVersion) found: $(D3D12AgilitySdkRoot)" Importance="High" Condition="'$(D3D12AgilitySdkHeadersAvailable)' == 'true'" />
+    <Message Text="[MeshShader] Mesh Shader compile path enabled. Include=$(D3D12AgilitySdkIncludeDir) Bin=$(D3D12AgilitySdkBinDir)" Importance="High" Condition="'$(D3D12AgilitySdkHeadersAvailable)' == 'true'" />
+    <Message Text="[MeshShader] Microsoft.Direct3D.D3D12 $(D3D12AgilitySdkPackageVersion) was not found. Build continues with safe indexed fallback. Restore NuGet packages or unzip 1.619.3.zip to the solution root, then rebuild EngineCore." Importance="High" Condition="'$(D3D12AgilitySdkHeadersAvailable)' != 'true'" />
+  </Target>
+  <Target Name="CopyD3D12AgilitySdkBinaries" AfterTargets="Build" Condition="'$(Platform)' == 'x64' and '$(D3D12AgilitySdkHeadersAvailable)' == 'true' and '$(D3D12AgilitySdkBinDir)' != '' and Exists('$(D3D12AgilitySdkBinDir)\D3D12Core.dll')">
+    <MakeDir Directories="$(OutDir)D3D12" />
+    <ItemGroup>
+      <D3D12AgilitySdkRuntime Include="$(D3D12AgilitySdkBinDir)\D3D12Core.dll" />
+      <D3D12AgilitySdkRuntime Include="$(D3D12AgilitySdkBinDir)\d3d12SDKLayers.dll" Condition="Exists('$(D3D12AgilitySdkBinDir)\d3d12SDKLayers.dll')" />
+    </ItemGroup>
+    <Copy SourceFiles="@(D3D12AgilitySdkRuntime)" DestinationFolder="$(OutDir)D3D12" SkipUnchangedFiles="true" />
+  </Target>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <Message Text="[MeshShader] Local packages folder does not contain Microsoft.Direct3D.D3D12 $(D3D12AgilitySdkPackageVersion), but global NuGet/cache fallback will be used when available." Importance="High" Condition="'$(D3D12AgilitySdkHeadersAvailable)' != 'true'" />
+  </Target>
+</Project>

@@ -1,0 +1,312 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_decor_light_meshes.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "Decor_Crystal",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Decor_Crystal",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 1
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "DL_CrystalGlow",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.55,
+     0.8,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.15,
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "emissiveFactor": [
+    1.0,
+    2.6,
+    4.6
+   ],
+   "emissiveTexture": {
+    "index": 0
+   },
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   }
+  },
+  {
+   "name": "DL_Stone",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.36,
+     0.34,
+     0.31,
+     1.0
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.92,
+    "baseColorTexture": {
+     "index": 3
+    },
+    "metallicRoughnessTexture": {
+     "index": 4
+    }
+   },
+   "occlusionTexture": {
+    "index": 4,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 5,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 6,
+     "heightScale": 0.02,
+     "maxOffset": 0.05,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "Decor_Crystal.bin",
+   "byteLength": 15984
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 4320,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 4320,
+   "byteLength": 4320,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 8640,
+   "byteLength": 2880,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 11520,
+   "byteLength": 1440,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 12960,
+   "byteLength": 1008,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 13968,
+   "byteLength": 1008,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 14976,
+   "byteLength": 672,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 15648,
+   "byteLength": 336,
+   "target": 34963
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "count": 360,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -0.40314728021621704,
+    0.01924785040318966,
+    -0.4230949580669403
+   ],
+   "max": [
+    0.476169615983963,
+    1.0984808206558228,
+    0.25530412793159485
+   ]
+  },
+  {
+   "bufferView": 1,
+   "count": 360,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "count": 360,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "count": 360,
+   "componentType": 5125,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "count": 84,
+   "componentType": 5126,
+   "type": "VEC3",
+   "min": [
+    -0.29668495059013367,
+    0.0,
+    -0.29914310574531555
+   ],
+   "max": [
+    0.2866009473800659,
+    0.10000000149011612,
+    0.27934980392456055
+   ]
+  },
+  {
+   "bufferView": 5,
+   "count": 84,
+   "componentType": 5126,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "count": 84,
+   "componentType": 5126,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "count": 84,
+   "componentType": 5125,
+   "type": "SCALAR"
+  }
+ ],
+ "images": [
+  {
+   "uri": "Decor_Crystal_Crystal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Decor_Crystal_Crystal_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Decor_Crystal_Crystal_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Rock.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Rock_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Rock_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "Rock_depth.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  },
+  {
+   "sampler": 0,
+   "source": 4
+  },
+  {
+   "sampler": 0,
+   "source": 5
+  },
+  {
+   "sampler": 0,
+   "source": 6
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ]
+}

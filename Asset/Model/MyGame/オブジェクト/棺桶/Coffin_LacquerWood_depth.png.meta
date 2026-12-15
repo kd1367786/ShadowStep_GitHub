@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417667909213755,
+        "path": "AssetCache/TextureCache/aad96251bbd4c0da106a2215809bf797_linear.dds",
+        "sourceBytes": 134146,
+        "sourceWriteStamp": 134416422295664358,
+        "validationDependencies": [],
+        "validationToken": "ea6f3e694094a816",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417667782754254,
+        "path": "AssetCache/TextureCache/aad96251bbd4c0da106a2215809bf797_srgb.dds",
+        "sourceBytes": 134146,
+        "sourceWriteStamp": 134416422295664358,
+        "validationDependencies": [],
+        "validationToken": "ea6f3e694094a816",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "aad96251bbd4c0da106a2215809bf797",
+    "source": "Asset/Model/MyGame/オブジェクト/棺桶/Coffin_LacquerWood_depth.png",
+    "sourceBytes": 134146,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422295664358,
+    "type": "texture",
+    "version": 1
+  }
+}

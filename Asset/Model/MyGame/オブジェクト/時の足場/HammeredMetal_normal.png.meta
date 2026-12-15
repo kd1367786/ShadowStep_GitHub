@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417678525516347,
+        "path": "AssetCache/TextureCache/708b4a20151a5a1146a2c478424c6b28_linear.dds",
+        "sourceBytes": 287832,
+        "sourceWriteStamp": 134416422289021591,
+        "validationDependencies": [],
+        "validationToken": "52e96d78f689c597",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "708b4a20151a5a1146a2c478424c6b28",
+    "source": "Asset/Model/MyGame/オブジェクト/時の足場/HammeredMetal_normal.png",
+    "sourceBytes": 287832,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422289021591,
+    "type": "texture",
+    "version": 1
+  }
+}

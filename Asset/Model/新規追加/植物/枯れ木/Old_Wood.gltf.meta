@@ -1,0 +1,56 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 68,
+        "cacheWriteStamp": 134417676213116701,
+        "path": "AssetCache/AnimationImportCache/a385d1d000d3f2e67716e53340cdce14.animcache",
+        "sourceBytes": 1798,
+        "sourceWriteStamp": 134416826319677620,
+        "validationDependencies": [
+          {
+            "bytes": 231844,
+            "exists": true,
+            "path": "Asset/Model/新規追加/植物/枯れ木/Old_Wood.bin",
+            "writeStamp": 134350441006715697
+          }
+        ],
+        "validationToken": "b7b8bc4220ee008e",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 499298,
+        "cacheWriteStamp": 134417676213196805,
+        "path": "AssetCache/ModelCpuCache/a385d1d000d3f2e67716e53340cdce14.modelcpu",
+        "sourceBytes": 1798,
+        "sourceWriteStamp": 134416826319677620,
+        "validationDependencies": [
+          {
+            "bytes": 231844,
+            "exists": true,
+            "path": "Asset/Model/新規追加/植物/枯れ木/Old_Wood.bin",
+            "writeStamp": 134350441006715697
+          }
+        ],
+        "validationToken": "b7b8bc4220ee008e",
+        "version": 4
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 231844,
+        "exists": true,
+        "path": "Asset/Model/新規追加/植物/枯れ木/Old_Wood.bin",
+        "writeStamp": 134350441006715697
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "a385d1d000d3f2e67716e53340cdce14",
+    "source": "Asset/Model/新規追加/植物/枯れ木/Old_Wood.gltf",
+    "sourceBytes": 1798,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416826319677620,
+    "type": "model",
+    "version": 1
+  }
+}

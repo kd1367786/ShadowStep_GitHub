@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417667831823046,
+        "path": "AssetCache/TextureCache/a1f7fbc76c65be01a7a8730bffa23901_linear.dds",
+        "sourceBytes": 371891,
+        "sourceWriteStamp": 134416422304918096,
+        "validationDependencies": [],
+        "validationToken": "5fce4626a8d1f195",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "a1f7fbc76c65be01a7a8730bffa23901",
+    "source": "Asset/Model/MyGame/オブジェクト/灯り/Decor_Crystal_Crystal_normal.png",
+    "sourceBytes": 371891,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422304918096,
+    "type": "texture",
+    "version": 1
+  }
+}

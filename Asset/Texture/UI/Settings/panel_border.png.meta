@@ -1,0 +1,25 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-srgb": {
+        "cacheBytes": 87528,
+        "cacheWriteStamp": 134417667960413281,
+        "path": "AssetCache/TextureCache/85c5cb64ac19f0b67004fd0201d83de3_srgb.dds",
+        "sourceBytes": 1883,
+        "sourceWriteStamp": 134351609979811232,
+        "validationDependencies": [],
+        "validationToken": "14e577ea83cb4477",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "85c5cb64ac19f0b67004fd0201d83de3",
+    "source": "Asset/Texture/UI/Settings/panel_border.png",
+    "sourceBytes": 1883,
+    "sourceExists": true,
+    "sourceWriteStamp": 134351609979811232,
+    "type": "texture",
+    "version": 1
+  }
+}

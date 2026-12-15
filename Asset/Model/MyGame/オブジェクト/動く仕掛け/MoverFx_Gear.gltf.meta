@@ -1,0 +1,116 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 45,
+        "cacheWriteStamp": 134417676234061924,
+        "path": "AssetCache/AnimationImportCache/b094b170ff447c24fbde878d0679edc4.animcache",
+        "sourceBytes": 6767,
+        "sourceWriteStamp": 134416422596557003,
+        "validationDependencies": [
+          {
+            "bytes": 47520,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan.bin",
+            "writeStamp": 134416422596605938
+          },
+          {
+            "bytes": 235440,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Gear.bin",
+            "writeStamp": 134416422596546980
+          },
+          {
+            "bytes": 2016,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_WindStreak.bin",
+            "writeStamp": 134393567363941234
+          }
+        ],
+        "validationToken": "14645f6a1662566b",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 657791,
+        "cacheWriteStamp": 134417676234205538,
+        "path": "AssetCache/ModelCpuCache/b094b170ff447c24fbde878d0679edc4.modelcpu",
+        "sourceBytes": 6767,
+        "sourceWriteStamp": 134416422596557003,
+        "validationDependencies": [
+          {
+            "bytes": 47520,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan.bin",
+            "writeStamp": 134416422596605938
+          },
+          {
+            "bytes": 235440,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Gear.bin",
+            "writeStamp": 134416422596546980
+          },
+          {
+            "bytes": 2016,
+            "exists": true,
+            "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_WindStreak.bin",
+            "writeStamp": 134393567363941234
+          }
+        ],
+        "validationToken": "14645f6a1662566b",
+        "version": 4
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 47520,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Fan.bin",
+        "writeStamp": 134416422596605938
+      },
+      {
+        "bytes": 235440,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Gear.bin",
+        "writeStamp": 134416422596546980
+      },
+      {
+        "bytes": 2016,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_WindStreak.bin",
+        "writeStamp": 134393567363941234
+      },
+      {
+        "bytes": 5902270,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Gear.png",
+        "writeStamp": 134416422277198346
+      },
+      {
+        "bytes": 8654724,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Gear_normal.png",
+        "writeStamp": 134416422277373957
+      },
+      {
+        "bytes": 832411,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Gear_depth.png",
+        "writeStamp": 134416422277585762
+      },
+      {
+        "bytes": 1686371,
+        "exists": true,
+        "path": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Gear_orm.png",
+        "writeStamp": 134416422277529115
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "b094b170ff447c24fbde878d0679edc4",
+    "source": "Asset/Model/MyGame/オブジェクト/動く仕掛け/MoverFx_Gear.gltf",
+    "sourceBytes": 6767,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422596557003,
+    "type": "model",
+    "version": 1
+  }
+}

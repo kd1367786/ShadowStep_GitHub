@@ -1,0 +1,264 @@
+{
+  "assetMeta": {
+    "caches": {
+      "animation-import": {
+        "cacheBytes": 39,
+        "cacheWriteStamp": 134417667921366612,
+        "path": "AssetCache/AnimationImportCache/0b6eba5e0bd41fecc896b6222ba784cd.animcache",
+        "sourceBytes": 2703,
+        "sourceWriteStamp": 134416422597329832,
+        "validationDependencies": [
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave4.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave5.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave6.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 3432,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave1.bin",
+            "writeStamp": 134274452390983750
+          },
+          {
+            "bytes": 3384,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave2.bin",
+            "writeStamp": 134274453064576084
+          },
+          {
+            "bytes": 1960,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave3.bin",
+            "writeStamp": 134274453603044434
+          }
+        ],
+        "validationToken": "4aa81645f387cea4",
+        "version": 1
+      },
+      "model-cpu": {
+        "cacheBytes": 11283,
+        "cacheWriteStamp": 134417667921544648,
+        "path": "AssetCache/ModelCpuCache/0b6eba5e0bd41fecc896b6222ba784cd.modelcpu",
+        "sourceBytes": 2703,
+        "sourceWriteStamp": 134416422597329832,
+        "validationDependencies": [
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave4.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave5.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave6.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 3432,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave1.bin",
+            "writeStamp": 134274452390983750
+          },
+          {
+            "bytes": 3384,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave2.bin",
+            "writeStamp": 134274453064576084
+          },
+          {
+            "bytes": 1960,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave3.bin",
+            "writeStamp": 134274453603044434
+          }
+        ],
+        "validationToken": "4aa81645f387cea4",
+        "version": 4
+      },
+      "static-collider": {
+        "cacheBytes": 2176,
+        "cacheWriteStamp": 134317878021322326,
+        "path": "AssetCache/StaticColliderCache/97ae0f01ed80caf5.tricache",
+        "sourceBytes": 1788,
+        "sourceWriteStamp": 134274452390993763,
+        "validationDependencies": [
+          {
+            "bytes": 3432,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave1.bin",
+            "writeStamp": 134274452390983750
+          },
+          {
+            "bytes": 3384,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave2.bin",
+            "writeStamp": 134274453064576084
+          },
+          {
+            "bytes": 1960,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave3.bin",
+            "writeStamp": 134274453603044434
+          },
+          {
+            "bytes": 11336,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave4.bin",
+            "writeStamp": 134284778192231547
+          },
+          {
+            "bytes": 4160,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave5.bin",
+            "writeStamp": 134274454784137212
+          },
+          {
+            "bytes": 6536,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave6.bin",
+            "writeStamp": 134274455370409279
+          }
+        ],
+        "validationToken": "71251aa2ff3b7fae",
+        "version": 1
+      },
+      "static-collider-skinned": {
+        "cacheBytes": 2176,
+        "cacheWriteStamp": 134417667953645354,
+        "path": "AssetCache/StaticColliderCache/921ff87e3a671dfd.tricache",
+        "sourceBytes": 2703,
+        "sourceWriteStamp": 134416422597329832,
+        "validationDependencies": [
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave4.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave5.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 0,
+            "exists": false,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave6.bin",
+            "writeStamp": 0
+          },
+          {
+            "bytes": 3432,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave1.bin",
+            "writeStamp": 134274452390983750
+          },
+          {
+            "bytes": 3384,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave2.bin",
+            "writeStamp": 134274453064576084
+          },
+          {
+            "bytes": 1960,
+            "exists": true,
+            "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave3.bin",
+            "writeStamp": 134274453603044434
+          }
+        ],
+        "validationToken": "4aa81645f387cea4",
+        "version": 1
+      }
+    },
+    "dependencies": [
+      {
+        "bytes": 0,
+        "exists": false,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave4.bin",
+        "writeStamp": 0
+      },
+      {
+        "bytes": 0,
+        "exists": false,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave5.bin",
+        "writeStamp": 0
+      },
+      {
+        "bytes": 0,
+        "exists": false,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave6.bin",
+        "writeStamp": 0
+      },
+      {
+        "bytes": 3432,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave1.bin",
+        "writeStamp": 134274452390983750
+      },
+      {
+        "bytes": 3384,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave2.bin",
+        "writeStamp": 134274453064576084
+      },
+      {
+        "bytes": 1960,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave3.bin",
+        "writeStamp": 134274453603044434
+      },
+      {
+        "bytes": 856203,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/resources/crete983.png",
+        "writeStamp": 134274423176177829
+      },
+      {
+        "bytes": 2002880,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/GraveStone_normal.png",
+        "writeStamp": 134416422308804174
+      },
+      {
+        "bytes": 391798,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/GraveStone_depth.png",
+        "writeStamp": 134416422309103569
+      },
+      {
+        "bytes": 417439,
+        "exists": true,
+        "path": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/GraveStone_orm.png",
+        "writeStamp": 134416422308947961
+      }
+    ],
+    "format": "Project1 Asset Meta",
+    "guid": "0b6eba5e0bd41fecc896b6222ba784cd",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/grave1.gltf",
+    "sourceBytes": 2703,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422597329832,
+    "type": "model",
+    "version": 1
+  }
+}

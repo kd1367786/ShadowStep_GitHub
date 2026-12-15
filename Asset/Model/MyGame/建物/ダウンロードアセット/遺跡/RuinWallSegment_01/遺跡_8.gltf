@@ -1,0 +1,464 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.1.18",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    6
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "detail300"
+  },
+  {
+   "mesh": 0,
+   "name": " ",
+   "translation": [
+    -6.374940872192383,
+    -0.2631073296070099,
+    13.113341331481934
+   ]
+  },
+  {
+   "children": [
+    1
+   ],
+   "name": "RuinWallSegOne300",
+   "scale": [
+    0.1783062070608139,
+    0.1783062070608139,
+    0.1783062070608139
+   ],
+   "translation": [
+    0.07278001308441162,
+    -0.14577099680900574,
+    2.513843059539795
+   ]
+  },
+  {
+   "children": [
+    2
+   ],
+   "name": "Start01"
+  },
+  {
+   "children": [
+    0,
+    3
+   ],
+   "name": "Base01",
+   "rotation": [
+    -0.70710688829422,
+    0,
+    0,
+    0.7071066498756409
+   ],
+   "translation": [
+    0.050889208912849426,
+    0,
+    -0.050889208912849426
+   ]
+  },
+  {
+   "name": "EnvironmentAmbientLight",
+   "rotation": [
+    -0.70710688829422,
+    0,
+    0,
+    0.7071066498756409
+   ]
+  },
+  {
+   "children": [
+    4,
+    5
+   ],
+   "name": "RuinWallSegment_01"
+  }
+ ],
+ "materials": [
+  {
+   "name": "StainConcete1",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "occlusionTexture": {
+    "index": 1,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 2,
+    "scale": 1.0
+   }
+  },
+  {
+   "name": "MossyConcrete1",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 3
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 4
+    }
+   },
+   "occlusionTexture": {
+    "index": 4,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 5,
+    "scale": 1.0
+   }
+  },
+  {
+   "name": "OldGray02",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 6
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 7
+    }
+   },
+   "occlusionTexture": {
+    "index": 7,
+    "strength": 1.0
+   },
+   "normalTexture": {
+    "index": 8,
+    "scale": 1.0
+   },
+   "extras": {
+    "parallax": {
+     "texture": 9,
+     "heightScale": 0.009,
+     "maxOffset": 0.0225,
+     "minLayers": 8,
+     "maxLayers": 24
+    }
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": " ",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 11,
+     "material": 2
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  },
+  {
+   "sampler": 0,
+   "source": 4
+  },
+  {
+   "sampler": 0,
+   "source": 5
+  },
+  {
+   "sampler": 0,
+   "source": 6
+  },
+  {
+   "sampler": 0,
+   "source": 7
+  },
+  {
+   "sampler": 0,
+   "source": 8
+  },
+  {
+   "sampler": 0,
+   "source": 9
+  }
+ ],
+ "images": [
+  {
+   "uri": "遺跡_8_ConcreteStain.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_8_ConcreteStain_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_8_ConcreteStain_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_8_ConcreteMossy.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_8_ConcreteMossy_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_8_ConcreteMossy_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_8_BrickOldGray.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_8_BrickOldGray_orm.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_8_BrickOldGray_normal.png",
+   "mimeType": "image/png"
+  },
+  {
+   "uri": "遺跡_8_BrickOldGray_depth.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 282,
+   "max": [
+    41.66864013671875,
+    2.874774932861328,
+    1.2165780067443848
+   ],
+   "min": [
+    -24.16577911376953,
+    -2.6625540256500244,
+    -1.5764650106430054
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 282,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 282,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 540,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 48,
+   "max": [
+    41.614891052246094,
+    3.188767910003662,
+    -21.443269729614258
+   ],
+   "min": [
+    -28.918750762939453,
+    -2.4106929302215576,
+    -27.443269729614258
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 48,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 48,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 84,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 78,
+   "max": [
+    41.62548065185547,
+    1.436594009399414,
+    -0.5522661805152893
+   ],
+   "min": [
+    -28.734689712524414,
+    -1.0634069442749023,
+    -21.531539916992188
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 78,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 78,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 144,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 3384,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 3384,
+   "byteOffset": 3384,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 2256,
+   "byteOffset": 6768,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1080,
+   "byteOffset": 9024,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 576,
+   "byteOffset": 10104,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 576,
+   "byteOffset": 10680,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 384,
+   "byteOffset": 11256,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 168,
+   "byteOffset": 11640,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 936,
+   "byteOffset": 11808,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 936,
+   "byteOffset": 12744,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 624,
+   "byteOffset": 13680,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 288,
+   "byteOffset": 14304,
+   "target": 34963
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 14592,
+   "uri": "%E9%81%BA%E8%B7%A1_8.bin"
+  }
+ ]
+}

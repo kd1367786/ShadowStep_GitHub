@@ -1,0 +1,14 @@
+{
+  "assetMeta": {
+    "caches": {},
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "41528d5990a8ebe9011f236902726b9c",
+    "source": "Asset/Environment/test1.hdr",
+    "sourceBytes": 12659983,
+    "sourceExists": true,
+    "sourceWriteStamp": 134237284560974397,
+    "type": "texture",
+    "version": 1
+  }
+}

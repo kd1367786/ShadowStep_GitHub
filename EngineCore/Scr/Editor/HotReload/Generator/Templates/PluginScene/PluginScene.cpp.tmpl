@@ -1,0 +1,77 @@
+#include "Pch.h"
+#include "{{NAME}}.h"
+
+namespace {{NS}}
+{
+	static constexpr const char* kSceneKey = "{{NAME}}";
+	static constexpr const char* kSceneLabel = "{{NAME}}";
+	static constexpr const char* kCategory = "{{CATEGORY}}";
+	static constexpr SceneId kSceneId = {{NAME}}::StaticSceneId();
+
+	static BaseScene* CreateRaw() { return new {{NAME}}(); }
+	static void DestroyRaw(BaseScene* p) { delete static_cast<{{NAME}}*>(p); }
+
+	static void Cmd_ChangeScene(HotReload::HostContext& host, HotReload::SceneContext& scene)
+	{
+		(void)scene;
+		const bool ok = host.RequestChangeScene ? host.RequestChangeScene(kSceneId) : false;
+		if (host.Log)
+		{
+			const std::string message = ok
+				? HotReload::MakePrefixedLabel("Requested scene change: ", kSceneKey)
+				: HotReload::MakePrefixedLabel("RequestChangeScene(SceneId) unavailable or failed: ", kSceneKey);
+			host.Log(message.c_str());
+		}
+	}
+}
+
+bool {{NAME}}::Init()
+{
+	m_saveLoad.SetFilename("{{SCENE_FILE}}");
+	LoadJson();
+	return true;
+}
+
+void {{NAME}}::Event()
+{
+	// TODO: 入力、シーン遷移、更新処理をここに追加する。
+}
+
+void {{NAME}}::SaveData(Json& json)
+{
+	json["debugCounter"] = m_debugCounter;
+}
+
+void {{NAME}}::LoadData(Json& json)
+{
+	if (!json.is_object()) return;
+	const auto it = json.find("debugCounter");
+	if (it != json.end() && it->is_number_integer())
+	{
+		m_debugCounter = it->get<int>();
+	}
+}
+
+void Register_{{NAME}}(HotReload::HostContext& host, HotReload::SceneContext& scene)
+{
+	(void)scene;
+	const bool registered = HOTRELOAD_REGISTER_SCENE_ID_AUTO(
+		host,
+		{{NAME}},
+		{{NS}}::kSceneId,
+		{{NS}}::kSceneKey,
+		{{NS}}::kSceneLabel,
+		{{NS}}::kCategory,
+		&{{NS}}::CreateRaw,
+		&{{NS}}::DestroyRaw);
+
+	HotReload::RegisterSceneChangeCommand(host, {{NS}}::kSceneLabel, &{{NS}}::Cmd_ChangeScene);
+
+	if (host.Log)
+	{
+		const std::string message = registered
+			? HotReload::MakePrefixedLabel("Registered generated scene: ", {{NS}}::kSceneKey)
+			: HotReload::MakePrefixedLabel("Register SceneId unavailable or failed: ", {{NS}}::kSceneKey);
+		host.Log(message.c_str());
+	}
+}

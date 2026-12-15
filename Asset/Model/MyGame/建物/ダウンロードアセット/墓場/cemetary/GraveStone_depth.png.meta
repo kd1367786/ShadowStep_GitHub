@@ -1,0 +1,35 @@
+{
+  "assetMeta": {
+    "caches": {
+      "dds-linear": {
+        "cacheBytes": 1398228,
+        "cacheWriteStamp": 134417667921222751,
+        "path": "AssetCache/TextureCache/2f91e2e5a3d97e9be2c661ec6f0baba3_linear.dds",
+        "sourceBytes": 391798,
+        "sourceWriteStamp": 134416422309103569,
+        "validationDependencies": [],
+        "validationToken": "31cf4fbeb44510c5",
+        "version": 2
+      },
+      "dds-srgb": {
+        "cacheBytes": 1398248,
+        "cacheWriteStamp": 134417667790908910,
+        "path": "AssetCache/TextureCache/2f91e2e5a3d97e9be2c661ec6f0baba3_srgb.dds",
+        "sourceBytes": 391798,
+        "sourceWriteStamp": 134416422309103569,
+        "validationDependencies": [],
+        "validationToken": "31cf4fbeb44510c5",
+        "version": 2
+      }
+    },
+    "dependencies": [],
+    "format": "Project1 Asset Meta",
+    "guid": "2f91e2e5a3d97e9be2c661ec6f0baba3",
+    "source": "Asset/Model/MyGame/建物/ダウンロードアセット/墓場/cemetary/GraveStone_depth.png",
+    "sourceBytes": 391798,
+    "sourceExists": true,
+    "sourceWriteStamp": 134416422309103569,
+    "type": "texture",
+    "version": 1
+  }
+}
